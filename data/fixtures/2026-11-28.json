@@ -2,7 +2,7 @@
  {
   "id": "564760",
   "kickoffUtc": "2026-11-28T13:00:00.000Z",
-  "status": "live",
+  "status": "scheduled",
   "league": {
    "id": "PD",
    "name": "Primera Division",
@@ -60,26 +60,6 @@
   }
  },
  {
-  "id": "565868",
-  "kickoffUtc": "2026-11-28T14:30:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "BL1",
-   "name": "Bundesliga",
-   "country": "Germany"
-  },
-  "home": {
-   "id": "29",
-   "name": "SC Paderborn 07",
-   "short": "SCP"
-  },
-  "away": {
-   "id": "6",
-   "name": "FC Schalke 04",
-   "short": "S04"
-  }
- },
- {
   "id": "565874",
   "kickoffUtc": "2026-11-28T14:30:00.000Z",
   "status": "scheduled",
@@ -120,23 +100,23 @@
   }
  },
  {
-  "id": "560655",
-  "kickoffUtc": "2026-11-28T15:00:00.000Z",
+  "id": "565868",
+  "kickoffUtc": "2026-11-28T14:30:00.000Z",
   "status": "scheduled",
   "league": {
-   "id": "PL",
-   "name": "Premier League",
-   "country": "England"
+   "id": "BL1",
+   "name": "Bundesliga",
+   "country": "Germany"
   },
   "home": {
-   "id": "66",
-   "name": "Manchester United FC",
-   "short": "MUN"
+   "id": "29",
+   "name": "SC Paderborn 07",
+   "short": "SCP"
   },
   "away": {
-   "id": "402",
-   "name": "Brentford FC",
-   "short": "BRE"
+   "id": "6",
+   "name": "FC Schalke 04",
+   "short": "S04"
   }
  },
  {
@@ -157,6 +137,26 @@
    "id": "1076",
    "name": "Coventry City FC",
    "short": "COV"
+  }
+ },
+ {
+  "id": "560655",
+  "kickoffUtc": "2026-11-28T15:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "66",
+   "name": "Manchester United FC",
+   "short": "MUN"
+  },
+  "away": {
+   "id": "402",
+   "name": "Brentford FC",
+   "short": "BRE"
   }
  },
  {
@@ -220,26 +220,6 @@
   }
  },
  {
-  "id": "564759",
-  "kickoffUtc": "2026-11-28T17:30:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "PD",
-   "name": "Primera Division",
-   "country": "Spain"
-  },
-  "home": {
-   "id": "285",
-   "name": "Elche CF",
-   "short": "ELC"
-  },
-  "away": {
-   "id": "78",
-   "name": "Club Atlético de Madrid",
-   "short": "ATL"
-  }
- },
- {
   "id": "565870",
   "kickoffUtc": "2026-11-28T17:30:00.000Z",
   "status": "scheduled",
@@ -257,6 +237,26 @@
    "id": "19",
    "name": "Eintracht Frankfurt",
    "short": "SGE"
+  }
+ },
+ {
+  "id": "564759",
+  "kickoffUtc": "2026-11-28T17:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PD",
+   "name": "Primera Division",
+   "country": "Spain"
+  },
+  "home": {
+   "id": "285",
+   "name": "Elche CF",
+   "short": "ELC"
+  },
+  "away": {
+   "id": "78",
+   "name": "Club Atlético de Madrid",
+   "short": "ATL"
   }
  },
  {
@@ -320,6 +320,26 @@
   }
  },
  {
+  "id": "559617",
+  "kickoffUtc": "2026-11-28T19:45:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "FL1",
+   "name": "Ligue 1",
+   "country": "France"
+  },
+  "home": {
+   "id": "535",
+   "name": "Le Mans FC",
+   "short": "LMF"
+  },
+  "away": {
+   "id": "521",
+   "name": "Lille OSC",
+   "short": "LIL"
+  }
+ },
+ {
   "id": "559613",
   "kickoffUtc": "2026-11-28T19:45:00.000Z",
   "status": "scheduled",
@@ -357,26 +377,6 @@
    "id": "107",
    "name": "Genoa CFC",
    "short": "GEN"
-  }
- },
- {
-  "id": "559617",
-  "kickoffUtc": "2026-11-28T19:45:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "FL1",
-   "name": "Ligue 1",
-   "country": "France"
-  },
-  "home": {
-   "id": "535",
-   "name": "Le Mans FC",
-   "short": "LMF"
-  },
-  "away": {
-   "id": "521",
-   "name": "Lille OSC",
-   "short": "LIL"
   }
  },
  {
