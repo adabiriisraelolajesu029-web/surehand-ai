@@ -22,7 +22,7 @@
  {
   "id": "560656",
   "kickoffUtc": "2026-11-29T12:00:00.000Z",
-  "status": "live",
+  "status": "finished",
   "league": {
    "id": "PL",
    "name": "Premier League",
@@ -42,7 +42,7 @@
  {
   "id": "564761",
   "kickoffUtc": "2026-11-29T13:00:00.000Z",
-  "status": "live",
+  "status": "finished",
   "league": {
    "id": "PD",
    "name": "Primera Division",
@@ -60,29 +60,9 @@
   }
  },
  {
-  "id": "559619",
-  "kickoffUtc": "2026-11-29T14:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "FL1",
-   "name": "Ligue 1",
-   "country": "France"
-  },
-  "home": {
-   "id": "519",
-   "name": "AJ Auxerre",
-   "short": "AJA"
-  },
-  "away": {
-   "id": "516",
-   "name": "Olympique de Marseille",
-   "short": "MAR"
-  }
- },
- {
   "id": "558509",
   "kickoffUtc": "2026-11-29T14:00:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "SA",
    "name": "Serie A",
@@ -100,9 +80,29 @@
   }
  },
  {
+  "id": "559619",
+  "kickoffUtc": "2026-11-29T14:00:00.000Z",
+  "status": "finished",
+  "league": {
+   "id": "FL1",
+   "name": "Ligue 1",
+   "country": "France"
+  },
+  "home": {
+   "id": "519",
+   "name": "AJ Auxerre",
+   "short": "AJA"
+  },
+  "away": {
+   "id": "516",
+   "name": "Olympique de Marseille",
+   "short": "MAR"
+  }
+ },
+ {
   "id": "560657",
   "kickoffUtc": "2026-11-29T14:05:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "PL",
    "name": "Premier League",
@@ -122,7 +122,7 @@
  {
   "id": "560660",
   "kickoffUtc": "2026-11-29T14:05:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "PL",
    "name": "Premier League",
@@ -142,7 +142,7 @@
  {
   "id": "560661",
   "kickoffUtc": "2026-11-29T14:05:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "PL",
    "name": "Premier League",
@@ -162,7 +162,7 @@
  {
   "id": "560659",
   "kickoffUtc": "2026-11-29T14:05:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "PL",
    "name": "Premier League",
@@ -182,7 +182,7 @@
  {
   "id": "565873",
   "kickoffUtc": "2026-11-29T14:30:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "BL1",
    "name": "Bundesliga",
@@ -202,7 +202,7 @@
  {
   "id": "564766",
   "kickoffUtc": "2026-11-29T15:15:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "PD",
    "name": "Primera Division",
@@ -222,7 +222,7 @@
  {
   "id": "559618",
   "kickoffUtc": "2026-11-29T16:15:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "FL1",
    "name": "Ligue 1",
@@ -242,7 +242,7 @@
  {
   "id": "565871",
   "kickoffUtc": "2026-11-29T16:30:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "BL1",
    "name": "Bundesliga",
@@ -262,7 +262,7 @@
  {
   "id": "560654",
   "kickoffUtc": "2026-11-29T16:30:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "PL",
    "name": "Premier League",
@@ -282,7 +282,7 @@
  {
   "id": "558512",
   "kickoffUtc": "2026-11-29T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "SA",
    "name": "Serie A",
@@ -302,7 +302,7 @@
  {
   "id": "564758",
   "kickoffUtc": "2026-11-29T17:30:00.000Z",
-  "status": "scheduled",
+  "status": "live",
   "league": {
    "id": "PD",
    "name": "Primera Division",
@@ -322,7 +322,7 @@
  {
   "id": "565872",
   "kickoffUtc": "2026-11-29T18:30:00.000Z",
-  "status": "scheduled",
+  "status": "live",
   "league": {
    "id": "BL1",
    "name": "Bundesliga",

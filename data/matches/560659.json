@@ -400,5 +400,10 @@
  },
  "dataSnapshotAt": "2026-11-28T04:50:55.585Z",
  "lockedAt": "2026-11-28T04:51:14.209Z",
- "result": null
+ "result": {
+  "home": 0,
+  "away": 1,
+  "scorers": null,
+  "recordedAt": "2026-11-29T19:06:07.087Z"
+ }
 }
