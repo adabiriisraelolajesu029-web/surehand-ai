@@ -1,21 +1,21 @@
 {
- "settled": 211,
+ "settled": 212,
  "outcome": {
-  "n": 211,
-  "hit": 112,
-  "rate": 0.5308056872037915
+  "n": 212,
+  "hit": 113,
+  "rate": 0.5330188679245284
  },
  "correctScore": {
-  "n": 211,
+  "n": 212,
   "hit": 20,
-  "rate": 0.0947867298578199
+  "rate": 0.09433962264150944
  },
  "goalscorer": {
   "n": 0,
   "hit": 0,
   "rate": null
  },
- "updatedAt": "2026-11-29T03:52:46.581Z",
+ "updatedAt": "2026-11-29T13:57:50.255Z",
  "tracked": [
   {
    "match": "Real Madrid CF v Deportivo Alavés",
@@ -146,6 +146,17 @@
    "actual": {
     "home": 3,
     "away": 4
+   },
+   "scorers": []
+  },
+  {
+   "match": "Leeds United FC v Coventry City FC",
+   "lockedAt": "2026-11-27T05:14:54.856Z",
+   "pick": "H",
+   "score": "1-0",
+   "actual": {
+    "home": 3,
+    "away": 0
    },
    "scorers": []
   },
@@ -1103,17 +1114,6 @@
    "actual": {
     "home": 2,
     "away": 0
-   },
-   "scorers": []
-  },
-  {
-   "match": "Le Mans FC v AS Monaco FC",
-   "lockedAt": "2026-11-07T11:29:53.901Z",
-   "pick": "A",
-   "score": "1-1",
-   "actual": {
-    "home": 1,
-    "away": 1
    },
    "scorers": []
   }
