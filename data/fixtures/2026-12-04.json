@@ -1,0 +1,82 @@
+[
+ {
+  "id": "565882",
+  "kickoffUtc": "2026-12-04T19:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "BL1",
+   "name": "Bundesliga",
+   "country": "Germany"
+  },
+  "home": {
+   "id": "5",
+   "name": "FC Bayern München",
+   "short": "FCB"
+  },
+  "away": {
+   "id": "29",
+   "name": "SC Paderborn 07",
+   "short": "SCP"
+  }
+ },
+ {
+  "id": "558502",
+  "kickoffUtc": "2026-12-04T19:45:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "SA",
+   "name": "Serie A",
+   "country": "Italy"
+  },
+  "home": {
+   "id": "103",
+   "name": "Bologna FC 1909",
+   "short": "BOL"
+  },
+  "away": {
+   "id": "100",
+   "name": "AS Roma",
+   "short": "ROM"
+  }
+ },
+ {
+  "id": "559609",
+  "kickoffUtc": "2026-12-04T19:45:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "FL1",
+   "name": "Ligue 1",
+   "country": "France"
+  },
+  "home": {
+   "id": "511",
+   "name": "Toulouse FC",
+   "short": "TOU"
+  },
+  "away": {
+   "id": "524",
+   "name": "Paris Saint-Germain FC",
+   "short": "PSG"
+  }
+ },
+ {
+  "id": "564770",
+  "kickoffUtc": "2026-12-04T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PD",
+   "name": "Primera Division",
+   "country": "Spain"
+  },
+  "home": {
+   "id": "263",
+   "name": "Deportivo Alavés",
+   "short": "ALA"
+  },
+  "away": {
+   "id": "80",
+   "name": "RCD Espanyol de Barcelona",
+   "short": "ESP"
+  }
+ }
+]
