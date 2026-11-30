@@ -1,0 +1,131 @@
+[
+ {
+  "fixture": {
+   "id": "560668",
+   "kickoffUtc": "2026-12-01T20:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "1076",
+    "name": "Coventry City FC",
+    "short": "COV"
+   },
+   "away": {
+    "id": "349",
+    "name": "Ipswich Town FC",
+    "short": "IPS"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.442,
+    "draw": 0.198,
+    "awayWin": 0.36,
+    "pick": "H",
+    "confidence": 0.442,
+    "reasoning": "Poisson model: expected goals Coventry City FC 2.27 vs Ipswich Town FC 2.05, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "Coventry City FC at home: 3W-0D-3L, 10 scored and 11 conceded in 6 games.",
+     "Ipswich Town FC away: 1W-1D-4L, 9 scored and 15 conceded in 6 games.",
+     "League averages this season: home teams 1.57 goals per game, away teams 1.23.",
+     "Recent league form (newest first): Coventry City FC LWLWL, Ipswich Town FC DLLDD (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Coventry City FC has 6 home games and Ipswich Town FC 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "114123",
+     "name": "Jack Rudoni",
+     "team": "Coventry City FC",
+     "probability": 0.408,
+     "confidence": 0.326,
+     "reasoning": "3 of Coventry City FC's 13 league goals this season (23%), applied to the 2.27 goals the model expects from them here.",
+     "evidence": [
+      "Jack Rudoni: 3 league goals in 12 appearances this season.",
+      "Coventry City FC have scored 13 league goals in 12 games; the model expects 2.27 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "176628",
+     "name": "Emersonn",
+     "team": "Ipswich Town FC",
+     "probability": 0.303,
+     "confidence": 0.243,
+     "reasoning": "3 of Ipswich Town FC's 17 league goals this season (18%), applied to the 2.05 goals the model expects from them here.",
+     "evidence": [
+      "Emersonn: 3 league goals in 12 appearances this season.",
+      "Ipswich Town FC have scored 17 league goals in 12 games; the model expects 2.05 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "99120",
+     "name": "Leif Davis",
+     "team": "Ipswich Town FC",
+     "probability": 0.303,
+     "confidence": 0.243,
+     "reasoning": "3 of Ipswich Town FC's 17 league goals this season (18%), applied to the 2.05 goals the model expects from them here.",
+     "evidence": [
+      "Leif Davis: 3 league goals in 12 appearances this season.",
+      "Ipswich Town FC have scored 17 league goals in 12 games; the model expects 2.05 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "2-2",
+     "probability": 0.072
+    },
+    "alternatives": [
+     {
+      "score": "2-1",
+      "probability": 0.07
+     },
+     {
+      "score": "1-2",
+      "probability": 0.063
+     },
+     {
+      "score": "1-1",
+      "probability": 0.062
+     }
+    ],
+    "confidence": 0.18,
+    "reasoning": "2–2 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 2.27 (Coventry City FC) and 2.05 (Ipswich Town FC).",
+     "Top scorelines: 2-2 (7.2%), 2-1 (7.0%), 1-2 (6.3%), 1-1 (6.2%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Coventry City FC has 6 home games and Ipswich Town FC 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-11-30T16:30:48.134Z"
+ }
+]
