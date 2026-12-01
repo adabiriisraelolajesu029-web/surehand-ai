@@ -1,0 +1,322 @@
+[
+ {
+  "id": "558499",
+  "kickoffUtc": "2026-12-06T11:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "SA",
+   "name": "Serie A",
+   "country": "Italy"
+  },
+  "home": {
+   "id": "107",
+   "name": "Genoa CFC",
+   "short": "GEN"
+  },
+  "away": {
+   "id": "586",
+   "name": "Torino FC",
+   "short": "TOR"
+  }
+ },
+ {
+  "id": "564768",
+  "kickoffUtc": "2026-12-06T13:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PD",
+   "name": "Primera Division",
+   "country": "Spain"
+  },
+  "home": {
+   "id": "79",
+   "name": "CA Osasuna",
+   "short": "OSA"
+  },
+  "away": {
+   "id": "285",
+   "name": "Elche CF",
+   "short": "ELC"
+  }
+ },
+ {
+  "id": "560681",
+  "kickoffUtc": "2026-12-06T14:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "62",
+   "name": "Everton FC",
+   "short": "EVE"
+  },
+  "away": {
+   "id": "63",
+   "name": "Fulham FC",
+   "short": "FUL"
+  }
+ },
+ {
+  "id": "560675",
+  "kickoffUtc": "2026-12-06T14:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "67",
+   "name": "Newcastle United FC",
+   "short": "NEW"
+  },
+  "away": {
+   "id": "71",
+   "name": "Sunderland AFC",
+   "short": "SUN"
+  }
+ },
+ {
+  "id": "559603",
+  "kickoffUtc": "2026-12-06T14:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "FL1",
+   "name": "Ligue 1",
+   "country": "France"
+  },
+  "home": {
+   "id": "531",
+   "name": "ES Troyes AC",
+   "short": "ETR"
+  },
+  "away": {
+   "id": "523",
+   "name": "Olympique Lyonnais",
+   "short": "LYO"
+  }
+ },
+ {
+  "id": "558504",
+  "kickoffUtc": "2026-12-06T14:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "SA",
+   "name": "Serie A",
+   "country": "Italy"
+  },
+  "home": {
+   "id": "110",
+   "name": "SS Lazio",
+   "short": "LAZ"
+  },
+  "away": {
+   "id": "102",
+   "name": "Atalanta BC",
+   "short": "ATA"
+  }
+ },
+ {
+  "id": "565876",
+  "kickoffUtc": "2026-12-06T14:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "BL1",
+   "name": "Bundesliga",
+   "country": "Germany"
+  },
+  "home": {
+   "id": "6",
+   "name": "FC Schalke 04",
+   "short": "S04"
+  },
+  "away": {
+   "id": "4",
+   "name": "Borussia Dortmund",
+   "short": "BVB"
+  }
+ },
+ {
+  "id": "564775",
+  "kickoffUtc": "2026-12-06T15:15:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PD",
+   "name": "Primera Division",
+   "country": "Spain"
+  },
+  "home": {
+   "id": "77",
+   "name": "Athletic Club",
+   "short": "ATH"
+  },
+  "away": {
+   "id": "86",
+   "name": "Real Madrid CF",
+   "short": "RMA"
+  }
+ },
+ {
+  "id": "559608",
+  "kickoffUtc": "2026-12-06T16:15:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "FL1",
+   "name": "Ligue 1",
+   "country": "France"
+  },
+  "home": {
+   "id": "529",
+   "name": "Stade Rennais FC 1901",
+   "short": "REN"
+  },
+  "away": {
+   "id": "512",
+   "name": "Stade Brestois 29",
+   "short": "BRE"
+  }
+ },
+ {
+  "id": "560672",
+  "kickoffUtc": "2026-12-06T16:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "73",
+   "name": "Tottenham Hotspur FC",
+   "short": "TOT"
+  },
+  "away": {
+   "id": "57",
+   "name": "Arsenal FC",
+   "short": "ARS"
+  }
+ },
+ {
+  "id": "565880",
+  "kickoffUtc": "2026-12-06T16:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "BL1",
+   "name": "Bundesliga",
+   "country": "Germany"
+  },
+  "home": {
+   "id": "719",
+   "name": "SV 07 Elversberg",
+   "short": "ELV"
+  },
+  "away": {
+   "id": "10",
+   "name": "VfB Stuttgart",
+   "short": "VFB"
+  }
+ },
+ {
+  "id": "558500",
+  "kickoffUtc": "2026-12-06T17:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "SA",
+   "name": "Serie A",
+   "country": "Italy"
+  },
+  "home": {
+   "id": "109",
+   "name": "Juventus FC",
+   "short": "JUV"
+  },
+  "away": {
+   "id": "115",
+   "name": "Udinese Calcio",
+   "short": "UDI"
+  }
+ },
+ {
+  "id": "564774",
+  "kickoffUtc": "2026-12-06T17:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PD",
+   "name": "Primera Division",
+   "country": "Spain"
+  },
+  "home": {
+   "id": "82",
+   "name": "Getafe CF",
+   "short": "GET"
+  },
+  "away": {
+   "id": "95",
+   "name": "Valencia CF",
+   "short": "VAL"
+  }
+ },
+ {
+  "id": "559607",
+  "kickoffUtc": "2026-12-06T19:45:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "FL1",
+   "name": "Ligue 1",
+   "country": "France"
+  },
+  "home": {
+   "id": "516",
+   "name": "Olympique de Marseille",
+   "short": "MAR"
+  },
+  "away": {
+   "id": "522",
+   "name": "OGC Nice",
+   "short": "NIC"
+  }
+ },
+ {
+  "id": "558505",
+  "kickoffUtc": "2026-12-06T19:45:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "SA",
+   "name": "Serie A",
+   "country": "Italy"
+  },
+  "home": {
+   "id": "98",
+   "name": "AC Milan",
+   "short": "MIL"
+  },
+  "away": {
+   "id": "112",
+   "name": "Parma Calcio 1913",
+   "short": "PAR"
+  }
+ },
+ {
+  "id": "564771",
+  "kickoffUtc": "2026-12-06T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PD",
+   "name": "Primera Division",
+   "country": "Spain"
+  },
+  "home": {
+   "id": "78",
+   "name": "Club Atlético de Madrid",
+   "short": "ATL"
+  },
+  "away": {
+   "id": "90",
+   "name": "Real Betis Balompié",
+   "short": "BET"
+  }
+ }
+]

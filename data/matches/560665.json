@@ -1,0 +1,393 @@
+{
+ "fixtureId": "560665",
+ "kickoffUtc": "2026-12-02T19:30:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "560665",
+   "kickoffUtc": "2026-12-02T19:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "61",
+    "name": "Chelsea FC",
+    "short": "CHE"
+   },
+   "away": {
+    "id": "354",
+    "name": "Crystal Palace FC",
+    "short": "CRY"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.5666666666666667,
+   "awayGoals": 1.2333333333333334
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Nottingham Forest FC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Leeds United FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Sunderland AFC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "Manchester United FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Tottenham Hotspur FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Hull City AFC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Coventry City FC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Liverpool FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Tottenham Hotspur FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Newcastle United FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 12,
+     "w": 5,
+     "d": 1,
+     "l": 6,
+     "gf": 22,
+     "ga": 23
+    },
+    "home": {
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 14,
+     "ga": 12
+    },
+    "away": {
+     "p": 6,
+     "w": 2,
+     "d": 0,
+     "l": 4,
+     "gf": 8,
+     "ga": 11
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 12,
+     "w": 2,
+     "d": 1,
+     "l": 9,
+     "gf": 14,
+     "ga": 30
+    },
+    "home": {
+     "p": 6,
+     "w": 1,
+     "d": 0,
+     "l": 5,
+     "gf": 9,
+     "ga": 16
+    },
+    "away": {
+     "p": 6,
+     "w": 1,
+     "d": 1,
+     "l": 4,
+     "gf": 5,
+     "ga": 14
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-01-25",
+    "homeId": "354",
+    "awayId": "61",
+    "home": "Crystal Palace FC",
+    "away": "Chelsea FC",
+    "hg": 1,
+    "ag": 3
+   },
+   {
+    "date": "2025-08-17",
+    "homeId": "61",
+    "awayId": "354",
+    "home": "Chelsea FC",
+    "away": "Crystal Palace FC",
+    "hg": 0,
+    "ag": 0
+   },
+   {
+    "date": "2025-01-04",
+    "homeId": "354",
+    "awayId": "61",
+    "home": "Crystal Palace FC",
+    "away": "Chelsea FC",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "date": "2024-09-01",
+    "homeId": "61",
+    "awayId": "354",
+    "home": "Chelsea FC",
+    "away": "Crystal Palace FC",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "date": "2024-02-12",
+    "homeId": "354",
+    "awayId": "61",
+    "home": "Crystal Palace FC",
+    "away": "Chelsea FC",
+    "hg": 1,
+    "ag": 3
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "103125",
+    "name": "João Pedro",
+    "team": "Chelsea FC",
+    "pos": "Offence",
+    "apps": 6,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "82140",
+    "name": "Morgan Rogers",
+    "team": "Chelsea FC",
+    "pos": "Midfield",
+    "apps": 12,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "144892",
+    "name": "Cole Palmer",
+    "team": "Chelsea FC",
+    "pos": "Midfield",
+    "apps": 12,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "2074",
+    "name": "Pedro Neto",
+    "team": "Chelsea FC",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "150599",
+    "name": "Emanuel Emegha",
+    "team": "Chelsea FC",
+    "pos": "Offence",
+    "apps": 4,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "213269",
+    "name": "Jørgen Strand Larsen",
+    "team": "Crystal Palace FC",
+    "pos": "Offence",
+    "apps": 10,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "137068",
+    "name": "Tyrick Mitchell",
+    "team": "Crystal Palace FC",
+    "pos": "Defence",
+    "apps": 12,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.7,
+   "draw": 0.151,
+   "awayWin": 0.149,
+   "pick": "H",
+   "confidence": 0.7,
+   "reasoning": "Poisson model: expected goals Chelsea FC 3.00 vs Crystal Palace FC 1.39, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Chelsea FC at home: 3W-1D-2L, 14 scored and 12 conceded in 6 games.",
+    "Crystal Palace FC away: 1W-1D-4L, 5 scored and 14 conceded in 6 games.",
+    "League averages this season: home teams 1.57 goals per game, away teams 1.23.",
+    "Recent league form (newest first): Chelsea FC LLLWL, Crystal Palace FC LLLLL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Chelsea FC has 6 home games and Crystal Palace FC 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "103125",
+    "name": "João Pedro",
+    "team": "Chelsea FC",
+    "probability": 0.494,
+    "confidence": 0.395,
+    "reasoning": "5 of Chelsea FC's 22 league goals this season (23%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "João Pedro: 5 league goals in 6 appearances this season.",
+     "Chelsea FC have scored 22 league goals in 12 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "82140",
+    "name": "Morgan Rogers",
+    "team": "Chelsea FC",
+    "probability": 0.494,
+    "confidence": 0.395,
+    "reasoning": "5 of Chelsea FC's 22 league goals this season (23%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Morgan Rogers: 5 league goals in 12 appearances this season.",
+     "Chelsea FC have scored 22 league goals in 12 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "144892",
+    "name": "Cole Palmer",
+    "team": "Chelsea FC",
+    "probability": 0.336,
+    "confidence": 0.269,
+    "reasoning": "3 of Chelsea FC's 22 league goals this season (14%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Cole Palmer: 3 league goals in 12 appearances this season.",
+     "Chelsea FC have scored 22 league goals in 12 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "2-1",
+    "probability": 0.078
+   },
+   "alternatives": [
+    {
+     "score": "3-1",
+     "probability": 0.078
+    },
+    {
+     "score": "4-1",
+     "probability": 0.058
+    },
+    {
+     "score": "2-0",
+     "probability": 0.056
+    }
+   ],
+   "confidence": 0.195,
+   "reasoning": "2–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 3.00 (Chelsea FC) and 1.39 (Crystal Palace FC).",
+    "Top scorelines: 2-1 (7.8%), 3-1 (7.8%), 4-1 (5.8%), 2-0 (5.6%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Chelsea FC has 6 home games and Crystal Palace FC 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-01T11:59:16.022Z",
+ "lockedAt": "2026-12-01T11:59:34.559Z",
+ "result": null
+}

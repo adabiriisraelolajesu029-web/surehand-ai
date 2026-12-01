@@ -1,22 +1,44 @@
 {
- "settled": 233,
+ "settled": 235,
  "outcome": {
-  "n": 233,
-  "hit": 121,
-  "rate": 0.51931330472103
+  "n": 235,
+  "hit": 122,
+  "rate": 0.5191489361702127
  },
  "correctScore": {
-  "n": 233,
-  "hit": 21,
-  "rate": 0.09012875536480687
+  "n": 235,
+  "hit": 22,
+  "rate": 0.09361702127659574
  },
  "goalscorer": {
   "n": 0,
   "hit": 0,
   "rate": null
  },
- "updatedAt": "2026-11-30T23:58:54.599Z",
+ "updatedAt": "2026-12-01T12:02:03.425Z",
  "tracked": [
+  {
+   "match": "RCD Espanyol de Barcelona v Getafe CF",
+   "lockedAt": "2026-11-29T13:57:21.520Z",
+   "pick": "H",
+   "score": "1-0",
+   "actual": {
+    "home": 0,
+    "away": 0
+   },
+   "scorers": []
+  },
+  {
+   "match": "Cagliari Calcio v AC Milan",
+   "lockedAt": "2026-11-29T13:56:48.290Z",
+   "pick": "A",
+   "score": "0-1",
+   "actual": {
+    "home": 0,
+    "away": 1
+   },
+   "scorers": []
+  },
   {
    "match": "US Lecce v Atalanta BC",
    "lockedAt": "2026-11-29T13:56:30.204Z",
@@ -1092,28 +1114,6 @@
    "actual": {
     "home": 2,
     "away": 0
-   },
-   "scorers": []
-  },
-  {
-   "match": "Tottenham Hotspur FC v Ipswich Town FC",
-   "lockedAt": "2026-11-20T04:09:21.229Z",
-   "pick": "H",
-   "score": "2-1",
-   "actual": {
-    "home": 2,
-    "away": 0
-   },
-   "scorers": []
-  },
-  {
-   "match": "Coventry City FC v Crystal Palace FC",
-   "lockedAt": "2026-11-20T04:08:44.028Z",
-   "pick": "H",
-   "score": "2-1",
-   "actual": {
-    "home": 3,
-    "away": 2
    },
    "scorers": []
   }
