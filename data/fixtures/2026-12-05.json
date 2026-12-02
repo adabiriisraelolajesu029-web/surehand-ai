@@ -360,26 +360,6 @@
   }
  },
  {
-  "id": "559610",
-  "kickoffUtc": "2026-12-05T19:45:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "FL1",
-   "name": "Ligue 1",
-   "country": "France"
-  },
-  "home": {
-   "id": "576",
-   "name": "RC Strasbourg Alsace",
-   "short": "RC "
-  },
-  "away": {
-   "id": "525",
-   "name": "FC Lorient",
-   "short": "FCL"
-  }
- },
- {
   "id": "559605",
   "kickoffUtc": "2026-12-05T19:45:00.000Z",
   "status": "scheduled",
@@ -397,6 +377,26 @@
    "id": "533",
    "name": "Le Havre AC",
    "short": "HAC"
+  }
+ },
+ {
+  "id": "559610",
+  "kickoffUtc": "2026-12-05T19:45:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "FL1",
+   "name": "Ligue 1",
+   "country": "France"
+  },
+  "home": {
+   "id": "576",
+   "name": "RC Strasbourg Alsace",
+   "short": "RC "
+  },
+  "away": {
+   "id": "525",
+   "name": "FC Lorient",
+   "short": "FCL"
   }
  },
  {
