@@ -1,21 +1,21 @@
 {
- "settled": 245,
+ "settled": 246,
  "outcome": {
-  "n": 245,
-  "hit": 129,
-  "rate": 0.5265306122448979
+  "n": 246,
+  "hit": 130,
+  "rate": 0.5284552845528455
  },
  "correctScore": {
-  "n": 245,
+  "n": 246,
   "hit": 24,
-  "rate": 0.09795918367346938
+  "rate": 0.0975609756097561
  },
  "goalscorer": {
   "n": 0,
   "hit": 0,
   "rate": null
  },
- "updatedAt": "2026-12-03T04:35:06.069Z",
+ "updatedAt": "2026-12-03T13:14:10.566Z",
  "tracked": [
   {
    "match": "FC Barcelona v Club Atlético de Madrid",
@@ -102,6 +102,17 @@
    "actual": {
     "home": 2,
     "away": 1
+   },
+   "scorers": []
+  },
+  {
+   "match": "Manchester City FC v Leeds United FC",
+   "lockedAt": "2026-12-01T11:58:58.911Z",
+   "pick": "H",
+   "score": "1-1",
+   "actual": {
+    "home": 2,
+    "away": 0
    },
    "scorers": []
   },
@@ -1102,17 +1113,6 @@
    "score": "1-1",
    "actual": {
     "home": 1,
-    "away": 1
-   },
-   "scorers": []
-  },
-  {
-   "match": "Lille OSC v Olympique Lyonnais",
-   "lockedAt": "2026-11-20T13:50:54.083Z",
-   "pick": "H",
-   "score": "0-0",
-   "actual": {
-    "home": 0,
     "away": 1
    },
    "scorers": []

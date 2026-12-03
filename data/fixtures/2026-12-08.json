@@ -1,5 +1,25 @@
 [
  {
+  "id": "575414",
+  "kickoffUtc": "2026-12-08T17:45:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "CL",
+   "name": "UEFA Champions League",
+   "country": "Europe"
+  },
+  "home": {
+   "id": "5720",
+   "name": "Viking FK",
+   "short": "VIK"
+  },
+  "away": {
+   "id": "675",
+   "name": "Feyenoord Rotterdam",
+   "short": "FEY"
+  }
+ },
+ {
   "id": "575413",
   "kickoffUtc": "2026-12-08T17:45:00.000Z",
   "status": "scheduled",
@@ -20,8 +40,8 @@
   }
  },
  {
-  "id": "575414",
-  "kickoffUtc": "2026-12-08T17:45:00.000Z",
+  "id": "575418",
+  "kickoffUtc": "2026-12-08T20:00:00.000Z",
   "status": "scheduled",
   "league": {
    "id": "CL",
@@ -29,14 +49,74 @@
    "country": "Europe"
   },
   "home": {
-   "id": "5720",
-   "name": "Viking FK",
-   "short": "VIK"
+   "id": "113",
+   "name": "SSC Napoli",
+   "short": "NAP"
   },
   "away": {
-   "id": "675",
-   "name": "Feyenoord Rotterdam",
-   "short": "FEY"
+   "id": "851",
+   "name": "Club Brugge KV",
+   "short": "BRU"
+  }
+ },
+ {
+  "id": "575420",
+  "kickoffUtc": "2026-12-08T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "CL",
+   "name": "UEFA Champions League",
+   "country": "Europe"
+  },
+  "home": {
+   "id": "66",
+   "name": "Manchester United FC",
+   "short": "MUN"
+  },
+  "away": {
+   "id": "721",
+   "name": "RB Leipzig",
+   "short": "RBL"
+  }
+ },
+ {
+  "id": "575416",
+  "kickoffUtc": "2026-12-08T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "CL",
+   "name": "UEFA Champions League",
+   "country": "Europe"
+  },
+  "home": {
+   "id": "58",
+   "name": "Aston Villa FC",
+   "short": "AVL"
+  },
+  "away": {
+   "id": "524",
+   "name": "Paris Saint-Germain FC",
+   "short": "PSG"
+  }
+ },
+ {
+  "id": "575419",
+  "kickoffUtc": "2026-12-08T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "CL",
+   "name": "UEFA Champions League",
+   "country": "Europe"
+  },
+  "home": {
+   "id": "100",
+   "name": "AS Roma",
+   "short": "ROM"
+  },
+  "away": {
+   "id": "498",
+   "name": "Sporting Clube de Portugal",
+   "short": "SPO"
   }
  },
  {
@@ -97,86 +177,6 @@
    "id": "930",
    "name": "SK Slavia Praha",
    "short": "SLP"
-  }
- },
- {
-  "id": "575419",
-  "kickoffUtc": "2026-12-08T20:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "CL",
-   "name": "UEFA Champions League",
-   "country": "Europe"
-  },
-  "home": {
-   "id": "100",
-   "name": "AS Roma",
-   "short": "ROM"
-  },
-  "away": {
-   "id": "498",
-   "name": "Sporting Clube de Portugal",
-   "short": "SPO"
-  }
- },
- {
-  "id": "575420",
-  "kickoffUtc": "2026-12-08T20:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "CL",
-   "name": "UEFA Champions League",
-   "country": "Europe"
-  },
-  "home": {
-   "id": "66",
-   "name": "Manchester United FC",
-   "short": "MUN"
-  },
-  "away": {
-   "id": "721",
-   "name": "RB Leipzig",
-   "short": "RBL"
-  }
- },
- {
-  "id": "575416",
-  "kickoffUtc": "2026-12-08T20:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "CL",
-   "name": "UEFA Champions League",
-   "country": "Europe"
-  },
-  "home": {
-   "id": "58",
-   "name": "Aston Villa FC",
-   "short": "AVL"
-  },
-  "away": {
-   "id": "524",
-   "name": "Paris Saint-Germain FC",
-   "short": "PSG"
-  }
- },
- {
-  "id": "575418",
-  "kickoffUtc": "2026-12-08T20:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "CL",
-   "name": "UEFA Champions League",
-   "country": "Europe"
-  },
-  "home": {
-   "id": "113",
-   "name": "SSC Napoli",
-   "short": "NAP"
-  },
-  "away": {
-   "id": "851",
-   "name": "Club Brugge KV",
-   "short": "BRU"
   }
  }
 ]

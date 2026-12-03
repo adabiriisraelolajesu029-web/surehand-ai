@@ -1,0 +1,357 @@
+{
+ "fixtureId": "565882",
+ "kickoffUtc": "2026-12-04T19:30:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "565882",
+   "kickoffUtc": "2026-12-04T19:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "BL1",
+    "name": "Bundesliga",
+    "country": "Germany"
+   },
+   "home": {
+    "id": "5",
+    "name": "FC Bayern München",
+    "short": "FCB"
+   },
+   "away": {
+    "id": "29",
+    "name": "SC Paderborn 07",
+    "short": "SCP"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 2.111111111111111,
+   "awayGoals": 1.3535353535353536
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Hamburger SV",
+     "venue": "A",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "1. FC Köln",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "1. FSV Mainz 05",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Borussia Dortmund",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "SC Freiburg",
+     "venue": "A",
+     "gf": 3,
+     "ga": 1,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "FC Schalke 04",
+     "venue": "H",
+     "gf": 8,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Bayer 04 Leverkusen",
+     "venue": "A",
+     "gf": 0,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Eintracht Frankfurt",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "Borussia Mönchengladbach",
+     "venue": "A",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "Hamburger SV",
+     "venue": "H",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 11,
+     "w": 6,
+     "d": 5,
+     "l": 0,
+     "gf": 30,
+     "ga": 10
+    },
+    "home": {
+     "p": 5,
+     "w": 3,
+     "d": 2,
+     "l": 0,
+     "gf": 21,
+     "ga": 5
+    },
+    "away": {
+     "p": 6,
+     "w": 3,
+     "d": 3,
+     "l": 0,
+     "gf": 9,
+     "ga": 5
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 11,
+     "w": 3,
+     "d": 4,
+     "l": 4,
+     "gf": 16,
+     "ga": 16
+    },
+    "home": {
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 14,
+     "ga": 7
+    },
+    "away": {
+     "p": 5,
+     "w": 0,
+     "d": 3,
+     "l": 2,
+     "gf": 2,
+     "ga": 9
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2020-02-21",
+    "homeId": "5",
+    "awayId": "29",
+    "home": "FC Bayern München",
+    "away": "SC Paderborn 07",
+    "hg": 3,
+    "ag": 2
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "113765",
+    "name": "Michael Olise",
+    "team": "FC Bayern München",
+    "pos": "Offence",
+    "apps": 10,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "22396",
+    "name": "Luis Díaz",
+    "team": "FC Bayern München",
+    "pos": "Offence",
+    "apps": 7,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "8004",
+    "name": "Harry Kane",
+    "team": "FC Bayern München",
+    "pos": "Offence",
+    "apps": 10,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "9541",
+    "name": "Dayot Upamecano",
+    "team": "FC Bayern München",
+    "pos": "Defence",
+    "apps": 11,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "202665",
+    "name": "Aleksandar Pavlović",
+    "team": "FC Bayern München",
+    "pos": "Midfield",
+    "apps": 10,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "176617",
+    "name": "Stefano Marino",
+    "team": "SC Paderborn 07",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "10561",
+    "name": "Steffen Tigges",
+    "team": "SC Paderborn 07",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.873,
+   "draw": 0.093,
+   "awayWin": 0.034,
+   "pick": "H",
+   "confidence": 0.8,
+   "reasoning": "Poisson model: expected goals FC Bayern München 3.00 vs SC Paderborn 07 0.47, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "FC Bayern München at home: 3W-2D-0L, 21 scored and 5 conceded in 5 games.",
+    "SC Paderborn 07 away: 0W-3D-2L, 2 scored and 9 conceded in 5 games.",
+    "League averages this season: home teams 2.11 goals per game, away teams 1.35.",
+    "Recent league form (newest first): FC Bayern München DDWDW, SC Paderborn 07 WLDDW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: FC Bayern München has 5 home games and SC Paderborn 07 5 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "113765",
+    "name": "Michael Olise",
+    "team": "FC Bayern München",
+    "probability": 0.451,
+    "confidence": 0.361,
+    "reasoning": "6 of FC Bayern München's 30 league goals this season (20%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Michael Olise: 6 league goals in 10 appearances this season.",
+     "FC Bayern München have scored 30 league goals in 11 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "22396",
+    "name": "Luis Díaz",
+    "team": "FC Bayern München",
+    "probability": 0.33,
+    "confidence": 0.264,
+    "reasoning": "4 of FC Bayern München's 30 league goals this season (13%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Luis Díaz: 4 league goals in 7 appearances this season.",
+     "FC Bayern München have scored 30 league goals in 11 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "8004",
+    "name": "Harry Kane",
+    "team": "FC Bayern München",
+    "probability": 0.33,
+    "confidence": 0.264,
+    "reasoning": "4 of FC Bayern München's 30 league goals this season (13%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Harry Kane: 4 league goals in 10 appearances this season.",
+     "FC Bayern München have scored 30 league goals in 11 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "2-0",
+    "probability": 0.141
+   },
+   "alternatives": [
+    {
+     "score": "3-0",
+     "probability": 0.141
+    },
+    {
+     "score": "4-0",
+     "probability": 0.106
+    },
+    {
+     "score": "1-0",
+     "probability": 0.094
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "2–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 3.00 (FC Bayern München) and 0.47 (SC Paderborn 07).",
+    "Top scorelines: 2-0 (14.1%), 3-0 (14.1%), 4-0 (10.6%), 1-0 (9.4%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: FC Bayern München has 5 home games and SC Paderborn 07 5 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-03T13:11:36.490Z",
+ "lockedAt": "2026-12-03T13:12:08.273Z",
+ "result": null
+}
