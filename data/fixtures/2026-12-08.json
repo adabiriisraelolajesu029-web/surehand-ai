@@ -40,26 +40,6 @@
   }
  },
  {
-  "id": "575418",
-  "kickoffUtc": "2026-12-08T20:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "CL",
-   "name": "UEFA Champions League",
-   "country": "Europe"
-  },
-  "home": {
-   "id": "113",
-   "name": "SSC Napoli",
-   "short": "NAP"
-  },
-  "away": {
-   "id": "851",
-   "name": "Club Brugge KV",
-   "short": "BRU"
-  }
- },
- {
   "id": "575420",
   "kickoffUtc": "2026-12-08T20:00:00.000Z",
   "status": "scheduled",
@@ -100,7 +80,7 @@
   }
  },
  {
-  "id": "575419",
+  "id": "575418",
   "kickoffUtc": "2026-12-08T20:00:00.000Z",
   "status": "scheduled",
   "league": {
@@ -109,14 +89,14 @@
    "country": "Europe"
   },
   "home": {
-   "id": "100",
-   "name": "AS Roma",
-   "short": "ROM"
+   "id": "113",
+   "name": "SSC Napoli",
+   "short": "NAP"
   },
   "away": {
-   "id": "498",
-   "name": "Sporting Clube de Portugal",
-   "short": "SPO"
+   "id": "851",
+   "name": "Club Brugge KV",
+   "short": "BRU"
   }
  },
  {
@@ -177,6 +157,26 @@
    "id": "930",
    "name": "SK Slavia Praha",
    "short": "SLP"
+  }
+ },
+ {
+  "id": "575419",
+  "kickoffUtc": "2026-12-08T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "CL",
+   "name": "UEFA Champions League",
+   "country": "Europe"
+  },
+  "home": {
+   "id": "100",
+   "name": "AS Roma",
+   "short": "ROM"
+  },
+  "away": {
+   "id": "498",
+   "name": "Sporting Clube de Portugal",
+   "short": "SPO"
   }
  }
 ]
