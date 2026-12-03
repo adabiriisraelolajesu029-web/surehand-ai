@@ -1,22 +1,121 @@
 {
- "settled": 236,
+ "settled": 245,
  "outcome": {
-  "n": 236,
-  "hit": 123,
-  "rate": 0.5211864406779662
+  "n": 245,
+  "hit": 129,
+  "rate": 0.5265306122448979
  },
  "correctScore": {
-  "n": 236,
-  "hit": 22,
-  "rate": 0.09322033898305085
+  "n": 245,
+  "hit": 24,
+  "rate": 0.09795918367346938
  },
  "goalscorer": {
   "n": 0,
   "hit": 0,
   "rate": null
  },
- "updatedAt": "2026-12-02T18:20:54.429Z",
+ "updatedAt": "2026-12-03T04:35:06.069Z",
  "tracked": [
+  {
+   "match": "FC Barcelona v Club Atlético de Madrid",
+   "lockedAt": "2026-12-01T12:01:26.219Z",
+   "pick": "H",
+   "score": "2-1",
+   "actual": {
+    "home": 2,
+    "away": 1
+   },
+   "scorers": []
+  },
+  {
+   "match": "Aston Villa FC v Everton FC",
+   "lockedAt": "2026-12-01T12:00:30.414Z",
+   "pick": "H",
+   "score": "1-0",
+   "actual": {
+    "home": 2,
+    "away": 1
+   },
+   "scorers": []
+  },
+  {
+   "match": "Brentford FC v Arsenal FC",
+   "lockedAt": "2026-12-01T12:00:49.051Z",
+   "pick": "H",
+   "score": "1-0",
+   "actual": {
+    "home": 1,
+    "away": 1
+   },
+   "scorers": []
+  },
+  {
+   "match": "Newcastle United FC v Manchester United FC",
+   "lockedAt": "2026-12-01T12:01:07.865Z",
+   "pick": "H",
+   "score": "1-0",
+   "actual": {
+    "home": 2,
+    "away": 1
+   },
+   "scorers": []
+  },
+  {
+   "match": "AFC Bournemouth v Brighton & Hove Albion FC",
+   "lockedAt": "2026-12-01T12:00:12.163Z",
+   "pick": "A",
+   "score": "1-1",
+   "actual": {
+    "home": 0,
+    "away": 0
+   },
+   "scorers": []
+  },
+  {
+   "match": "Liverpool FC v Sunderland AFC",
+   "lockedAt": "2026-12-01T11:59:53.200Z",
+   "pick": "H",
+   "score": "1-0",
+   "actual": {
+    "home": 2,
+    "away": 1
+   },
+   "scorers": []
+  },
+  {
+   "match": "Hull City AFC v Nottingham Forest FC",
+   "lockedAt": "2026-12-01T11:59:16.022Z",
+   "pick": "H",
+   "score": "1-0",
+   "actual": {
+    "home": 1,
+    "away": 1
+   },
+   "scorers": []
+  },
+  {
+   "match": "Chelsea FC v Crystal Palace FC",
+   "lockedAt": "2026-12-01T11:59:34.559Z",
+   "pick": "H",
+   "score": "2-1",
+   "actual": {
+    "home": 2,
+    "away": 1
+   },
+   "scorers": []
+  },
+  {
+   "match": "Real Sociedad de Fútbol v Real Madrid CF",
+   "lockedAt": "2026-12-01T11:58:28.224Z",
+   "pick": "A",
+   "score": "1-2",
+   "actual": {
+    "home": 0,
+    "away": 4
+   },
+   "scorers": []
+  },
   {
    "match": "Coventry City FC v Ipswich Town FC",
    "lockedAt": "2026-11-30T16:30:48.134Z",
@@ -1015,105 +1114,6 @@
    "actual": {
     "home": 0,
     "away": 1
-   },
-   "scorers": []
-  },
-  {
-   "match": "RC Strasbourg Alsace v Stade Brestois 29",
-   "lockedAt": "2026-11-20T13:51:49.884Z",
-   "pick": "A",
-   "score": "1-2",
-   "actual": {
-    "home": 0,
-    "away": 1
-   },
-   "scorers": []
-  },
-  {
-   "match": "Newcastle United FC v Arsenal FC",
-   "lockedAt": "2026-11-20T13:50:35.438Z",
-   "pick": "A",
-   "score": "0-1",
-   "actual": {
-    "home": 2,
-    "away": 2
-   },
-   "scorers": []
-  },
-  {
-   "match": "Sevilla FC v Real Betis Balompié",
-   "lockedAt": "2026-11-20T13:50:05.249Z",
-   "pick": "A",
-   "score": "1-1",
-   "actual": {
-    "home": 1,
-    "away": 1
-   },
-   "scorers": []
-  },
-  {
-   "match": "FC Schalke 04 v VfB Stuttgart",
-   "lockedAt": "2026-11-20T13:49:34.551Z",
-   "pick": "A",
-   "score": "0-0",
-   "actual": {
-    "home": 0,
-    "away": 0
-   },
-   "scorers": []
-  },
-  {
-   "match": "Parma Calcio 1913 v AS Roma",
-   "lockedAt": "2026-11-20T13:49:07.698Z",
-   "pick": "A",
-   "score": "0-2",
-   "actual": {
-    "home": 1,
-    "away": 5
-   },
-   "scorers": []
-  },
-  {
-   "match": "OGC Nice v Paris Saint-Germain FC",
-   "lockedAt": "2026-11-20T13:48:32.343Z",
-   "pick": "A",
-   "score": "1-1",
-   "actual": {
-    "home": 2,
-    "away": 3
-   },
-   "scorers": []
-  },
-  {
-   "match": "Rayo Vallecano de Madrid v Valencia CF",
-   "lockedAt": "2026-11-20T04:09:58.460Z",
-   "pick": "H",
-   "score": "1-0",
-   "actual": {
-    "home": 0,
-    "away": 1
-   },
-   "scorers": []
-  },
-  {
-   "match": "Chelsea FC v Leeds United FC",
-   "lockedAt": "2026-11-20T04:09:39.848Z",
-   "pick": "H",
-   "score": "1-0",
-   "actual": {
-    "home": 1,
-    "away": 4
-   },
-   "scorers": []
-  },
-  {
-   "match": "Aston Villa FC v Sunderland AFC",
-   "lockedAt": "2026-11-20T04:09:02.695Z",
-   "pick": "H",
-   "score": "2-1",
-   "actual": {
-    "home": 0,
-    "away": 0
    },
    "scorers": []
   }
