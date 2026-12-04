@@ -1,22 +1,33 @@
 {
- "settled": 246,
+ "settled": 247,
  "outcome": {
-  "n": 246,
+  "n": 247,
   "hit": 130,
-  "rate": 0.5284552845528455
+  "rate": 0.5263157894736842
  },
  "correctScore": {
-  "n": 246,
+  "n": 247,
   "hit": 24,
-  "rate": 0.0975609756097561
+  "rate": 0.09716599190283401
  },
  "goalscorer": {
   "n": 0,
   "hit": 0,
   "rate": null
  },
- "updatedAt": "2026-12-03T22:11:35.170Z",
+ "updatedAt": "2026-12-04T05:49:25.516Z",
  "tracked": [
+  {
+   "match": "Tottenham Hotspur FC v Fulham FC",
+   "lockedAt": "2026-12-02T08:37:08.026Z",
+   "pick": "H",
+   "score": "0-0",
+   "actual": {
+    "home": 1,
+    "away": 1
+   },
+   "scorers": []
+  },
   {
    "match": "FC Barcelona v Club Atlético de Madrid",
    "lockedAt": "2026-12-01T12:01:26.219Z",
@@ -1100,17 +1111,6 @@
    "lockedAt": "2026-11-20T13:51:31.288Z",
    "pick": "H",
    "score": "2-1",
-   "actual": {
-    "home": 1,
-    "away": 1
-   },
-   "scorers": []
-  },
-  {
-   "match": "Racing Club de Lens v Toulouse FC",
-   "lockedAt": "2026-11-20T13:52:08.504Z",
-   "pick": "H",
-   "score": "1-1",
    "actual": {
     "home": 1,
     "away": 1

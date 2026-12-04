@@ -1,0 +1,393 @@
+{
+ "fixtureId": "559606",
+ "kickoffUtc": "2026-12-05T16:15:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "559606",
+   "kickoffUtc": "2026-12-05T16:15:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "FL1",
+    "name": "Ligue 1",
+    "country": "France"
+   },
+   "home": {
+    "id": "521",
+    "name": "Lille OSC",
+    "short": "LIL"
+   },
+   "away": {
+    "id": "519",
+    "name": "AJ Auxerre",
+    "short": "AJA"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.6388888888888888,
+   "awayGoals": 1.3703703703703705
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Le Mans FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Olympique Lyonnais",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "Stade Rennais FC 1901",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Racing Club de Lens",
+     "venue": "H",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "AS Monaco FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Olympique de Marseille",
+     "venue": "H",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "AS Monaco FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Paris FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "RC Strasbourg Alsace",
+     "venue": "A",
+     "gf": 1,
+     "ga": 5,
+     "res": "L"
+    },
+    {
+     "opp": "Le Mans FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 12,
+     "w": 6,
+     "d": 3,
+     "l": 3,
+     "gf": 15,
+     "ga": 10
+    },
+    "home": {
+     "p": 6,
+     "w": 3,
+     "d": 2,
+     "l": 1,
+     "gf": 7,
+     "ga": 4
+    },
+    "away": {
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 8,
+     "ga": 6
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 12,
+     "w": 3,
+     "d": 2,
+     "l": 7,
+     "gf": 14,
+     "ga": 27
+    },
+    "home": {
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 5,
+     "ga": 8
+    },
+    "away": {
+     "p": 6,
+     "w": 1,
+     "d": 1,
+     "l": 4,
+     "gf": 9,
+     "ga": 19
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-05-17",
+    "homeId": "521",
+    "awayId": "519",
+    "home": "Lille OSC",
+    "away": "AJ Auxerre",
+    "hg": 0,
+    "ag": 2
+   },
+   {
+    "date": "2025-12-14",
+    "homeId": "519",
+    "awayId": "521",
+    "home": "AJ Auxerre",
+    "away": "Lille OSC",
+    "hg": 3,
+    "ag": 4
+   },
+   {
+    "date": "2025-04-20",
+    "homeId": "521",
+    "awayId": "519",
+    "home": "Lille OSC",
+    "away": "AJ Auxerre",
+    "hg": 3,
+    "ag": 1
+   },
+   {
+    "date": "2025-01-10",
+    "homeId": "519",
+    "awayId": "521",
+    "home": "AJ Auxerre",
+    "away": "Lille OSC",
+    "hg": 0,
+    "ag": 0
+   },
+   {
+    "date": "2023-04-22",
+    "homeId": "519",
+    "awayId": "521",
+    "home": "AJ Auxerre",
+    "away": "Lille OSC",
+    "hg": 1,
+    "ag": 1
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "3371",
+    "name": "Olivier Giroud",
+    "team": "Lille OSC",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "119460",
+    "name": "Ayase Ueda",
+    "team": "Lille OSC",
+    "pos": "Offence",
+    "apps": 6,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "188087",
+    "name": "Tiago Santos",
+    "team": "Lille OSC",
+    "pos": "Defence",
+    "apps": 6,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "151295",
+    "name": "Dilane Bakwa",
+    "team": "Lille OSC",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "218468",
+    "name": "Ethan Mbappé",
+    "team": "Lille OSC",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "128242",
+    "name": "Cameron Archer",
+    "team": "AJ Auxerre",
+    "pos": "Offence",
+    "apps": 10,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "4289",
+    "name": "Daniel Namaso",
+    "team": "AJ Auxerre",
+    "pos": "Offence",
+    "apps": 10,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.72,
+   "draw": 0.179,
+   "awayWin": 0.102,
+   "pick": "H",
+   "confidence": 0.72,
+   "reasoning": "Poisson model: expected goals Lille OSC 2.19 vs AJ Auxerre 0.68, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Lille OSC at home: 3W-2D-1L, 7 scored and 4 conceded in 6 games.",
+    "AJ Auxerre away: 1W-1D-4L, 9 scored and 19 conceded in 6 games.",
+    "League averages this season: home teams 1.64 goals per game, away teams 1.37.",
+    "Recent league form (newest first): Lille OSC LLWWD, AJ Auxerre LDLLD (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Lille OSC has 6 home games and AJ Auxerre 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "3371",
+    "name": "Olivier Giroud",
+    "team": "Lille OSC",
+    "probability": 0.354,
+    "confidence": 0.283,
+    "reasoning": "3 of Lille OSC's 15 league goals this season (20%), applied to the 2.19 goals the model expects from them here.",
+    "evidence": [
+     "Olivier Giroud: 3 league goals in 12 appearances this season.",
+     "Lille OSC have scored 15 league goals in 12 games; the model expects 2.19 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "119460",
+    "name": "Ayase Ueda",
+    "team": "Lille OSC",
+    "probability": 0.354,
+    "confidence": 0.283,
+    "reasoning": "3 of Lille OSC's 15 league goals this season (20%), applied to the 2.19 goals the model expects from them here.",
+    "evidence": [
+     "Ayase Ueda: 3 league goals in 6 appearances this season.",
+     "Lille OSC have scored 15 league goals in 12 games; the model expects 2.19 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "188087",
+    "name": "Tiago Santos",
+    "team": "Lille OSC",
+    "probability": 0.253,
+    "confidence": 0.202,
+    "reasoning": "2 of Lille OSC's 15 league goals this season (13%), applied to the 2.19 goals the model expects from them here.",
+    "evidence": [
+     "Tiago Santos: 2 league goals in 6 appearances this season.",
+     "Lille OSC have scored 15 league goals in 12 games; the model expects 2.19 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "2-0",
+    "probability": 0.136
+   },
+   "alternatives": [
+    {
+     "score": "1-0",
+     "probability": 0.124
+    },
+    {
+     "score": "3-0",
+     "probability": 0.099
+    },
+    {
+     "score": "2-1",
+     "probability": 0.093
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "2–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 2.19 (Lille OSC) and 0.68 (AJ Auxerre).",
+    "Top scorelines: 2-0 (13.6%), 1-0 (12.4%), 3-0 (9.9%), 2-1 (9.3%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Lille OSC has 6 home games and AJ Auxerre 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-04T05:47:08.853Z",
+ "lockedAt": "2026-12-04T05:47:40.714Z",
+ "result": null
+}

@@ -1,0 +1,403 @@
+{
+ "fixtureId": "565883",
+ "kickoffUtc": "2026-12-05T14:30:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "565883",
+   "kickoffUtc": "2026-12-05T14:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "BL1",
+    "name": "Bundesliga",
+    "country": "Germany"
+   },
+   "home": {
+    "id": "16",
+    "name": "FC Augsburg",
+    "short": "FCA"
+   },
+   "away": {
+    "id": "1",
+    "name": "1. FC Köln",
+    "short": "KOE"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 2.111111111111111,
+   "awayGoals": 1.3535353535353536
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "TSG 1899 Hoffenheim",
+     "venue": "A",
+     "gf": 4,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "1. FSV Mainz 05",
+     "venue": "H",
+     "gf": 3,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "RB Leipzig",
+     "venue": "A",
+     "gf": 2,
+     "ga": 5,
+     "res": "L"
+    },
+    {
+     "opp": "SC Freiburg",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "1. FC Union Berlin",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    }
+   ],
+   "away": [
+    {
+     "opp": "SV 07 Elversberg",
+     "venue": "H",
+     "gf": 5,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "FC Bayern München",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Bayer 04 Leverkusen",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "1. FC Union Berlin",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "FC Schalke 04",
+     "venue": "H",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 11,
+     "w": 4,
+     "d": 3,
+     "l": 4,
+     "gf": 27,
+     "ga": 21
+    },
+    "home": {
+     "p": 6,
+     "w": 2,
+     "d": 3,
+     "l": 1,
+     "gf": 12,
+     "ga": 8
+    },
+    "away": {
+     "p": 5,
+     "w": 2,
+     "d": 0,
+     "l": 3,
+     "gf": 15,
+     "ga": 13
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 11,
+     "w": 3,
+     "d": 4,
+     "l": 4,
+     "gf": 16,
+     "ga": 15
+    },
+    "home": {
+     "p": 6,
+     "w": 3,
+     "d": 2,
+     "l": 1,
+     "gf": 12,
+     "ga": 6
+    },
+    "away": {
+     "p": 5,
+     "w": 0,
+     "d": 2,
+     "l": 3,
+     "gf": 4,
+     "ga": 9
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-02-27",
+    "homeId": "16",
+    "awayId": "1",
+    "home": "FC Augsburg",
+    "away": "1. FC Köln",
+    "hg": 2,
+    "ag": 0
+   },
+   {
+    "date": "2025-10-18",
+    "homeId": "1",
+    "awayId": "16",
+    "home": "1. FC Köln",
+    "away": "FC Augsburg",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "date": "2024-03-31",
+    "homeId": "16",
+    "awayId": "1",
+    "home": "FC Augsburg",
+    "away": "1. FC Köln",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "date": "2023-11-04",
+    "homeId": "1",
+    "awayId": "16",
+    "home": "1. FC Köln",
+    "away": "FC Augsburg",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "date": "2023-04-08",
+    "homeId": "16",
+    "awayId": "1",
+    "home": "FC Augsburg",
+    "away": "1. FC Köln",
+    "hg": 1,
+    "ag": 3
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "6661",
+    "name": "Michael Gregoritsch",
+    "team": "FC Augsburg",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 7,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "65692",
+    "name": "Robin Fellhauer",
+    "team": "FC Augsburg",
+    "pos": "Midfield",
+    "apps": 11,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "152692",
+    "name": "Fabian Rieder",
+    "team": "FC Augsburg",
+    "pos": "Midfield",
+    "apps": 11,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "175963",
+    "name": "Anton Kade",
+    "team": "FC Augsburg",
+    "pos": "Midfield",
+    "apps": 8,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "178772",
+    "name": "Rodrigo Ribeiro",
+    "team": "FC Augsburg",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "247659",
+    "name": "Said El Mala",
+    "team": "1. FC Köln",
+    "pos": "Offence",
+    "apps": 10,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "65441",
+    "name": "Marius Bülter",
+    "team": "1. FC Köln",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "9848",
+    "name": "Thijs Dallinga",
+    "team": "1. FC Köln",
+    "pos": "Offence",
+    "apps": 3,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.605,
+   "draw": 0.214,
+   "awayWin": 0.181,
+   "pick": "H",
+   "confidence": 0.605,
+   "reasoning": "Poisson model: expected goals FC Augsburg 1.97 vs 1. FC Köln 0.98, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "FC Augsburg at home: 2W-3D-1L, 12 scored and 8 conceded in 6 games.",
+    "1. FC Köln away: 0W-2D-3L, 4 scored and 9 conceded in 5 games.",
+    "League averages this season: home teams 2.11 goals per game, away teams 1.35.",
+    "Recent league form (newest first): FC Augsburg WWLLD, 1. FC Köln WDLDD (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: FC Augsburg has 6 home games and 1. FC Köln 5 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "6661",
+    "name": "Michael Gregoritsch",
+    "team": "FC Augsburg",
+    "probability": 0.401,
+    "confidence": 0.32,
+    "reasoning": "7 of FC Augsburg's 27 league goals this season (26%), applied to the 1.97 goals the model expects from them here.",
+    "evidence": [
+     "Michael Gregoritsch: 7 league goals in 11 appearances this season.",
+     "FC Augsburg have scored 27 league goals in 11 games; the model expects 1.97 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "247659",
+    "name": "Said El Mala",
+    "team": "1. FC Köln",
+    "probability": 0.264,
+    "confidence": 0.211,
+    "reasoning": "5 of 1. FC Köln's 16 league goals this season (31%), applied to the 0.98 goals the model expects from them here.",
+    "evidence": [
+     "Said El Mala: 5 league goals in 10 appearances this season.",
+     "1. FC Köln have scored 16 league goals in 11 games; the model expects 0.98 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "65692",
+    "name": "Robin Fellhauer",
+    "team": "FC Augsburg",
+    "probability": 0.197,
+    "confidence": 0.158,
+    "reasoning": "3 of FC Augsburg's 27 league goals this season (11%), applied to the 1.97 goals the model expects from them here.",
+    "evidence": [
+     "Robin Fellhauer: 3 league goals in 11 appearances this season.",
+     "FC Augsburg have scored 27 league goals in 11 games; the model expects 1.97 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "1-0",
+    "probability": 0.103
+   },
+   "alternatives": [
+    {
+     "score": "2-0",
+     "probability": 0.102
+    },
+    {
+     "score": "1-1",
+     "probability": 0.101
+    },
+    {
+     "score": "2-1",
+     "probability": 0.1
+    }
+   ],
+   "confidence": 0.257,
+   "reasoning": "1–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 1.97 (FC Augsburg) and 0.98 (1. FC Köln).",
+    "Top scorelines: 1-0 (10.3%), 2-0 (10.2%), 1-1 (10.1%), 2-1 (10.0%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: FC Augsburg has 6 home games and 1. FC Köln 5 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-04T05:44:58.702Z",
+ "lockedAt": "2026-12-04T05:45:17.305Z",
+ "result": null
+}

@@ -1,0 +1,202 @@
+[
+ {
+  "id": "575423",
+  "kickoffUtc": "2026-12-09T17:45:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "CL",
+   "name": "UEFA Champions League",
+   "country": "Europe"
+  },
+  "home": {
+   "id": "7509",
+   "name": "ŠK Slovan Bratislava",
+   "short": "SBA"
+  },
+  "away": {
+   "id": "1887",
+   "name": "FK Shakhtar Donetsk",
+   "short": "SHD"
+  }
+ },
+ {
+  "id": "575422",
+  "kickoffUtc": "2026-12-09T17:45:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "CL",
+   "name": "UEFA Champions League",
+   "country": "Europe"
+  },
+  "home": {
+   "id": "90",
+   "name": "Real Betis Balompié",
+   "short": "BET"
+  },
+  "away": {
+   "id": "7397",
+   "name": "Como 1907",
+   "short": "COM"
+  }
+ },
+ {
+  "id": "564698",
+  "kickoffUtc": "2026-12-09T19:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PD",
+   "name": "Primera Division",
+   "country": "Spain"
+  },
+  "home": {
+   "id": "87",
+   "name": "Rayo Vallecano de Madrid",
+   "short": "RAY"
+  },
+  "away": {
+   "id": "77",
+   "name": "Athletic Club",
+   "short": "ATH"
+  }
+ },
+ {
+  "id": "575290",
+  "kickoffUtc": "2026-12-09T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "CL",
+   "name": "UEFA Champions League",
+   "country": "Europe"
+  },
+  "home": {
+   "id": "674",
+   "name": "PSV",
+   "short": "PSV"
+  },
+  "away": {
+   "id": "78",
+   "name": "Club Atlético de Madrid",
+   "short": "ATL"
+  }
+ },
+ {
+  "id": "575315",
+  "kickoffUtc": "2026-12-09T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "CL",
+   "name": "UEFA Champions League",
+   "country": "Europe"
+  },
+  "home": {
+   "id": "546",
+   "name": "Racing Club de Lens",
+   "short": "RCL"
+  },
+  "away": {
+   "id": "5721",
+   "name": "FK Bodø/Glimt",
+   "short": "FK"
+  }
+ },
+ {
+  "id": "575280",
+  "kickoffUtc": "2026-12-09T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "CL",
+   "name": "UEFA Champions League",
+   "country": "Europe"
+  },
+  "home": {
+   "id": "57",
+   "name": "Arsenal FC",
+   "short": "ARS"
+  },
+  "away": {
+   "id": "86",
+   "name": "Real Madrid CF",
+   "short": "RMA"
+  }
+ },
+ {
+  "id": "575322",
+  "kickoffUtc": "2026-12-09T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "CL",
+   "name": "UEFA Champions League",
+   "country": "Europe"
+  },
+  "home": {
+   "id": "10",
+   "name": "VfB Stuttgart",
+   "short": "VFB"
+  },
+  "away": {
+   "id": "521",
+   "name": "Lille OSC",
+   "short": "LIL"
+  }
+ },
+ {
+  "id": "575295",
+  "kickoffUtc": "2026-12-09T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "CL",
+   "name": "UEFA Champions League",
+   "country": "Europe"
+  },
+  "home": {
+   "id": "64",
+   "name": "Liverpool FC",
+   "short": "LIV"
+  },
+  "away": {
+   "id": "503",
+   "name": "FC Porto",
+   "short": "FCP"
+  }
+ },
+ {
+  "id": "575317",
+  "kickoffUtc": "2026-12-09T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "CL",
+   "name": "UEFA Champions League",
+   "country": "Europe"
+  },
+  "home": {
+   "id": "2016",
+   "name": "LASK Linz",
+   "short": "LIN"
+  },
+  "away": {
+   "id": "613",
+   "name": "Fenerbahçe SK",
+   "short": "FEN"
+  }
+ },
+ {
+  "id": "575286",
+  "kickoffUtc": "2026-12-09T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "CL",
+   "name": "UEFA Champions League",
+   "country": "Europe"
+  },
+  "home": {
+   "id": "4",
+   "name": "Borussia Dortmund",
+   "short": "BVB"
+  },
+  "away": {
+   "id": "108",
+   "name": "FC Internazionale Milano",
+   "short": "INT"
+  }
+ }
+]

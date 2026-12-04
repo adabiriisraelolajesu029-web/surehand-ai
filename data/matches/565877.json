@@ -1,0 +1,383 @@
+{
+ "fixtureId": "565877",
+ "kickoffUtc": "2026-12-05T14:30:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "565877",
+   "kickoffUtc": "2026-12-05T14:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "BL1",
+    "name": "Bundesliga",
+    "country": "Germany"
+   },
+   "home": {
+    "id": "3",
+    "name": "Bayer 04 Leverkusen",
+    "short": "B04"
+   },
+   "away": {
+    "id": "18",
+    "name": "Borussia Mönchengladbach",
+    "short": "BMG"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 2.111111111111111,
+   "awayGoals": 1.3535353535353536
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Borussia Dortmund",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "SC Paderborn 07",
+     "venue": "H",
+     "gf": 4,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "1. FC Köln",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "VfB Stuttgart",
+     "venue": "H",
+     "gf": 2,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "TSG 1899 Hoffenheim",
+     "venue": "A",
+     "gf": 0,
+     "ga": 3,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "SV Werder Bremen",
+     "venue": "A",
+     "gf": 3,
+     "ga": 3,
+     "res": "D"
+    },
+    {
+     "opp": "Borussia Dortmund",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "Hamburger SV",
+     "venue": "A",
+     "gf": 1,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "SC Paderborn 07",
+     "venue": "H",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "VfB Stuttgart",
+     "venue": "A",
+     "gf": 3,
+     "ga": 2,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 11,
+     "w": 7,
+     "d": 1,
+     "l": 3,
+     "gf": 26,
+     "ga": 18
+    },
+    "home": {
+     "p": 5,
+     "w": 4,
+     "d": 0,
+     "l": 1,
+     "gf": 14,
+     "ga": 5
+    },
+    "away": {
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 12,
+     "ga": 13
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 11,
+     "w": 1,
+     "d": 2,
+     "l": 8,
+     "gf": 15,
+     "ga": 29
+    },
+    "home": {
+     "p": 5,
+     "w": 0,
+     "d": 1,
+     "l": 4,
+     "gf": 7,
+     "ga": 11
+    },
+    "away": {
+     "p": 6,
+     "w": 1,
+     "d": 1,
+     "l": 4,
+     "gf": 8,
+     "ga": 18
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-02-07",
+    "homeId": "18",
+    "awayId": "3",
+    "home": "Borussia Mönchengladbach",
+    "away": "Bayer 04 Leverkusen",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "date": "2025-09-21",
+    "homeId": "3",
+    "awayId": "18",
+    "home": "Bayer 04 Leverkusen",
+    "away": "Borussia Mönchengladbach",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "date": "2025-01-18",
+    "homeId": "3",
+    "awayId": "18",
+    "home": "Bayer 04 Leverkusen",
+    "away": "Borussia Mönchengladbach",
+    "hg": 3,
+    "ag": 1
+   },
+   {
+    "date": "2024-08-23",
+    "homeId": "18",
+    "awayId": "3",
+    "home": "Borussia Mönchengladbach",
+    "away": "Bayer 04 Leverkusen",
+    "hg": 2,
+    "ag": 3
+   },
+   {
+    "date": "2024-01-27",
+    "homeId": "3",
+    "awayId": "18",
+    "home": "Bayer 04 Leverkusen",
+    "away": "Borussia Mönchengladbach",
+    "hg": 0,
+    "ag": 0
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "1826",
+    "name": "Patrik Schick",
+    "team": "Bayer 04 Leverkusen",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 10,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "154228",
+    "name": "Nicolás Ezequiel Fernández",
+    "team": "Bayer 04 Leverkusen",
+    "pos": "Defence",
+    "apps": 11,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "202532",
+    "name": "Ibrahim Maza",
+    "team": "Bayer 04 Leverkusen",
+    "pos": "Midfield",
+    "apps": 11,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "274045",
+    "name": "Christian Kofane",
+    "team": "Bayer 04 Leverkusen",
+    "pos": "Offence",
+    "apps": 6,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "82442",
+    "name": "Joseph Scally",
+    "team": "Borussia Mönchengladbach",
+    "pos": "Defence",
+    "apps": 11,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "188201",
+    "name": "Hugo Bolin",
+    "team": "Borussia Mönchengladbach",
+    "pos": "Offence",
+    "apps": 7,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.771,
+   "draw": 0.133,
+   "awayWin": 0.097,
+   "pick": "H",
+   "confidence": 0.771,
+   "reasoning": "Poisson model: expected goals Bayer 04 Leverkusen 3.00 vs Borussia Mönchengladbach 1.02, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Bayer 04 Leverkusen at home: 4W-0D-1L, 14 scored and 5 conceded in 5 games.",
+    "Borussia Mönchengladbach away: 1W-1D-4L, 8 scored and 18 conceded in 6 games.",
+    "League averages this season: home teams 2.11 goals per game, away teams 1.35.",
+    "Recent league form (newest first): Bayer 04 Leverkusen WWWLL, Borussia Mönchengladbach DLLDW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Bayer 04 Leverkusen has 5 home games and Borussia Mönchengladbach 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "1826",
+    "name": "Patrik Schick",
+    "team": "Bayer 04 Leverkusen",
+    "probability": 0.685,
+    "confidence": 0.4,
+    "reasoning": "10 of Bayer 04 Leverkusen's 26 league goals this season (38%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Patrik Schick: 10 league goals in 11 appearances this season.",
+     "Bayer 04 Leverkusen have scored 26 league goals in 11 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "154228",
+    "name": "Nicolás Ezequiel Fernández",
+    "team": "Bayer 04 Leverkusen",
+    "probability": 0.293,
+    "confidence": 0.234,
+    "reasoning": "3 of Bayer 04 Leverkusen's 26 league goals this season (12%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Nicolás Ezequiel Fernández: 3 league goals in 11 appearances this season.",
+     "Bayer 04 Leverkusen have scored 26 league goals in 11 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "202532",
+    "name": "Ibrahim Maza",
+    "team": "Bayer 04 Leverkusen",
+    "probability": 0.293,
+    "confidence": 0.234,
+    "reasoning": "3 of Bayer 04 Leverkusen's 26 league goals this season (12%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Ibrahim Maza: 3 league goals in 11 appearances this season.",
+     "Bayer 04 Leverkusen have scored 26 league goals in 11 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "2-1",
+    "probability": 0.083
+   },
+   "alternatives": [
+    {
+     "score": "3-1",
+     "probability": 0.083
+    },
+    {
+     "score": "2-0",
+     "probability": 0.081
+    },
+    {
+     "score": "3-0",
+     "probability": 0.081
+    }
+   ],
+   "confidence": 0.207,
+   "reasoning": "2–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 3.00 (Bayer 04 Leverkusen) and 1.02 (Borussia Mönchengladbach).",
+    "Top scorelines: 2-1 (8.3%), 3-1 (8.3%), 2-0 (8.1%), 3-0 (8.1%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Bayer 04 Leverkusen has 5 home games and Borussia Mönchengladbach 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-04T05:45:17.306Z",
+ "lockedAt": "2026-12-04T05:45:35.918Z",
+ "result": null
+}

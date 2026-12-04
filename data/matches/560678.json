@@ -1,0 +1,346 @@
+{
+ "fixtureId": "560678",
+ "kickoffUtc": "2026-12-05T15:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "560678",
+   "kickoffUtc": "2026-12-05T15:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "1044",
+    "name": "AFC Bournemouth",
+    "short": "BOU"
+   },
+   "away": {
+    "id": "322",
+    "name": "Hull City AFC",
+    "short": "HUL"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.5615384615384615,
+   "awayGoals": 1.1923076923076923
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Brighton & Hove Albion FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "Fulham FC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Nottingham Forest FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Ipswich Town FC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Leeds United FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Nottingham Forest FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Crystal Palace FC",
+     "venue": "A",
+     "gf": 3,
+     "ga": 2,
+     "res": "W"
+    },
+    {
+     "opp": "Brighton & Hove Albion FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Arsenal FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "Ipswich Town FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 13,
+     "w": 6,
+     "d": 4,
+     "l": 3,
+     "gf": 20,
+     "ga": 15
+    },
+    "home": {
+     "p": 7,
+     "w": 3,
+     "d": 3,
+     "l": 1,
+     "gf": 9,
+     "ga": 4
+    },
+    "away": {
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 11,
+     "ga": 11
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 13,
+     "w": 4,
+     "d": 6,
+     "l": 3,
+     "gf": 17,
+     "ga": 14
+    },
+    "home": {
+     "p": 7,
+     "w": 2,
+     "d": 5,
+     "l": 0,
+     "gf": 10,
+     "ga": 6
+    },
+    "away": {
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 7,
+     "ga": 8
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2022-01-22",
+    "homeId": "1044",
+    "awayId": "322",
+    "home": "AFC Bournemouth",
+    "away": "Hull City AFC",
+    "hg": 0,
+    "ag": 1
+   },
+   {
+    "date": "2021-08-28",
+    "homeId": "322",
+    "awayId": "1044",
+    "home": "Hull City AFC",
+    "away": "AFC Bournemouth",
+    "hg": 0,
+    "ag": 0
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "6396",
+    "name": "Marcus Tavernier",
+    "team": "AFC Bournemouth",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "131260",
+    "name": "Evanilson",
+    "team": "AFC Bournemouth",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "7561",
+    "name": "Justin Kluivert",
+    "team": "AFC Bournemouth",
+    "pos": "Midfield",
+    "apps": 10,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "4359",
+    "name": "Oliver McBurnie",
+    "team": "Hull City AFC",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "213072",
+    "name": "Mohamed Belloumi",
+    "team": "Hull City AFC",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.479,
+   "draw": 0.304,
+   "awayWin": 0.217,
+   "pick": "H",
+   "confidence": 0.479,
+   "reasoning": "Poisson model: expected goals AFC Bournemouth 1.20 vs Hull City AFC 0.70, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "AFC Bournemouth at home: 3W-3D-1L, 9 scored and 4 conceded in 7 games.",
+    "Hull City AFC away: 2W-1D-3L, 7 scored and 8 conceded in 6 games.",
+    "League averages this season: home teams 1.56 goals per game, away teams 1.19.",
+    "Recent league form (newest first): AFC Bournemouth DWWWW, Hull City AFC DWWLD (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: AFC Bournemouth has 7 home games and Hull City AFC 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "6396",
+    "name": "Marcus Tavernier",
+    "team": "AFC Bournemouth",
+    "probability": 0.302,
+    "confidence": 0.242,
+    "reasoning": "6 of AFC Bournemouth's 20 league goals this season (30%), applied to the 1.20 goals the model expects from them here.",
+    "evidence": [
+     "Marcus Tavernier: 6 league goals in 13 appearances this season.",
+     "AFC Bournemouth have scored 20 league goals in 13 games; the model expects 1.20 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "131260",
+    "name": "Evanilson",
+    "team": "AFC Bournemouth",
+    "probability": 0.302,
+    "confidence": 0.242,
+    "reasoning": "6 of AFC Bournemouth's 20 league goals this season (30%), applied to the 1.20 goals the model expects from them here.",
+    "evidence": [
+     "Evanilson: 6 league goals in 13 appearances this season.",
+     "AFC Bournemouth have scored 20 league goals in 13 games; the model expects 1.20 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "4359",
+    "name": "Oliver McBurnie",
+    "team": "Hull City AFC",
+    "probability": 0.22,
+    "confidence": 0.176,
+    "reasoning": "6 of Hull City AFC's 17 league goals this season (35%), applied to the 0.70 goals the model expects from them here.",
+    "evidence": [
+     "Oliver McBurnie: 6 league goals in 13 appearances this season.",
+     "Hull City AFC have scored 17 league goals in 13 games; the model expects 0.70 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "1-0",
+    "probability": 0.179
+   },
+   "alternatives": [
+    {
+     "score": "0-0",
+     "probability": 0.149
+    },
+    {
+     "score": "1-1",
+     "probability": 0.126
+    },
+    {
+     "score": "2-0",
+     "probability": 0.107
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "1–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 1.20 (AFC Bournemouth) and 0.70 (Hull City AFC).",
+    "Top scorelines: 1-0 (17.9%), 0-0 (14.9%), 1-1 (12.6%), 2-0 (10.7%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: AFC Bournemouth has 7 home games and Hull City AFC 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-04T05:45:35.918Z",
+ "lockedAt": "2026-12-04T05:45:54.432Z",
+ "result": null
+}

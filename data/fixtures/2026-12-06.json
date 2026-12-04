@@ -40,6 +40,26 @@
   }
  },
  {
+  "id": "560681",
+  "kickoffUtc": "2026-12-06T14:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "62",
+   "name": "Everton FC",
+   "short": "EVE"
+  },
+  "away": {
+   "id": "63",
+   "name": "Fulham FC",
+   "short": "FUL"
+  }
+ },
+ {
   "id": "560675",
   "kickoffUtc": "2026-12-06T14:00:00.000Z",
   "status": "scheduled",
@@ -97,26 +117,6 @@
    "id": "102",
    "name": "Atalanta BC",
    "short": "ATA"
-  }
- },
- {
-  "id": "560681",
-  "kickoffUtc": "2026-12-06T14:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "PL",
-   "name": "Premier League",
-   "country": "England"
-  },
-  "home": {
-   "id": "62",
-   "name": "Everton FC",
-   "short": "EVE"
-  },
-  "away": {
-   "id": "63",
-   "name": "Fulham FC",
-   "short": "FUL"
   }
  },
  {
@@ -180,26 +180,6 @@
   }
  },
  {
-  "id": "565880",
-  "kickoffUtc": "2026-12-06T16:30:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "BL1",
-   "name": "Bundesliga",
-   "country": "Germany"
-  },
-  "home": {
-   "id": "719",
-   "name": "SV 07 Elversberg",
-   "short": "ELV"
-  },
-  "away": {
-   "id": "10",
-   "name": "VfB Stuttgart",
-   "short": "VFB"
-  }
- },
- {
   "id": "560672",
   "kickoffUtc": "2026-12-06T16:30:00.000Z",
   "status": "scheduled",
@@ -217,6 +197,26 @@
    "id": "57",
    "name": "Arsenal FC",
    "short": "ARS"
+  }
+ },
+ {
+  "id": "565880",
+  "kickoffUtc": "2026-12-06T16:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "BL1",
+   "name": "Bundesliga",
+   "country": "Germany"
+  },
+  "home": {
+   "id": "719",
+   "name": "SV 07 Elversberg",
+   "short": "ELV"
+  },
+  "away": {
+   "id": "10",
+   "name": "VfB Stuttgart",
+   "short": "VFB"
   }
  },
  {

@@ -1,0 +1,366 @@
+{
+ "fixtureId": "558507",
+ "kickoffUtc": "2026-12-05T14:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "558507",
+   "kickoffUtc": "2026-12-05T14:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "SA",
+    "name": "Serie A",
+    "country": "Italy"
+   },
+   "home": {
+    "id": "5911",
+    "name": "AC Monza",
+    "short": "MON"
+   },
+   "away": {
+    "id": "7397",
+    "name": "Como 1907",
+    "short": "COM"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.6692307692307693,
+   "awayGoals": 1.4153846153846155
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "AS Roma",
+     "venue": "A",
+     "gf": 0,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "ACF Fiorentina",
+     "venue": "H",
+     "gf": 3,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Atalanta BC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "Bologna FC 1909",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "SSC Napoli",
+     "venue": "H",
+     "gf": 1,
+     "ga": 4,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Juventus FC",
+     "venue": "H",
+     "gf": 3,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Cagliari Calcio",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "FC Internazionale Milano",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Venezia FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Torino FC",
+     "venue": "A",
+     "gf": 3,
+     "ga": 1,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 13,
+     "w": 3,
+     "d": 1,
+     "l": 9,
+     "gf": 20,
+     "ga": 29
+    },
+    "home": {
+     "p": 6,
+     "w": 3,
+     "d": 0,
+     "l": 3,
+     "gf": 12,
+     "ga": 9
+    },
+    "away": {
+     "p": 7,
+     "w": 0,
+     "d": 1,
+     "l": 6,
+     "gf": 8,
+     "ga": 20
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 13,
+     "w": 9,
+     "d": 2,
+     "l": 2,
+     "gf": 23,
+     "ga": 10
+    },
+    "home": {
+     "p": 6,
+     "w": 5,
+     "d": 1,
+     "l": 0,
+     "gf": 10,
+     "ga": 1
+    },
+    "away": {
+     "p": 7,
+     "w": 4,
+     "d": 1,
+     "l": 2,
+     "gf": 13,
+     "ga": 9
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2025-04-05",
+    "homeId": "5911",
+    "awayId": "7397",
+    "home": "AC Monza",
+    "away": "Como 1907",
+    "hg": 1,
+    "ag": 3
+   },
+   {
+    "date": "2024-11-30",
+    "homeId": "7397",
+    "awayId": "5911",
+    "home": "Como 1907",
+    "away": "AC Monza",
+    "hg": 1,
+    "ag": 1
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "252836",
+    "name": "Gustavo Varela",
+    "team": "AC Monza",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 11,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "265567",
+    "name": "Jay Robinson",
+    "team": "AC Monza",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "43285",
+    "name": "Anastasios Douvikas",
+    "team": "Como 1907",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 7,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "203511",
+    "name": "Nico Paz",
+    "team": "Como 1907",
+    "pos": "Midfield",
+    "apps": 13,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "156912",
+    "name": "Martin Baturina",
+    "team": "Como 1907",
+    "pos": "Midfield",
+    "apps": 13,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "247056",
+    "name": "Jacobo Ramón",
+    "team": "Como 1907",
+    "pos": "Defence",
+    "apps": 13,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "218474",
+    "name": "Assane Diao",
+    "team": "Como 1907",
+    "pos": "Offence",
+    "apps": 7,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.216,
+   "draw": 0.205,
+   "awayWin": 0.579,
+   "pick": "A",
+   "confidence": 0.579,
+   "reasoning": "Poisson model: expected goals AC Monza 1.25 vs Como 1907 2.15, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "AC Monza at home: 3W-0D-3L, 12 scored and 9 conceded in 6 games.",
+    "Como 1907 away: 4W-1D-2L, 13 scored and 9 conceded in 7 games.",
+    "League averages this season: home teams 1.67 goals per game, away teams 1.42.",
+    "Recent league form (newest first): AC Monza LWLLL, Como 1907 WWLWW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: AC Monza has 6 home games and Como 1907 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "43285",
+    "name": "Anastasios Douvikas",
+    "team": "Como 1907",
+    "probability": 0.481,
+    "confidence": 0.384,
+    "reasoning": "7 of Como 1907's 23 league goals this season (30%), applied to the 2.15 goals the model expects from them here.",
+    "evidence": [
+     "Anastasios Douvikas: 7 league goals in 13 appearances this season.",
+     "Como 1907 have scored 23 league goals in 13 games; the model expects 2.15 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "252836",
+    "name": "Gustavo Varela",
+    "team": "AC Monza",
+    "probability": 0.466,
+    "confidence": 0.372,
+    "reasoning": "11 of AC Monza's 20 league goals this season (50%), applied to the 1.25 goals the model expects from them here.",
+    "evidence": [
+     "Gustavo Varela: 11 league goals in 12 appearances this season.",
+     "AC Monza have scored 20 league goals in 13 games; the model expects 1.25 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "203511",
+    "name": "Nico Paz",
+    "team": "Como 1907",
+    "probability": 0.312,
+    "confidence": 0.25,
+    "reasoning": "4 of Como 1907's 23 league goals this season (17%), applied to the 2.15 goals the model expects from them here.",
+    "evidence": [
+     "Nico Paz: 4 league goals in 13 appearances this season.",
+     "Como 1907 have scored 23 league goals in 13 games; the model expects 2.15 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "1-2",
+    "probability": 0.096
+   },
+   "alternatives": [
+    {
+     "score": "1-1",
+     "probability": 0.09
+    },
+    {
+     "score": "0-2",
+     "probability": 0.077
+    },
+    {
+     "score": "0-1",
+     "probability": 0.071
+    }
+   ],
+   "confidence": 0.241,
+   "reasoning": "1–2 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 1.25 (AC Monza) and 2.15 (Como 1907).",
+    "Top scorelines: 1-2 (9.6%), 1-1 (9.0%), 0-2 (7.7%), 0-1 (7.1%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: AC Monza has 6 home games and Como 1907 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-04T05:43:21.842Z",
+ "lockedAt": "2026-12-04T05:43:50.960Z",
+ "result": null
+}

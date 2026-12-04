@@ -1,0 +1,413 @@
+{
+ "fixtureId": "564776",
+ "kickoffUtc": "2026-12-05T17:30:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "564776",
+   "kickoffUtc": "2026-12-05T17:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PD",
+    "name": "Primera Division",
+    "country": "Spain"
+   },
+   "home": {
+    "id": "94",
+    "name": "Villarreal CF",
+    "short": "VIL"
+   },
+   "away": {
+    "id": "92",
+    "name": "Real Sociedad de Fútbol",
+    "short": "RSO"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.5602836879432624,
+   "awayGoals": 1.3829787234042554
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "RC Celta de Vigo",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "FC Barcelona",
+     "venue": "A",
+     "gf": 2,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Getafe CF",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "RCD Espanyol de Barcelona",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "Valencia CF",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Real Madrid CF",
+     "venue": "H",
+     "gf": 0,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Sevilla FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Real Racing Club de Santander",
+     "venue": "A",
+     "gf": 2,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Rayo Vallecano de Madrid",
+     "venue": "H",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Athletic Club",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 14,
+     "w": 5,
+     "d": 3,
+     "l": 6,
+     "gf": 21,
+     "ga": 19
+    },
+    "home": {
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 8,
+     "ga": 7
+    },
+    "away": {
+     "p": 8,
+     "w": 3,
+     "d": 2,
+     "l": 3,
+     "gf": 13,
+     "ga": 12
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 15,
+     "w": 7,
+     "d": 1,
+     "l": 7,
+     "gf": 25,
+     "ga": 31
+    },
+    "home": {
+     "p": 8,
+     "w": 4,
+     "d": 1,
+     "l": 3,
+     "gf": 10,
+     "ga": 15
+    },
+    "away": {
+     "p": 7,
+     "w": 3,
+     "d": 0,
+     "l": 4,
+     "gf": 15,
+     "ga": 16
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-03-20",
+    "homeId": "94",
+    "awayId": "92",
+    "home": "Villarreal CF",
+    "away": "Real Sociedad de Fútbol",
+    "hg": 3,
+    "ag": 1
+   },
+   {
+    "date": "2025-11-30",
+    "homeId": "92",
+    "awayId": "94",
+    "home": "Real Sociedad de Fútbol",
+    "away": "Villarreal CF",
+    "hg": 2,
+    "ag": 3
+   },
+   {
+    "date": "2025-04-20",
+    "homeId": "94",
+    "awayId": "92",
+    "home": "Villarreal CF",
+    "away": "Real Sociedad de Fútbol",
+    "hg": 2,
+    "ag": 2
+   },
+   {
+    "date": "2025-01-13",
+    "homeId": "92",
+    "awayId": "94",
+    "home": "Real Sociedad de Fútbol",
+    "away": "Villarreal CF",
+    "hg": 1,
+    "ag": 0
+   },
+   {
+    "date": "2024-02-23",
+    "homeId": "92",
+    "awayId": "94",
+    "home": "Real Sociedad de Fútbol",
+    "away": "Villarreal CF",
+    "hg": 1,
+    "ag": 3
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "136646",
+    "name": "Georges Mikautadze",
+    "team": "Villarreal CF",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "633",
+    "name": "Pape Gueye",
+    "team": "Villarreal CF",
+    "pos": "Midfield",
+    "apps": 13,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "8412",
+    "name": "Nicolas Pépé",
+    "team": "Villarreal CF",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "32719",
+    "name": "Gerard Moreno",
+    "team": "Villarreal CF",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "82516",
+    "name": "Luka Sučić",
+    "team": "Real Sociedad de Fútbol",
+    "pos": "Midfield",
+    "apps": 15,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "182319",
+    "name": "Orri Oskarsson",
+    "team": "Real Sociedad de Fútbol",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "3259",
+    "name": "Gonçalo Guedes",
+    "team": "Real Sociedad de Fútbol",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "180137",
+    "name": "Mikel Oyarzabal",
+    "team": "Real Sociedad de Fútbol",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "101182",
+    "name": "Ander Barrenetxea",
+    "team": "Real Sociedad de Fútbol",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.47,
+   "draw": 0.211,
+   "awayWin": 0.32,
+   "pick": "H",
+   "confidence": 0.47,
+   "reasoning": "Poisson model: expected goals Villarreal CF 2.07 vs Real Sociedad de Fútbol 1.69, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Villarreal CF at home: 2W-1D-3L, 8 scored and 7 conceded in 6 games.",
+    "Real Sociedad de Fútbol away: 3W-0D-4L, 15 scored and 16 conceded in 7 games.",
+    "League averages this season: home teams 1.56 goals per game, away teams 1.38.",
+    "Recent league form (newest first): Villarreal CF WLWLW, Real Sociedad de Fútbol LLLWL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Villarreal CF has 6 home games and Real Sociedad de Fútbol 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "136646",
+    "name": "Georges Mikautadze",
+    "team": "Villarreal CF",
+    "probability": 0.389,
+    "confidence": 0.312,
+    "reasoning": "5 of Villarreal CF's 21 league goals this season (24%), applied to the 2.07 goals the model expects from them here.",
+    "evidence": [
+     "Georges Mikautadze: 5 league goals in 14 appearances this season.",
+     "Villarreal CF have scored 21 league goals in 14 games; the model expects 2.07 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "82516",
+    "name": "Luka Sučić",
+    "team": "Real Sociedad de Fútbol",
+    "probability": 0.287,
+    "confidence": 0.23,
+    "reasoning": "5 of Real Sociedad de Fútbol's 25 league goals this season (20%), applied to the 1.69 goals the model expects from them here.",
+    "evidence": [
+     "Luka Sučić: 5 league goals in 15 appearances this season.",
+     "Real Sociedad de Fútbol have scored 25 league goals in 15 games; the model expects 1.69 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "633",
+    "name": "Pape Gueye",
+    "team": "Villarreal CF",
+    "probability": 0.256,
+    "confidence": 0.205,
+    "reasoning": "3 of Villarreal CF's 21 league goals this season (14%), applied to the 2.07 goals the model expects from them here.",
+    "evidence": [
+     "Pape Gueye: 3 league goals in 13 appearances this season.",
+     "Villarreal CF have scored 21 league goals in 14 games; the model expects 2.07 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "2-1",
+    "probability": 0.084
+   },
+   "alternatives": [
+    {
+     "score": "1-1",
+     "probability": 0.081
+    },
+    {
+     "score": "2-2",
+     "probability": 0.071
+    },
+    {
+     "score": "1-2",
+     "probability": 0.069
+    }
+   ],
+   "confidence": 0.211,
+   "reasoning": "2–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 2.07 (Villarreal CF) and 1.69 (Real Sociedad de Fútbol).",
+    "Top scorelines: 2-1 (8.4%), 1-1 (8.1%), 2-2 (7.1%), 1-2 (6.9%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Villarreal CF has 6 home games and Real Sociedad de Fútbol 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-04T05:48:35.796Z",
+ "lockedAt": "2026-12-04T05:48:54.314Z",
+ "result": null
+}
