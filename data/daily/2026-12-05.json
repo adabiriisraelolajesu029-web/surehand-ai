@@ -259,6 +259,393 @@
  },
  {
   "fixture": {
+   "id": "558508",
+   "kickoffUtc": "2026-12-05T19:45:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "SA",
+    "name": "Serie A",
+    "country": "Italy"
+   },
+   "home": {
+    "id": "113",
+    "name": "SSC Napoli",
+    "short": "NAP"
+   },
+   "away": {
+    "id": "5890",
+    "name": "US Lecce",
+    "short": "USL"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.675,
+    "draw": 0.204,
+    "awayWin": 0.121,
+    "pick": "H",
+    "confidence": 0.675,
+    "reasoning": "Poisson model: expected goals SSC Napoli 1.96 vs US Lecce 0.68, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "SSC Napoli at home: 3W-2D-1L, 10 scored and 6 conceded in 6 games.",
+     "US Lecce away: 2W-1D-4L, 7 scored and 13 conceded in 7 games.",
+     "League averages this season: home teams 1.67 goals per game, away teams 1.42.",
+     "Recent league form (newest first): SSC Napoli DWDLW, US Lecce LLDLL (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: SSC Napoli has 6 home games and US Lecce 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "3654",
+     "name": "Kevin De Bruyne",
+     "team": "SSC Napoli",
+     "probability": 0.337,
+     "confidence": 0.27,
+     "reasoning": "4 of SSC Napoli's 19 league goals this season (21%), applied to the 1.96 goals the model expects from them here.",
+     "evidence": [
+      "Kevin De Bruyne: 4 league goals in 12 appearances this season.",
+      "SSC Napoli have scored 19 league goals in 13 games; the model expects 1.96 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "152770",
+     "name": "Rasmus Højlund",
+     "team": "SSC Napoli",
+     "probability": 0.266,
+     "confidence": 0.213,
+     "reasoning": "3 of SSC Napoli's 19 league goals this season (16%), applied to the 1.96 goals the model expects from them here.",
+     "evidence": [
+      "Rasmus Højlund: 3 league goals in 12 appearances this season.",
+      "SSC Napoli have scored 19 league goals in 13 games; the model expects 1.96 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "7905",
+     "name": "Scott McTominay",
+     "team": "SSC Napoli",
+     "probability": 0.266,
+     "confidence": 0.213,
+     "reasoning": "3 of SSC Napoli's 19 league goals this season (16%), applied to the 1.96 goals the model expects from them here.",
+     "evidence": [
+      "Scott McTominay: 3 league goals in 10 appearances this season.",
+      "SSC Napoli have scored 19 league goals in 13 games; the model expects 1.96 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "1-0",
+     "probability": 0.14
+    },
+    "alternatives": [
+     {
+      "score": "2-0",
+      "probability": 0.137
+     },
+     {
+      "score": "1-1",
+      "probability": 0.095
+     },
+     {
+      "score": "2-1",
+      "probability": 0.093
+     }
+    ],
+    "confidence": 0.3,
+    "reasoning": "1–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 1.96 (SSC Napoli) and 0.68 (US Lecce).",
+     "Top scorelines: 1-0 (14.0%), 2-0 (13.7%), 1-1 (9.5%), 2-1 (9.3%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: SSC Napoli has 6 home games and US Lecce 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-04T11:36:46.873Z"
+ },
+ {
+  "fixture": {
+   "id": "559604",
+   "kickoffUtc": "2026-12-05T19:45:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "FL1",
+    "name": "Ligue 1",
+    "country": "France"
+   },
+   "home": {
+    "id": "548",
+    "name": "AS Monaco FC",
+    "short": "ASM"
+   },
+   "away": {
+    "id": "532",
+    "name": "Angers SCO",
+    "short": "ANG"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.771,
+    "draw": 0.154,
+    "awayWin": 0.075,
+    "pick": "H",
+    "confidence": 0.771,
+    "reasoning": "Poisson model: expected goals AS Monaco FC 2.37 vs Angers SCO 0.59, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "AS Monaco FC at home: 2W-3D-0L, 8 scored and 5 conceded in 5 games.",
+     "Angers SCO away: 1W-1D-3L, 4 scored and 12 conceded in 5 games.",
+     "League averages this season: home teams 1.64 goals per game, away teams 1.37.",
+     "Recent league form (newest first): AS Monaco FC WDDLD, Angers SCO LLLLD (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: AS Monaco FC has 5 home games and Angers SCO 5 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "244696",
+     "name": "Paris Brunner",
+     "team": "AS Monaco FC",
+     "probability": 0.427,
+     "confidence": 0.342,
+     "reasoning": "4 of AS Monaco FC's 17 league goals this season (24%), applied to the 2.37 goals the model expects from them here.",
+     "evidence": [
+      "Paris Brunner: 4 league goals in 9 appearances this season.",
+      "AS Monaco FC have scored 17 league goals in 12 games; the model expects 2.37 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "204238",
+     "name": "Edan Diop",
+     "team": "AS Monaco FC",
+     "probability": 0.341,
+     "confidence": 0.273,
+     "reasoning": "3 of AS Monaco FC's 17 league goals this season (18%), applied to the 2.37 goals the model expects from them here.",
+     "evidence": [
+      "Edan Diop: 3 league goals in 9 appearances this season.",
+      "AS Monaco FC have scored 17 league goals in 12 games; the model expects 2.37 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "170412",
+     "name": "Matthis Abline",
+     "team": "AS Monaco FC",
+     "probability": 0.243,
+     "confidence": 0.194,
+     "reasoning": "2 of AS Monaco FC's 17 league goals this season (12%), applied to the 2.37 goals the model expects from them here.",
+     "evidence": [
+      "Matthis Abline: 2 league goals in 11 appearances this season.",
+      "AS Monaco FC have scored 17 league goals in 12 games; the model expects 2.37 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "2-0",
+     "probability": 0.145
+    },
+    "alternatives": [
+     {
+      "score": "1-0",
+      "probability": 0.123
+     },
+     {
+      "score": "3-0",
+      "probability": 0.115
+     },
+     {
+      "score": "2-1",
+      "probability": 0.086
+     }
+    ],
+    "confidence": 0.3,
+    "reasoning": "2–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 2.37 (AS Monaco FC) and 0.59 (Angers SCO).",
+     "Top scorelines: 2-0 (14.5%), 1-0 (12.3%), 3-0 (11.5%), 2-1 (8.6%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: AS Monaco FC has 5 home games and Angers SCO 5 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-04T11:36:12.286Z"
+ },
+ {
+  "fixture": {
+   "id": "559605",
+   "kickoffUtc": "2026-12-05T19:45:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "FL1",
+    "name": "Ligue 1",
+    "country": "France"
+   },
+   "home": {
+    "id": "546",
+    "name": "Racing Club de Lens",
+    "short": "RCL"
+   },
+   "away": {
+    "id": "533",
+    "name": "Le Havre AC",
+    "short": "HAC"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.737,
+    "draw": 0.145,
+    "awayWin": 0.118,
+    "pick": "H",
+    "confidence": 0.737,
+    "reasoning": "Poisson model: expected goals Racing Club de Lens 2.91 vs Le Havre AC 1.13, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "Racing Club de Lens at home: 3W-1D-2L, 11 scored and 8 conceded in 6 games.",
+     "Le Havre AC away: 0W-1D-4L, 7 scored and 12 conceded in 5 games.",
+     "League averages this season: home teams 1.64 goals per game, away teams 1.37.",
+     "Recent league form (newest first): Racing Club de Lens WDLLW, Le Havre AC LLLLL (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Racing Club de Lens has 6 home games and Le Havre AC 5 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "151264",
+     "name": "Abdallah Sima",
+     "team": "Racing Club de Lens",
+     "probability": 0.532,
+     "confidence": 0.4,
+     "reasoning": "6 of Racing Club de Lens's 23 league goals this season (26%), applied to the 2.91 goals the model expects from them here.",
+     "evidence": [
+      "Abdallah Sima: 6 league goals in 7 appearances this season.",
+      "Racing Club de Lens have scored 23 league goals in 12 games; the model expects 2.91 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "3370",
+     "name": "Florian Thauvin",
+     "team": "Racing Club de Lens",
+     "probability": 0.469,
+     "confidence": 0.375,
+     "reasoning": "5 of Racing Club de Lens's 23 league goals this season (22%), applied to the 2.91 goals the model expects from them here.",
+     "evidence": [
+      "Florian Thauvin: 5 league goals in 12 appearances this season.",
+      "Racing Club de Lens have scored 23 league goals in 12 games; the model expects 2.91 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "4072",
+     "name": "Josh Maja",
+     "team": "Le Havre AC",
+     "probability": 0.401,
+     "confidence": 0.321,
+     "reasoning": "5 of Le Havre AC's 11 league goals this season (45%), applied to the 1.13 goals the model expects from them here.",
+     "evidence": [
+      "Josh Maja: 5 league goals in 12 appearances this season.",
+      "Le Havre AC have scored 11 league goals in 12 games; the model expects 1.13 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "2-1",
+     "probability": 0.085
+    },
+    "alternatives": [
+     {
+      "score": "3-1",
+      "probability": 0.082
+     },
+     {
+      "score": "2-0",
+      "probability": 0.075
+     },
+     {
+      "score": "3-0",
+      "probability": 0.073
+     }
+    ],
+    "confidence": 0.211,
+    "reasoning": "2–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 2.91 (Racing Club de Lens) and 1.13 (Le Havre AC).",
+     "Top scorelines: 2-1 (8.5%), 3-1 (8.2%), 2-0 (7.5%), 3-0 (7.3%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Racing Club de Lens has 6 home games and Le Havre AC 5 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-04T11:37:20.492Z"
+ },
+ {
+  "fixture": {
    "id": "559606",
    "kickoffUtc": "2026-12-05T16:15:00.000Z",
    "status": "scheduled",
@@ -385,6 +772,264 @@
    }
   },
   "lockedAt": "2026-12-04T05:47:40.714Z"
+ },
+ {
+  "fixture": {
+   "id": "559610",
+   "kickoffUtc": "2026-12-05T19:45:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "FL1",
+    "name": "Ligue 1",
+    "country": "France"
+   },
+   "home": {
+    "id": "576",
+    "name": "RC Strasbourg Alsace",
+    "short": "RC "
+   },
+   "away": {
+    "id": "525",
+    "name": "FC Lorient",
+    "short": "FCL"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.355,
+    "draw": 0.338,
+    "awayWin": 0.307,
+    "pick": "H",
+    "confidence": 0.355,
+    "reasoning": "Poisson model: expected goals RC Strasbourg Alsace 0.90 vs FC Lorient 0.81, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "RC Strasbourg Alsace at home: 2W-1D-2L, 9 scored and 7 conceded in 5 games.",
+     "FC Lorient away: 2W-2D-2L, 4 scored and 4 conceded in 6 games.",
+     "League averages this season: home teams 1.64 goals per game, away teams 1.37.",
+     "Recent league form (newest first): RC Strasbourg Alsace WLLWL, FC Lorient LDWLD (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: RC Strasbourg Alsace has 5 home games and FC Lorient 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "245336",
+     "name": "Gessime Yassine",
+     "team": "RC Strasbourg Alsace",
+     "probability": 0.158,
+     "confidence": 0.126,
+     "reasoning": "4 of RC Strasbourg Alsace's 21 league goals this season (19%), applied to the 0.90 goals the model expects from them here.",
+     "evidence": [
+      "Gessime Yassine: 4 league goals in 12 appearances this season.",
+      "RC Strasbourg Alsace have scored 21 league goals in 12 games; the model expects 0.90 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "8437",
+     "name": "Jean-Victor Makengo",
+     "team": "FC Lorient",
+     "probability": 0.15,
+     "confidence": 0.12,
+     "reasoning": "2 of FC Lorient's 10 league goals this season (20%), applied to the 0.81 goals the model expects from them here.",
+     "evidence": [
+      "Jean-Victor Makengo: 2 league goals in 12 appearances this season.",
+      "FC Lorient have scored 10 league goals in 12 games; the model expects 0.81 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "136733",
+     "name": "Gio Reyna",
+     "team": "RC Strasbourg Alsace",
+     "probability": 0.121,
+     "confidence": 0.097,
+     "reasoning": "3 of RC Strasbourg Alsace's 21 league goals this season (14%), applied to the 0.90 goals the model expects from them here.",
+     "evidence": [
+      "Gio Reyna: 3 league goals in 11 appearances this season.",
+      "RC Strasbourg Alsace have scored 21 league goals in 12 games; the model expects 0.90 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "0-0",
+     "probability": 0.18
+    },
+    "alternatives": [
+     {
+      "score": "1-0",
+      "probability": 0.162
+     },
+     {
+      "score": "0-1",
+      "probability": 0.147
+     },
+     {
+      "score": "1-1",
+      "probability": 0.132
+     }
+    ],
+    "confidence": 0.3,
+    "reasoning": "0–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 0.90 (RC Strasbourg Alsace) and 0.81 (FC Lorient).",
+     "Top scorelines: 0-0 (18.0%), 1-0 (16.2%), 0-1 (14.7%), 1-1 (13.2%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: RC Strasbourg Alsace has 5 home games and FC Lorient 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-04T11:37:01.906Z"
+ },
+ {
+  "fixture": {
+   "id": "559611",
+   "kickoffUtc": "2026-12-05T19:45:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "FL1",
+    "name": "Ligue 1",
+    "country": "France"
+   },
+   "home": {
+    "id": "1045",
+    "name": "Paris FC",
+    "short": "PFC"
+   },
+   "away": {
+    "id": "535",
+    "name": "Le Mans FC",
+    "short": "LMF"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.798,
+    "draw": 0.127,
+    "awayWin": 0.075,
+    "pick": "H",
+    "confidence": 0.798,
+    "reasoning": "Poisson model: expected goals Paris FC 2.88 vs Le Mans FC 0.80, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "Paris FC at home: 5W-1D-0L, 16 scored and 5 conceded in 6 games.",
+     "Le Mans FC away: 1W-2D-3L, 8 scored and 12 conceded in 6 games.",
+     "League averages this season: home teams 1.64 goals per game, away teams 1.37.",
+     "Recent league form (newest first): Paris FC LWWWL, Le Mans FC WWDLD (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Paris FC has 6 home games and Le Mans FC 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "552",
+     "name": "Lassine Sinayoko",
+     "team": "Paris FC",
+     "probability": 0.7,
+     "confidence": 0.4,
+     "reasoning": "9 of Paris FC's 21 league goals this season (43%), applied to the 2.88 goals the model expects from them here.",
+     "evidence": [
+      "Lassine Sinayoko: 9 league goals in 12 appearances this season.",
+      "Paris FC have scored 21 league goals in 12 games; the model expects 2.88 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "8352",
+     "name": "Maxime López",
+     "team": "Paris FC",
+     "probability": 0.337,
+     "confidence": 0.27,
+     "reasoning": "3 of Paris FC's 21 league goals this season (14%), applied to the 2.88 goals the model expects from them here.",
+     "evidence": [
+      "Maxime López: 3 league goals in 12 appearances this season.",
+      "Paris FC have scored 21 league goals in 12 games; the model expects 2.88 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "124178",
+     "name": "Louis Mafouta",
+     "team": "Le Mans FC",
+     "probability": 0.246,
+     "confidence": 0.197,
+     "reasoning": "6 of Le Mans FC's 17 league goals this season (35%), applied to the 0.80 goals the model expects from them here.",
+     "evidence": [
+      "Louis Mafouta: 6 league goals in 12 appearances this season.",
+      "Le Mans FC have scored 17 league goals in 12 games; the model expects 0.80 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "2-0",
+     "probability": 0.105
+    },
+    "alternatives": [
+     {
+      "score": "3-0",
+      "probability": 0.101
+     },
+     {
+      "score": "2-1",
+      "probability": 0.084
+     },
+     {
+      "score": "3-1",
+      "probability": 0.081
+     }
+    ],
+    "confidence": 0.262,
+    "reasoning": "2–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 2.88 (Paris FC) and 0.80 (Le Mans FC).",
+     "Top scorelines: 2-0 (10.5%), 3-0 (10.1%), 2-1 (8.4%), 3-1 (8.1%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Paris FC has 6 home games and Le Mans FC 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-04T11:35:59.437Z"
  },
  {
   "fixture": {
@@ -772,6 +1417,135 @@
    }
   },
   "lockedAt": "2026-12-04T05:42:54.115Z"
+ },
+ {
+  "fixture": {
+   "id": "560677",
+   "kickoffUtc": "2026-12-05T20:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "402",
+    "name": "Brentford FC",
+    "short": "BRE"
+   },
+   "away": {
+    "id": "65",
+    "name": "Manchester City FC",
+    "short": "MCI"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.569,
+    "draw": 0.224,
+    "awayWin": 0.207,
+    "pick": "H",
+    "confidence": 0.569,
+    "reasoning": "Poisson model: expected goals Brentford FC 1.88 vs Manchester City FC 1.04, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "Brentford FC at home: 4W-2D-1L, 15 scored and 4 conceded in 7 games.",
+     "Manchester City FC away: 3W-1D-2L, 12 scored and 8 conceded in 6 games.",
+     "League averages this season: home teams 1.56 goals per game, away teams 1.19.",
+     "Recent league form (newest first): Brentford FC DWWLW, Manchester City FC WDDLL (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Brentford FC has 7 home games and Manchester City FC 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "38101",
+     "name": "Erling Haaland",
+     "team": "Manchester City FC",
+     "probability": 0.356,
+     "confidence": 0.284,
+     "reasoning": "11 of Manchester City FC's 26 league goals this season (42%), applied to the 1.04 goals the model expects from them here.",
+     "evidence": [
+      "Erling Haaland: 11 league goals in 13 appearances this season.",
+      "Manchester City FC have scored 26 league goals in 13 games; the model expects 1.04 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "101910",
+     "name": "Keane Lewis-Potter",
+     "team": "Brentford FC",
+     "probability": 0.259,
+     "confidence": 0.207,
+     "reasoning": "4 of Brentford FC's 25 league goals this season (16%), applied to the 1.88 goals the model expects from them here.",
+     "evidence": [
+      "Keane Lewis-Potter: 4 league goals in 13 appearances this season.",
+      "Brentford FC have scored 25 league goals in 13 games; the model expects 1.88 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "123286",
+     "name": "Kevin Schade",
+     "team": "Brentford FC",
+     "probability": 0.259,
+     "confidence": 0.207,
+     "reasoning": "4 of Brentford FC's 25 league goals this season (16%), applied to the 1.88 goals the model expects from them here.",
+     "evidence": [
+      "Kevin Schade: 4 league goals in 13 appearances this season.",
+      "Brentford FC have scored 25 league goals in 13 games; the model expects 1.88 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "1-1",
+     "probability": 0.106
+    },
+    "alternatives": [
+     {
+      "score": "1-0",
+      "probability": 0.102
+     },
+     {
+      "score": "2-1",
+      "probability": 0.099
+     },
+     {
+      "score": "2-0",
+      "probability": 0.095
+     }
+    ],
+    "confidence": 0.264,
+    "reasoning": "1–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 1.88 (Brentford FC) and 1.04 (Manchester City FC).",
+     "Top scorelines: 1-1 (10.6%), 1-0 (10.2%), 2-1 (9.9%), 2-0 (9.5%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Brentford FC has 7 home games and Manchester City FC 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-04T11:37:53.481Z"
  },
  {
   "fixture": {
@@ -1288,6 +2062,135 @@
    }
   },
   "lockedAt": "2026-12-04T05:43:21.842Z"
+ },
+ {
+  "fixture": {
+   "id": "564773",
+   "kickoffUtc": "2026-12-05T20:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PD",
+    "name": "Primera Division",
+    "country": "Spain"
+   },
+   "home": {
+    "id": "81",
+    "name": "FC Barcelona",
+    "short": "FCB"
+   },
+   "away": {
+    "id": "558",
+    "name": "RC Celta de Vigo",
+    "short": "CEL"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.82,
+    "draw": 0.132,
+    "awayWin": 0.049,
+    "pick": "H",
+    "confidence": 0.8,
+    "reasoning": "Poisson model: expected goals FC Barcelona 2.48 vs RC Celta de Vigo 0.45, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "FC Barcelona at home: 7W-0D-1L, 29 scored and 10 conceded in 8 games.",
+     "RC Celta de Vigo away: 0W-4D-2L, 2 scored and 6 conceded in 6 games.",
+     "League averages this season: home teams 1.56 goals per game, away teams 1.38.",
+     "Recent league form (newest first): FC Barcelona WWWWW, RC Celta de Vigo LLDLD (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: FC Barcelona has 8 home games and RC Celta de Vigo 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "37428",
+     "name": "Raphinha",
+     "team": "FC Barcelona",
+     "probability": 0.557,
+     "confidence": 0.4,
+     "reasoning": "19 of FC Barcelona's 58 league goals this season (33%), applied to the 2.48 goals the model expects from them here.",
+     "evidence": [
+      "Raphinha: 19 league goals in 14 appearances this season.",
+      "FC Barcelona have scored 58 league goals in 15 games; the model expects 2.48 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "202283",
+     "name": "Lamine Yamal",
+     "team": "FC Barcelona",
+     "probability": 0.402,
+     "confidence": 0.321,
+     "reasoning": "12 of FC Barcelona's 58 league goals this season (21%), applied to the 2.48 goals the model expects from them here.",
+     "evidence": [
+      "Lamine Yamal: 12 league goals in 15 appearances this season.",
+      "FC Barcelona have scored 58 league goals in 15 games; the model expects 2.48 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "214533",
+     "name": "Fermín López",
+     "team": "FC Barcelona",
+     "probability": 0.29,
+     "confidence": 0.232,
+     "reasoning": "8 of FC Barcelona's 58 league goals this season (14%), applied to the 2.48 goals the model expects from them here.",
+     "evidence": [
+      "Fermín López: 8 league goals in 13 appearances this season.",
+      "FC Barcelona have scored 58 league goals in 15 games; the model expects 2.48 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "2-0",
+     "probability": 0.164
+    },
+    "alternatives": [
+     {
+      "score": "3-0",
+      "probability": 0.136
+     },
+     {
+      "score": "1-0",
+      "probability": 0.132
+     },
+     {
+      "score": "4-0",
+      "probability": 0.085
+     }
+    ],
+    "confidence": 0.3,
+    "reasoning": "2–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 2.48 (FC Barcelona) and 0.45 (RC Celta de Vigo).",
+     "Top scorelines: 2-0 (16.4%), 3-0 (13.6%), 1-0 (13.2%), 4-0 (8.5%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: FC Barcelona has 8 home games and RC Celta de Vigo 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-04T11:38:23.918Z"
  },
  {
   "fixture": {

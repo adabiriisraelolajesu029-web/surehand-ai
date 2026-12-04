@@ -1,0 +1,373 @@
+{
+ "fixtureId": "559604",
+ "kickoffUtc": "2026-12-05T19:45:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "559604",
+   "kickoffUtc": "2026-12-05T19:45:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "FL1",
+    "name": "Ligue 1",
+    "country": "France"
+   },
+   "home": {
+    "id": "548",
+    "name": "AS Monaco FC",
+    "short": "ASM"
+   },
+   "away": {
+    "id": "532",
+    "name": "Angers SCO",
+    "short": "ANG"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.6388888888888888,
+   "awayGoals": 1.3703703703703705
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Olympique Lyonnais",
+     "venue": "A",
+     "gf": 3,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "AJ Auxerre",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Le Mans FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Paris FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Lille OSC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Racing Club de Lens",
+     "venue": "H",
+     "gf": 2,
+     "ga": 5,
+     "res": "L"
+    },
+    {
+     "opp": "Paris FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "OGC Nice",
+     "venue": "H",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Olympique Lyonnais",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "FC Lorient",
+     "venue": "H",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 12,
+     "w": 5,
+     "d": 5,
+     "l": 2,
+     "gf": 17,
+     "ga": 13
+    },
+    "home": {
+     "p": 5,
+     "w": 2,
+     "d": 3,
+     "l": 0,
+     "gf": 8,
+     "ga": 5
+    },
+    "away": {
+     "p": 7,
+     "w": 3,
+     "d": 2,
+     "l": 2,
+     "gf": 9,
+     "ga": 8
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 12,
+     "w": 2,
+     "d": 2,
+     "l": 8,
+     "gf": 11,
+     "ga": 28
+    },
+    "home": {
+     "p": 7,
+     "w": 1,
+     "d": 1,
+     "l": 5,
+     "gf": 7,
+     "ga": 16
+    },
+    "away": {
+     "p": 5,
+     "w": 1,
+     "d": 1,
+     "l": 3,
+     "gf": 4,
+     "ga": 12
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-02-28",
+    "homeId": "548",
+    "awayId": "532",
+    "home": "AS Monaco FC",
+    "away": "Angers SCO",
+    "hg": 2,
+    "ag": 0
+   },
+   {
+    "date": "2025-10-18",
+    "homeId": "532",
+    "awayId": "548",
+    "home": "Angers SCO",
+    "away": "AS Monaco FC",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "date": "2025-03-15",
+    "homeId": "532",
+    "awayId": "548",
+    "home": "Angers SCO",
+    "away": "AS Monaco FC",
+    "hg": 0,
+    "ag": 2
+   },
+   {
+    "date": "2024-11-01",
+    "homeId": "548",
+    "awayId": "532",
+    "home": "AS Monaco FC",
+    "away": "Angers SCO",
+    "hg": 0,
+    "ag": 1
+   },
+   {
+    "date": "2023-05-07",
+    "homeId": "532",
+    "awayId": "548",
+    "home": "Angers SCO",
+    "away": "AS Monaco FC",
+    "hg": 1,
+    "ag": 2
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "244696",
+    "name": "Paris Brunner",
+    "team": "AS Monaco FC",
+    "pos": "Offence",
+    "apps": 9,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "204238",
+    "name": "Edan Diop",
+    "team": "AS Monaco FC",
+    "pos": "Midfield",
+    "apps": 9,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "170412",
+    "name": "Matthis Abline",
+    "team": "AS Monaco FC",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "137515",
+    "name": "Amine El Ouazzani",
+    "team": "Angers SCO",
+    "pos": "Offence",
+    "apps": 10,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "278087",
+    "name": "Prosper Peter",
+    "team": "Angers SCO",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.771,
+   "draw": 0.154,
+   "awayWin": 0.075,
+   "pick": "H",
+   "confidence": 0.771,
+   "reasoning": "Poisson model: expected goals AS Monaco FC 2.37 vs Angers SCO 0.59, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "AS Monaco FC at home: 2W-3D-0L, 8 scored and 5 conceded in 5 games.",
+    "Angers SCO away: 1W-1D-3L, 4 scored and 12 conceded in 5 games.",
+    "League averages this season: home teams 1.64 goals per game, away teams 1.37.",
+    "Recent league form (newest first): AS Monaco FC WDDLD, Angers SCO LLLLD (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: AS Monaco FC has 5 home games and Angers SCO 5 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "244696",
+    "name": "Paris Brunner",
+    "team": "AS Monaco FC",
+    "probability": 0.427,
+    "confidence": 0.342,
+    "reasoning": "4 of AS Monaco FC's 17 league goals this season (24%), applied to the 2.37 goals the model expects from them here.",
+    "evidence": [
+     "Paris Brunner: 4 league goals in 9 appearances this season.",
+     "AS Monaco FC have scored 17 league goals in 12 games; the model expects 2.37 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "204238",
+    "name": "Edan Diop",
+    "team": "AS Monaco FC",
+    "probability": 0.341,
+    "confidence": 0.273,
+    "reasoning": "3 of AS Monaco FC's 17 league goals this season (18%), applied to the 2.37 goals the model expects from them here.",
+    "evidence": [
+     "Edan Diop: 3 league goals in 9 appearances this season.",
+     "AS Monaco FC have scored 17 league goals in 12 games; the model expects 2.37 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "170412",
+    "name": "Matthis Abline",
+    "team": "AS Monaco FC",
+    "probability": 0.243,
+    "confidence": 0.194,
+    "reasoning": "2 of AS Monaco FC's 17 league goals this season (12%), applied to the 2.37 goals the model expects from them here.",
+    "evidence": [
+     "Matthis Abline: 2 league goals in 11 appearances this season.",
+     "AS Monaco FC have scored 17 league goals in 12 games; the model expects 2.37 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "2-0",
+    "probability": 0.145
+   },
+   "alternatives": [
+    {
+     "score": "1-0",
+     "probability": 0.123
+    },
+    {
+     "score": "3-0",
+     "probability": 0.115
+    },
+    {
+     "score": "2-1",
+     "probability": 0.086
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "2–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 2.37 (AS Monaco FC) and 0.59 (Angers SCO).",
+    "Top scorelines: 2-0 (14.5%), 1-0 (12.3%), 3-0 (11.5%), 2-1 (8.6%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: AS Monaco FC has 5 home games and Angers SCO 5 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-04T11:35:59.437Z",
+ "lockedAt": "2026-12-04T11:36:12.286Z",
+ "result": null
+}
