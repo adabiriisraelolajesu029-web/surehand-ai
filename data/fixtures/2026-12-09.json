@@ -60,26 +60,6 @@
   }
  },
  {
-  "id": "575317",
-  "kickoffUtc": "2026-12-09T20:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "CL",
-   "name": "UEFA Champions League",
-   "country": "Europe"
-  },
-  "home": {
-   "id": "2016",
-   "name": "LASK Linz",
-   "short": "LIN"
-  },
-  "away": {
-   "id": "613",
-   "name": "Fenerbahçe SK",
-   "short": "FEN"
-  }
- },
- {
   "id": "575286",
   "kickoffUtc": "2026-12-09T20:00:00.000Z",
   "status": "scheduled",
@@ -120,7 +100,7 @@
   }
  },
  {
-  "id": "575280",
+  "id": "575317",
   "kickoffUtc": "2026-12-09T20:00:00.000Z",
   "status": "scheduled",
   "league": {
@@ -129,14 +109,14 @@
    "country": "Europe"
   },
   "home": {
-   "id": "57",
-   "name": "Arsenal FC",
-   "short": "ARS"
+   "id": "2016",
+   "name": "LASK Linz",
+   "short": "LIN"
   },
   "away": {
-   "id": "86",
-   "name": "Real Madrid CF",
-   "short": "RMA"
+   "id": "613",
+   "name": "Fenerbahçe SK",
+   "short": "FEN"
   }
  },
  {
@@ -197,6 +177,26 @@
    "id": "5721",
    "name": "FK Bodø/Glimt",
    "short": "FK"
+  }
+ },
+ {
+  "id": "575280",
+  "kickoffUtc": "2026-12-09T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "CL",
+   "name": "UEFA Champions League",
+   "country": "Europe"
+  },
+  "home": {
+   "id": "57",
+   "name": "Arsenal FC",
+   "short": "ARS"
+  },
+  "away": {
+   "id": "86",
+   "name": "Real Madrid CF",
+   "short": "RMA"
   }
  }
 ]
