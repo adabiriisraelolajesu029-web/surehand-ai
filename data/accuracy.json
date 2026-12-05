@@ -1,22 +1,66 @@
 {
- "settled": 247,
+ "settled": 251,
  "outcome": {
-  "n": 247,
-  "hit": 130,
-  "rate": 0.5263157894736842
+  "n": 251,
+  "hit": 132,
+  "rate": 0.5258964143426295
  },
  "correctScore": {
-  "n": 247,
+  "n": 251,
   "hit": 24,
-  "rate": 0.09716599190283401
+  "rate": 0.09561752988047809
  },
  "goalscorer": {
   "n": 0,
   "hit": 0,
   "rate": null
  },
- "updatedAt": "2026-12-04T19:39:46.927Z",
+ "updatedAt": "2026-12-05T04:37:30.347Z",
  "tracked": [
+  {
+   "match": "Deportivo Alavés v RCD Espanyol de Barcelona",
+   "lockedAt": "2026-12-03T13:13:40.804Z",
+   "pick": "H",
+   "score": "1-0",
+   "actual": {
+    "home": 2,
+    "away": 2
+   },
+   "scorers": []
+  },
+  {
+   "match": "Bologna FC 1909 v AS Roma",
+   "lockedAt": "2026-12-03T13:13:11.166Z",
+   "pick": "A",
+   "score": "0-2",
+   "actual": {
+    "home": 1,
+    "away": 0
+   },
+   "scorers": []
+  },
+  {
+   "match": "Toulouse FC v Paris Saint-Germain FC",
+   "lockedAt": "2026-12-03T13:12:38.864Z",
+   "pick": "A",
+   "score": "1-2",
+   "actual": {
+    "home": 0,
+    "away": 2
+   },
+   "scorers": []
+  },
+  {
+   "match": "FC Bayern München v SC Paderborn 07",
+   "lockedAt": "2026-12-03T13:12:08.273Z",
+   "pick": "H",
+   "score": "2-0",
+   "actual": {
+    "home": 1,
+    "away": 0
+   },
+   "scorers": []
+  },
   {
    "match": "Tottenham Hotspur FC v Fulham FC",
    "lockedAt": "2026-12-02T08:37:08.026Z",
@@ -1070,50 +1114,6 @@
    "actual": {
     "home": 3,
     "away": 2
-   },
-   "scorers": []
-  },
-  {
-   "match": "Juventus FC v Venezia FC",
-   "lockedAt": "2026-11-21T04:06:27.466Z",
-   "pick": "H",
-   "score": "1-0",
-   "actual": {
-    "home": 4,
-    "away": 0
-   },
-   "scorers": []
-  },
-  {
-   "match": "Real Madrid CF v RC Celta de Vigo",
-   "lockedAt": "2026-11-20T13:52:27.091Z",
-   "pick": "H",
-   "score": "1-0",
-   "actual": {
-    "home": 2,
-    "away": 1
-   },
-   "scorers": []
-  },
-  {
-   "match": "SSC Napoli v Torino FC",
-   "lockedAt": "2026-11-20T13:51:12.781Z",
-   "pick": "H",
-   "score": "1-1",
-   "actual": {
-    "home": 1,
-    "away": 0
-   },
-   "scorers": []
-  },
-  {
-   "match": "AS Monaco FC v AJ Auxerre",
-   "lockedAt": "2026-11-20T13:51:31.288Z",
-   "pick": "H",
-   "score": "2-1",
-   "actual": {
-    "home": 1,
-    "away": 1
    },
    "scorers": []
   }

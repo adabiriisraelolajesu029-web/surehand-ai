@@ -1,0 +1,413 @@
+{
+ "fixtureId": "559608",
+ "kickoffUtc": "2026-12-06T16:15:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "559608",
+   "kickoffUtc": "2026-12-06T16:15:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "FL1",
+    "name": "Ligue 1",
+    "country": "France"
+   },
+   "home": {
+    "id": "529",
+    "name": "Stade Rennais FC 1901",
+    "short": "REN"
+   },
+   "away": {
+    "id": "512",
+    "name": "Stade Brestois 29",
+    "short": "BRE"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.6238532110091743,
+   "awayGoals": 1.3761467889908257
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Toulouse FC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "FC Lorient",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Lille OSC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "OGC Nice",
+     "venue": "A",
+     "gf": 2,
+     "ga": 5,
+     "res": "L"
+    },
+    {
+     "opp": "RC Strasbourg Alsace",
+     "venue": "H",
+     "gf": 3,
+     "ga": 0,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Paris FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "RC Strasbourg Alsace",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Olympique Lyonnais",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "FC Lorient",
+     "venue": "A",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "OGC Nice",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 12,
+     "w": 5,
+     "d": 2,
+     "l": 5,
+     "gf": 24,
+     "ga": 25
+    },
+    "home": {
+     "p": 6,
+     "w": 4,
+     "d": 1,
+     "l": 1,
+     "gf": 14,
+     "ga": 7
+    },
+    "away": {
+     "p": 6,
+     "w": 1,
+     "d": 1,
+     "l": 4,
+     "gf": 10,
+     "ga": 18
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 12,
+     "w": 6,
+     "d": 3,
+     "l": 3,
+     "gf": 20,
+     "ga": 12
+    },
+    "home": {
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 11,
+     "ga": 6
+    },
+    "away": {
+     "p": 6,
+     "w": 3,
+     "d": 2,
+     "l": 1,
+     "gf": 9,
+     "ga": 6
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-04-04",
+    "homeId": "512",
+    "awayId": "529",
+    "home": "Stade Brestois 29",
+    "away": "Stade Rennais FC 1901",
+    "hg": 3,
+    "ag": 4
+   },
+   {
+    "date": "2025-12-13",
+    "homeId": "529",
+    "awayId": "512",
+    "home": "Stade Rennais FC 1901",
+    "away": "Stade Brestois 29",
+    "hg": 3,
+    "ag": 1
+   },
+   {
+    "date": "2025-01-18",
+    "homeId": "529",
+    "awayId": "512",
+    "home": "Stade Rennais FC 1901",
+    "away": "Stade Brestois 29",
+    "hg": 1,
+    "ag": 2
+   },
+   {
+    "date": "2024-10-19",
+    "homeId": "512",
+    "awayId": "529",
+    "home": "Stade Brestois 29",
+    "away": "Stade Rennais FC 1901",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "date": "2024-04-28",
+    "homeId": "529",
+    "awayId": "512",
+    "home": "Stade Rennais FC 1901",
+    "away": "Stade Brestois 29",
+    "hg": 4,
+    "ag": 5
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "149850",
+    "name": "Esteban Lepaul",
+    "team": "Stade Rennais FC 1901",
+    "pos": "Offence",
+    "apps": 9,
+    "goals": 9,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "98299",
+    "name": "Boulaye Dia",
+    "team": "Stade Rennais FC 1901",
+    "pos": "Offence",
+    "apps": 10,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "10201",
+    "name": "Sebastian Szymański",
+    "team": "Stade Rennais FC 1901",
+    "pos": "Midfield",
+    "apps": 12,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "8706",
+    "name": "Adrien Thomasson",
+    "team": "Stade Rennais FC 1901",
+    "pos": "Midfield",
+    "apps": 11,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "723",
+    "name": "Ludovic Ajorque",
+    "team": "Stade Brestois 29",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "175942",
+    "name": "Kamory Doumbia",
+    "team": "Stade Brestois 29",
+    "pos": "Midfield",
+    "apps": 11,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "212975",
+    "name": "Noah Edjouma",
+    "team": "Stade Brestois 29",
+    "pos": "Offence",
+    "apps": 8,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "218249",
+    "name": "Pathé Mboup",
+    "team": "Stade Brestois 29",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "43707",
+    "name": "Mama Baldé",
+    "team": "Stade Brestois 29",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.344,
+   "draw": 0.24,
+   "awayWin": 0.417,
+   "pick": "A",
+   "confidence": 0.417,
+   "reasoning": "Poisson model: expected goals Stade Rennais FC 1901 1.44 vs Stade Brestois 29 1.61, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Stade Rennais FC 1901 at home: 4W-1D-1L, 14 scored and 7 conceded in 6 games.",
+    "Stade Brestois 29 away: 3W-2D-1L, 9 scored and 6 conceded in 6 games.",
+    "League averages this season: home teams 1.62 goals per game, away teams 1.38.",
+    "Recent league form (newest first): Stade Rennais FC 1901 LDLLW, Stade Brestois 29 WWWWL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Stade Rennais FC 1901 has 6 home games and Stade Brestois 29 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "149850",
+    "name": "Esteban Lepaul",
+    "team": "Stade Rennais FC 1901",
+    "probability": 0.418,
+    "confidence": 0.334,
+    "reasoning": "9 of Stade Rennais FC 1901's 24 league goals this season (38%), applied to the 1.44 goals the model expects from them here.",
+    "evidence": [
+     "Esteban Lepaul: 9 league goals in 9 appearances this season.",
+     "Stade Rennais FC 1901 have scored 24 league goals in 12 games; the model expects 1.44 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "723",
+    "name": "Ludovic Ajorque",
+    "team": "Stade Brestois 29",
+    "probability": 0.331,
+    "confidence": 0.265,
+    "reasoning": "5 of Stade Brestois 29's 20 league goals this season (25%), applied to the 1.61 goals the model expects from them here.",
+    "evidence": [
+     "Ludovic Ajorque: 5 league goals in 12 appearances this season.",
+     "Stade Brestois 29 have scored 20 league goals in 12 games; the model expects 1.61 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "98299",
+    "name": "Boulaye Dia",
+    "team": "Stade Rennais FC 1901",
+    "probability": 0.303,
+    "confidence": 0.242,
+    "reasoning": "6 of Stade Rennais FC 1901's 24 league goals this season (25%), applied to the 1.44 goals the model expects from them here.",
+    "evidence": [
+     "Boulaye Dia: 6 league goals in 10 appearances this season.",
+     "Stade Rennais FC 1901 have scored 24 league goals in 12 games; the model expects 1.44 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "1-1",
+    "probability": 0.11
+   },
+   "alternatives": [
+    {
+     "score": "1-2",
+     "probability": 0.088
+    },
+    {
+     "score": "2-1",
+     "probability": 0.079
+    },
+    {
+     "score": "0-1",
+     "probability": 0.076
+    }
+   ],
+   "confidence": 0.275,
+   "reasoning": "1–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 1.44 (Stade Rennais FC 1901) and 1.61 (Stade Brestois 29).",
+    "Top scorelines: 1-1 (11.0%), 1-2 (8.8%), 2-1 (7.9%), 0-1 (7.6%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Stade Rennais FC 1901 has 6 home games and Stade Brestois 29 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-05T04:35:44.944Z",
+ "lockedAt": "2026-12-05T04:36:03.895Z",
+ "result": null
+}

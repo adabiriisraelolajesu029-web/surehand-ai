@@ -1,0 +1,364 @@
+{
+ "fixtureId": "559603",
+ "kickoffUtc": "2026-12-06T14:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "559603",
+   "kickoffUtc": "2026-12-06T14:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "FL1",
+    "name": "Ligue 1",
+    "country": "France"
+   },
+   "home": {
+    "id": "531",
+    "name": "ES Troyes AC",
+    "short": "ETR"
+   },
+   "away": {
+    "id": "523",
+    "name": "Olympique Lyonnais",
+    "short": "LYO"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.6238532110091743,
+   "awayGoals": 1.3761467889908257
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "OGC Nice",
+     "venue": "A",
+     "gf": 1,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Le Havre AC",
+     "venue": "H",
+     "gf": 3,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Paris Saint-Germain FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "Le Mans FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Toulouse FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    }
+   ],
+   "away": [
+    {
+     "opp": "AS Monaco FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Lille OSC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Stade Brestois 29",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Angers SCO",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Paris Saint-Germain FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 12,
+     "w": 3,
+     "d": 2,
+     "l": 7,
+     "gf": 11,
+     "ga": 22
+    },
+    "home": {
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 8,
+     "ga": 12
+    },
+    "away": {
+     "p": 6,
+     "w": 1,
+     "d": 1,
+     "l": 4,
+     "gf": 3,
+     "ga": 10
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 12,
+     "w": 6,
+     "d": 2,
+     "l": 4,
+     "gf": 17,
+     "ga": 12
+    },
+    "home": {
+     "p": 6,
+     "w": 4,
+     "d": 1,
+     "l": 1,
+     "gf": 13,
+     "ga": 6
+    },
+    "away": {
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 4,
+     "ga": 6
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2023-02-04",
+    "homeId": "531",
+    "awayId": "523",
+    "home": "ES Troyes AC",
+    "away": "Olympique Lyonnais",
+    "hg": 1,
+    "ag": 3
+   },
+   {
+    "date": "2022-08-19",
+    "homeId": "523",
+    "awayId": "531",
+    "home": "Olympique Lyonnais",
+    "away": "ES Troyes AC",
+    "hg": 4,
+    "ag": 1
+   },
+   {
+    "date": "2022-01-16",
+    "homeId": "531",
+    "awayId": "523",
+    "home": "ES Troyes AC",
+    "away": "Olympique Lyonnais",
+    "hg": 0,
+    "ag": 1
+   },
+   {
+    "date": "2021-09-22",
+    "homeId": "523",
+    "awayId": "531",
+    "home": "Olympique Lyonnais",
+    "away": "ES Troyes AC",
+    "hg": 3,
+    "ag": 1
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "134600",
+    "name": "Antoine Mille",
+    "team": "ES Troyes AC",
+    "pos": "Midfield",
+    "apps": 12,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "851",
+    "name": "Renaud Ripart",
+    "team": "ES Troyes AC",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "184726",
+    "name": "Ernest Nuamah",
+    "team": "Olympique Lyonnais",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "256424",
+    "name": "Zachary Athekame",
+    "team": "Olympique Lyonnais",
+    "pos": "Defence",
+    "apps": 12,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "366",
+    "name": "Corentin Tolisso",
+    "team": "Olympique Lyonnais",
+    "pos": "Midfield",
+    "apps": 12,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.226,
+   "draw": 0.295,
+   "awayWin": 0.479,
+   "pick": "A",
+   "confidence": 0.479,
+   "reasoning": "Poisson model: expected goals ES Troyes AC 0.76 vs Olympique Lyonnais 1.25, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "ES Troyes AC at home: 2W-1D-3L, 8 scored and 12 conceded in 6 games.",
+    "Olympique Lyonnais away: 2W-1D-3L, 4 scored and 6 conceded in 6 games.",
+    "League averages this season: home teams 1.62 goals per game, away teams 1.38.",
+    "Recent league form (newest first): ES Troyes AC LWLWD, Olympique Lyonnais LWLWL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: ES Troyes AC has 6 home games and Olympique Lyonnais 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "184726",
+    "name": "Ernest Nuamah",
+    "team": "Olympique Lyonnais",
+    "probability": 0.255,
+    "confidence": 0.204,
+    "reasoning": "4 of Olympique Lyonnais's 17 league goals this season (24%), applied to the 1.25 goals the model expects from them here.",
+    "evidence": [
+     "Ernest Nuamah: 4 league goals in 12 appearances this season.",
+     "Olympique Lyonnais have scored 17 league goals in 12 games; the model expects 1.25 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "134600",
+    "name": "Antoine Mille",
+    "team": "ES Troyes AC",
+    "probability": 0.188,
+    "confidence": 0.15,
+    "reasoning": "3 of ES Troyes AC's 11 league goals this season (27%), applied to the 0.76 goals the model expects from them here.",
+    "evidence": [
+     "Antoine Mille: 3 league goals in 12 appearances this season.",
+     "ES Troyes AC have scored 11 league goals in 12 games; the model expects 0.76 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "256424",
+    "name": "Zachary Athekame",
+    "team": "Olympique Lyonnais",
+    "probability": 0.137,
+    "confidence": 0.11,
+    "reasoning": "2 of Olympique Lyonnais's 17 league goals this season (12%), applied to the 1.25 goals the model expects from them here.",
+    "evidence": [
+     "Zachary Athekame: 2 league goals in 12 appearances this season.",
+     "Olympique Lyonnais have scored 17 league goals in 12 games; the model expects 1.25 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "0-1",
+    "probability": 0.167
+   },
+   "alternatives": [
+    {
+     "score": "0-0",
+     "probability": 0.134
+    },
+    {
+     "score": "1-1",
+     "probability": 0.127
+    },
+    {
+     "score": "0-2",
+     "probability": 0.105
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "0–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 0.76 (ES Troyes AC) and 1.25 (Olympique Lyonnais).",
+    "Top scorelines: 0-1 (16.7%), 0-0 (13.4%), 1-1 (12.7%), 0-2 (10.5%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: ES Troyes AC has 6 home games and Olympique Lyonnais 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-05T04:34:05.697Z",
+ "lockedAt": "2026-12-05T04:34:38.197Z",
+ "result": null
+}

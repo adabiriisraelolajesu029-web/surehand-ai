@@ -1,0 +1,356 @@
+{
+ "fixtureId": "560675",
+ "kickoffUtc": "2026-12-06T14:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "560675",
+   "kickoffUtc": "2026-12-06T14:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "67",
+    "name": "Newcastle United FC",
+    "short": "NEW"
+   },
+   "away": {
+    "id": "71",
+    "name": "Sunderland AFC",
+    "short": "SUN"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.5615384615384615,
+   "awayGoals": 1.1923076923076923
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Manchester United FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Brighton & Hove Albion FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Arsenal FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "Fulham FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Everton FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Liverpool FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Tottenham Hotspur FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Aston Villa FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "Chelsea FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Coventry City FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 3,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 13,
+     "w": 5,
+     "d": 4,
+     "l": 4,
+     "gf": 18,
+     "ga": 19
+    },
+    "home": {
+     "p": 7,
+     "w": 2,
+     "d": 3,
+     "l": 2,
+     "gf": 10,
+     "ga": 10
+    },
+    "away": {
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 8,
+     "ga": 9
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 13,
+     "w": 2,
+     "d": 3,
+     "l": 8,
+     "gf": 9,
+     "ga": 21
+    },
+    "home": {
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 2,
+     "ga": 6
+    },
+    "away": {
+     "p": 7,
+     "w": 0,
+     "d": 2,
+     "l": 5,
+     "gf": 7,
+     "ga": 15
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-03-22",
+    "homeId": "67",
+    "awayId": "71",
+    "home": "Newcastle United FC",
+    "away": "Sunderland AFC",
+    "hg": 1,
+    "ag": 2
+   },
+   {
+    "date": "2025-12-14",
+    "homeId": "71",
+    "awayId": "67",
+    "home": "Sunderland AFC",
+    "away": "Newcastle United FC",
+    "hg": 1,
+    "ag": 0
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "8076",
+    "name": "Harvey Barnes",
+    "team": "Newcastle United FC",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "166376",
+    "name": "Anthony Elanga",
+    "team": "Newcastle United FC",
+    "pos": "Offence",
+    "apps": 9,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "7798",
+    "name": "Joe Willock",
+    "team": "Newcastle United FC",
+    "pos": "Midfield",
+    "apps": 13,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "99664",
+    "name": "Enzo Le Fée",
+    "team": "Sunderland AFC",
+    "pos": "Midfield",
+    "apps": 12,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "97535",
+    "name": "Brian Brobbey",
+    "team": "Sunderland AFC",
+    "pos": "Offence",
+    "apps": 8,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "83599",
+    "name": "Wilson Isidor",
+    "team": "Sunderland AFC",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.594,
+   "draw": 0.218,
+   "awayWin": 0.188,
+   "pick": "H",
+   "confidence": 0.594,
+   "reasoning": "Poisson model: expected goals Newcastle United FC 1.92 vs Sunderland AFC 0.98, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Newcastle United FC at home: 2W-3D-2L, 10 scored and 10 conceded in 7 games.",
+    "Sunderland AFC away: 0W-2D-5L, 7 scored and 15 conceded in 7 games.",
+    "League averages this season: home teams 1.56 goals per game, away teams 1.19.",
+    "Recent league form (newest first): Newcastle United FC WWDDL, Sunderland AFC LLDWL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Newcastle United FC has 7 home games and Sunderland AFC 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "8076",
+    "name": "Harvey Barnes",
+    "team": "Newcastle United FC",
+    "probability": 0.473,
+    "confidence": 0.379,
+    "reasoning": "6 of Newcastle United FC's 18 league goals this season (33%), applied to the 1.92 goals the model expects from them here.",
+    "evidence": [
+     "Harvey Barnes: 6 league goals in 13 appearances this season.",
+     "Newcastle United FC have scored 18 league goals in 13 games; the model expects 1.92 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "99664",
+    "name": "Enzo Le Fée",
+    "team": "Sunderland AFC",
+    "probability": 0.279,
+    "confidence": 0.223,
+    "reasoning": "3 of Sunderland AFC's 9 league goals this season (33%), applied to the 0.98 goals the model expects from them here.",
+    "evidence": [
+     "Enzo Le Fée: 3 league goals in 12 appearances this season.",
+     "Sunderland AFC have scored 9 league goals in 13 games; the model expects 0.98 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "97535",
+    "name": "Brian Brobbey",
+    "team": "Sunderland AFC",
+    "probability": 0.279,
+    "confidence": 0.223,
+    "reasoning": "3 of Sunderland AFC's 9 league goals this season (33%), applied to the 0.98 goals the model expects from them here.",
+    "evidence": [
+     "Brian Brobbey: 3 league goals in 8 appearances this season.",
+     "Sunderland AFC have scored 9 league goals in 13 games; the model expects 0.98 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "1-0",
+    "probability": 0.105
+   },
+   "alternatives": [
+    {
+     "score": "1-1",
+     "probability": 0.103
+    },
+    {
+     "score": "2-0",
+     "probability": 0.101
+    },
+    {
+     "score": "2-1",
+     "probability": 0.099
+    }
+   ],
+   "confidence": 0.263,
+   "reasoning": "1–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 1.92 (Newcastle United FC) and 0.98 (Sunderland AFC).",
+    "Top scorelines: 1-0 (10.5%), 1-1 (10.3%), 2-0 (10.1%), 2-1 (9.9%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Newcastle United FC has 7 home games and Sunderland AFC 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-05T04:33:49.925Z",
+ "lockedAt": "2026-12-05T04:34:05.696Z",
+ "result": null
+}

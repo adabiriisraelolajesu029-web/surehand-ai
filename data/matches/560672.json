@@ -1,0 +1,373 @@
+{
+ "fixtureId": "560672",
+ "kickoffUtc": "2026-12-06T16:30:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "560672",
+   "kickoffUtc": "2026-12-06T16:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "73",
+    "name": "Tottenham Hotspur FC",
+    "short": "TOT"
+   },
+   "away": {
+    "id": "57",
+    "name": "Arsenal FC",
+    "short": "ARS"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.5615384615384615,
+   "awayGoals": 1.1923076923076923
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Fulham FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Sunderland AFC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Ipswich Town FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Leeds United FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "Crystal Palace FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Brentford FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Manchester City FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "Newcastle United FC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "Hull City AFC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Liverpool FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 13,
+     "w": 5,
+     "d": 4,
+     "l": 4,
+     "gf": 15,
+     "ga": 12
+    },
+    "home": {
+     "p": 7,
+     "w": 3,
+     "d": 2,
+     "l": 2,
+     "gf": 10,
+     "ga": 7
+    },
+    "away": {
+     "p": 6,
+     "w": 2,
+     "d": 2,
+     "l": 2,
+     "gf": 5,
+     "ga": 5
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 13,
+     "w": 9,
+     "d": 3,
+     "l": 1,
+     "gf": 20,
+     "ga": 10
+    },
+    "home": {
+     "p": 6,
+     "w": 5,
+     "d": 1,
+     "l": 0,
+     "gf": 12,
+     "ga": 4
+    },
+    "away": {
+     "p": 7,
+     "w": 4,
+     "d": 2,
+     "l": 1,
+     "gf": 8,
+     "ga": 6
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-02-22",
+    "homeId": "73",
+    "awayId": "57",
+    "home": "Tottenham Hotspur FC",
+    "away": "Arsenal FC",
+    "hg": 1,
+    "ag": 4
+   },
+   {
+    "date": "2025-11-23",
+    "homeId": "57",
+    "awayId": "73",
+    "home": "Arsenal FC",
+    "away": "Tottenham Hotspur FC",
+    "hg": 4,
+    "ag": 1
+   },
+   {
+    "date": "2025-01-15",
+    "homeId": "57",
+    "awayId": "73",
+    "home": "Arsenal FC",
+    "away": "Tottenham Hotspur FC",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "date": "2024-09-15",
+    "homeId": "73",
+    "awayId": "57",
+    "home": "Tottenham Hotspur FC",
+    "away": "Arsenal FC",
+    "hg": 0,
+    "ag": 1
+   },
+   {
+    "date": "2024-04-28",
+    "homeId": "73",
+    "awayId": "57",
+    "home": "Tottenham Hotspur FC",
+    "away": "Arsenal FC",
+    "hg": 2,
+    "ag": 3
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "3992",
+    "name": "James Maddison",
+    "team": "Tottenham Hotspur FC",
+    "pos": "Midfield",
+    "apps": 10,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "171",
+    "name": "Kai Havertz",
+    "team": "Arsenal FC",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "99813",
+    "name": "Bukayo Saka",
+    "team": "Arsenal FC",
+    "pos": "Offence",
+    "apps": 7,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "7427",
+    "name": "Martin Ødegaard",
+    "team": "Arsenal FC",
+    "pos": "Midfield",
+    "apps": 13,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "1684",
+    "name": "Bruno Guimarães",
+    "team": "Arsenal FC",
+    "pos": "Midfield",
+    "apps": 12,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.282,
+   "draw": 0.338,
+   "awayWin": 0.38,
+   "pick": "A",
+   "confidence": 0.38,
+   "reasoning": "Poisson model: expected goals Tottenham Hotspur FC 0.77 vs Arsenal FC 0.94, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Tottenham Hotspur FC at home: 3W-2D-2L, 10 scored and 7 conceded in 7 games.",
+    "Arsenal FC away: 4W-2D-1L, 8 scored and 6 conceded in 7 games.",
+    "League averages this season: home teams 1.56 goals per game, away teams 1.19.",
+    "Recent league form (newest first): Tottenham Hotspur FC DWWLW, Arsenal FC DDDWW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Tottenham Hotspur FC has 7 home games and Arsenal FC 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "171",
+    "name": "Kai Havertz",
+    "team": "Arsenal FC",
+    "probability": 0.172,
+    "confidence": 0.137,
+    "reasoning": "4 of Arsenal FC's 20 league goals this season (20%), applied to the 0.94 goals the model expects from them here.",
+    "evidence": [
+     "Kai Havertz: 4 league goals in 13 appearances this season.",
+     "Arsenal FC have scored 20 league goals in 13 games; the model expects 0.94 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "3992",
+    "name": "James Maddison",
+    "team": "Tottenham Hotspur FC",
+    "probability": 0.142,
+    "confidence": 0.114,
+    "reasoning": "3 of Tottenham Hotspur FC's 15 league goals this season (20%), applied to the 0.77 goals the model expects from them here.",
+    "evidence": [
+     "James Maddison: 3 league goals in 10 appearances this season.",
+     "Tottenham Hotspur FC have scored 15 league goals in 13 games; the model expects 0.77 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "99813",
+    "name": "Bukayo Saka",
+    "team": "Arsenal FC",
+    "probability": 0.132,
+    "confidence": 0.105,
+    "reasoning": "3 of Arsenal FC's 20 league goals this season (15%), applied to the 0.94 goals the model expects from them here.",
+    "evidence": [
+     "Bukayo Saka: 3 league goals in 7 appearances this season.",
+     "Arsenal FC have scored 20 league goals in 13 games; the model expects 0.94 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "0-0",
+    "probability": 0.181
+   },
+   "alternatives": [
+    {
+     "score": "0-1",
+     "probability": 0.171
+    },
+    {
+     "score": "1-0",
+     "probability": 0.139
+    },
+    {
+     "score": "1-1",
+     "probability": 0.131
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "0–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 0.77 (Tottenham Hotspur FC) and 0.94 (Arsenal FC).",
+    "Top scorelines: 0-0 (18.1%), 0-1 (17.1%), 1-0 (13.9%), 1-1 (13.1%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Tottenham Hotspur FC has 7 home games and Arsenal FC 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-05T04:36:03.895Z",
+ "lockedAt": "2026-12-05T04:36:22.417Z",
+ "result": null
+}

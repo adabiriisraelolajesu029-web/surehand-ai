@@ -1,0 +1,326 @@
+{
+ "fixtureId": "558499",
+ "kickoffUtc": "2026-12-06T11:30:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "558499",
+   "kickoffUtc": "2026-12-06T11:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "SA",
+    "name": "Serie A",
+    "country": "Italy"
+   },
+   "home": {
+    "id": "107",
+    "name": "Genoa CFC",
+    "short": "GEN"
+   },
+   "away": {
+    "id": "586",
+    "name": "Torino FC",
+    "short": "TOR"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.6641221374045803,
+   "awayGoals": 1.4045801526717556
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "FC Internazionale Milano",
+     "venue": "A",
+     "gf": 0,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "US Sassuolo Calcio",
+     "venue": "A",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "AC Milan",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "US Lecce",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Juventus FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "SS Lazio",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "SSC Napoli",
+     "venue": "A",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "US Lecce",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Frosinone Calcio",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Como 1907",
+     "venue": "H",
+     "gf": 1,
+     "ga": 3,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 13,
+     "w": 5,
+     "d": 1,
+     "l": 7,
+     "gf": 13,
+     "ga": 20
+    },
+    "home": {
+     "p": 7,
+     "w": 3,
+     "d": 1,
+     "l": 3,
+     "gf": 8,
+     "ga": 10
+    },
+    "away": {
+     "p": 6,
+     "w": 2,
+     "d": 0,
+     "l": 4,
+     "gf": 5,
+     "ga": 10
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 13,
+     "w": 4,
+     "d": 2,
+     "l": 7,
+     "gf": 16,
+     "ga": 20
+    },
+    "home": {
+     "p": 7,
+     "w": 2,
+     "d": 1,
+     "l": 4,
+     "gf": 9,
+     "ga": 13
+    },
+    "away": {
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 7,
+     "ga": 7
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-02-22",
+    "homeId": "107",
+    "awayId": "586",
+    "home": "Genoa CFC",
+    "away": "Torino FC",
+    "hg": 3,
+    "ag": 0
+   },
+   {
+    "date": "2025-10-26",
+    "homeId": "586",
+    "awayId": "107",
+    "home": "Torino FC",
+    "away": "Genoa CFC",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "date": "2025-02-08",
+    "homeId": "586",
+    "awayId": "107",
+    "home": "Torino FC",
+    "away": "Genoa CFC",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "date": "2024-12-07",
+    "homeId": "107",
+    "awayId": "586",
+    "home": "Genoa CFC",
+    "away": "Torino FC",
+    "hg": 0,
+    "ag": 0
+   },
+   {
+    "date": "2024-01-13",
+    "homeId": "107",
+    "awayId": "586",
+    "home": "Genoa CFC",
+    "away": "Torino FC",
+    "hg": 0,
+    "ag": 0
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "67743",
+    "name": "Milutin Osmajić",
+    "team": "Genoa CFC",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "4119",
+    "name": "Che Adams",
+    "team": "Torino FC",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.289,
+   "draw": 0.298,
+   "awayWin": 0.413,
+   "pick": "A",
+   "confidence": 0.413,
+   "reasoning": "Poisson model: expected goals Genoa CFC 0.92 vs Torino FC 1.16, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Genoa CFC at home: 3W-1D-3L, 8 scored and 10 conceded in 7 games.",
+    "Torino FC away: 2W-1D-3L, 7 scored and 7 conceded in 6 games.",
+    "League averages this season: home teams 1.66 goals per game, away teams 1.40.",
+    "Recent league form (newest first): Genoa CFC LWLWW, Torino FC LLDLL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Genoa CFC has 7 home games and Torino FC 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "67743",
+    "name": "Milutin Osmajić",
+    "team": "Genoa CFC",
+    "probability": 0.346,
+    "confidence": 0.277,
+    "reasoning": "6 of Genoa CFC's 13 league goals this season (46%), applied to the 0.92 goals the model expects from them here.",
+    "evidence": [
+     "Milutin Osmajić: 6 league goals in 12 appearances this season.",
+     "Genoa CFC have scored 13 league goals in 13 games; the model expects 0.92 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "4119",
+    "name": "Che Adams",
+    "team": "Torino FC",
+    "probability": 0.305,
+    "confidence": 0.244,
+    "reasoning": "5 of Torino FC's 16 league goals this season (31%), applied to the 1.16 goals the model expects from them here.",
+    "evidence": [
+     "Che Adams: 5 league goals in 11 appearances this season.",
+     "Torino FC have scored 16 league goals in 13 games; the model expects 1.16 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "0-1",
+    "probability": 0.145
+   },
+   "alternatives": [
+    {
+     "score": "1-1",
+     "probability": 0.133
+    },
+    {
+     "score": "0-0",
+     "probability": 0.124
+    },
+    {
+     "score": "1-0",
+     "probability": 0.114
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "0–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 0.92 (Genoa CFC) and 1.16 (Torino FC).",
+    "Top scorelines: 0-1 (14.5%), 1-1 (13.3%), 0-0 (12.4%), 1-0 (11.4%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Genoa CFC has 7 home games and Torino FC 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-05T04:32:15.557Z",
+ "lockedAt": "2026-12-05T04:32:47.299Z",
+ "result": null
+}

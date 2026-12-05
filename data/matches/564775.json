@@ -1,0 +1,443 @@
+{
+ "fixtureId": "564775",
+ "kickoffUtc": "2026-12-06T15:15:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "564775",
+   "kickoffUtc": "2026-12-06T15:15:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PD",
+    "name": "Primera Division",
+    "country": "Spain"
+   },
+   "home": {
+    "id": "77",
+    "name": "Athletic Club",
+    "short": "ATH"
+   },
+   "away": {
+    "id": "86",
+    "name": "Real Madrid CF",
+    "short": "RMA"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.5633802816901408,
+   "awayGoals": 1.3873239436619718
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Málaga CF",
+     "venue": "A",
+     "gf": 4,
+     "ga": 3,
+     "res": "W"
+    },
+    {
+     "opp": "RCD Espanyol de Barcelona",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "CA Osasuna",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Real Sociedad de Fútbol",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Getafe CF",
+     "venue": "H",
+     "gf": 4,
+     "ga": 0,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Real Sociedad de Fútbol",
+     "venue": "A",
+     "gf": 4,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Deportivo Alavés",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "RC Celta de Vigo",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Valencia CF",
+     "venue": "A",
+     "gf": 3,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Real Racing Club de Santander",
+     "venue": "A",
+     "gf": 3,
+     "ga": 0,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 13,
+     "w": 5,
+     "d": 4,
+     "l": 4,
+     "gf": 19,
+     "ga": 15
+    },
+    "home": {
+     "p": 7,
+     "w": 3,
+     "d": 2,
+     "l": 2,
+     "gf": 11,
+     "ga": 6
+    },
+    "away": {
+     "p": 6,
+     "w": 2,
+     "d": 2,
+     "l": 2,
+     "gf": 8,
+     "ga": 9
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 15,
+     "w": 12,
+     "d": 0,
+     "l": 3,
+     "gf": 38,
+     "ga": 13
+    },
+    "home": {
+     "p": 7,
+     "w": 6,
+     "d": 0,
+     "l": 1,
+     "gf": 20,
+     "ga": 6
+    },
+    "away": {
+     "p": 8,
+     "w": 6,
+     "d": 0,
+     "l": 2,
+     "gf": 18,
+     "ga": 7
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-05-23",
+    "homeId": "86",
+    "awayId": "77",
+    "home": "Real Madrid CF",
+    "away": "Athletic Club",
+    "hg": 4,
+    "ag": 2
+   },
+   {
+    "date": "2025-12-03",
+    "homeId": "77",
+    "awayId": "86",
+    "home": "Athletic Club",
+    "away": "Real Madrid CF",
+    "hg": 0,
+    "ag": 3
+   },
+   {
+    "date": "2025-04-20",
+    "homeId": "86",
+    "awayId": "77",
+    "home": "Real Madrid CF",
+    "away": "Athletic Club",
+    "hg": 1,
+    "ag": 0
+   },
+   {
+    "date": "2024-12-04",
+    "homeId": "77",
+    "awayId": "86",
+    "home": "Athletic Club",
+    "away": "Real Madrid CF",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "date": "2024-03-31",
+    "homeId": "86",
+    "awayId": "77",
+    "home": "Real Madrid CF",
+    "away": "Athletic Club",
+    "hg": 2,
+    "ag": 0
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "2294",
+    "name": "Álex Berenguer",
+    "team": "Athletic Club",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "157135",
+    "name": "Nico Williams",
+    "team": "Athletic Club",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "32629",
+    "name": "Iñaki Williams",
+    "team": "Athletic Club",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "151439",
+    "name": "Aitor Paredes Casamichana",
+    "team": "Athletic Club",
+    "pos": "Defence",
+    "apps": 13,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "101870",
+    "name": "Roberto Navarro",
+    "team": "Athletic Club",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "126878",
+    "name": "Oihan Sancet",
+    "team": "Athletic Club",
+    "pos": "Midfield",
+    "apps": 10,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "3374",
+    "name": "Kylian Mbappé",
+    "team": "Real Madrid CF",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 14,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "125010",
+    "name": "Jude Bellingham",
+    "team": "Real Madrid CF",
+    "pos": "Midfield",
+    "apps": 14,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "169162",
+    "name": "Arda Guler",
+    "team": "Real Madrid CF",
+    "pos": "Midfield",
+    "apps": 15,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "247061",
+    "name": "Carlos Espí",
+    "team": "Real Madrid CF",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "277484",
+    "name": "Yan Diomandé",
+    "team": "Real Madrid CF",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "1556",
+    "name": "Vinicius Junior",
+    "team": "Real Madrid CF",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.215,
+   "draw": 0.255,
+   "awayWin": 0.529,
+   "pick": "A",
+   "confidence": 0.529,
+   "reasoning": "Poisson model: expected goals Athletic Club 0.89 vs Real Madrid CF 1.55, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Athletic Club at home: 3W-2D-2L, 11 scored and 6 conceded in 7 games.",
+    "Real Madrid CF away: 6W-0D-2L, 18 scored and 7 conceded in 8 games.",
+    "League averages this season: home teams 1.56 goals per game, away teams 1.39.",
+    "Recent league form (newest first): Athletic Club WLDWW, Real Madrid CF WLWWW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Athletic Club has 7 home games and Real Madrid CF 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "3374",
+    "name": "Kylian Mbappé",
+    "team": "Real Madrid CF",
+    "probability": 0.436,
+    "confidence": 0.349,
+    "reasoning": "14 of Real Madrid CF's 38 league goals this season (37%), applied to the 1.55 goals the model expects from them here.",
+    "evidence": [
+     "Kylian Mbappé: 14 league goals in 15 appearances this season.",
+     "Real Madrid CF have scored 38 league goals in 15 games; the model expects 1.55 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "2294",
+    "name": "Álex Berenguer",
+    "team": "Athletic Club",
+    "probability": 0.209,
+    "confidence": 0.167,
+    "reasoning": "5 of Athletic Club's 19 league goals this season (26%), applied to the 0.89 goals the model expects from them here.",
+    "evidence": [
+     "Álex Berenguer: 5 league goals in 14 appearances this season.",
+     "Athletic Club have scored 19 league goals in 13 games; the model expects 0.89 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "125010",
+    "name": "Jude Bellingham",
+    "team": "Real Madrid CF",
+    "probability": 0.185,
+    "confidence": 0.148,
+    "reasoning": "5 of Real Madrid CF's 38 league goals this season (13%), applied to the 1.55 goals the model expects from them here.",
+    "evidence": [
+     "Jude Bellingham: 5 league goals in 14 appearances this season.",
+     "Real Madrid CF have scored 38 league goals in 15 games; the model expects 1.55 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "0-1",
+    "probability": 0.135
+   },
+   "alternatives": [
+    {
+     "score": "1-1",
+     "probability": 0.12
+    },
+    {
+     "score": "0-2",
+     "probability": 0.105
+    },
+    {
+     "score": "1-2",
+     "probability": 0.093
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "0–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 0.89 (Athletic Club) and 1.55 (Real Madrid CF).",
+    "Top scorelines: 0-1 (13.5%), 1-1 (12.0%), 0-2 (10.5%), 1-2 (9.3%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Athletic Club has 7 home games and Real Madrid CF 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-05T04:35:29.238Z",
+ "lockedAt": "2026-12-05T04:35:44.943Z",
+ "result": null
+}
