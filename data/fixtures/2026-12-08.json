@@ -40,46 +40,6 @@
   }
  },
  {
-  "id": "575415",
-  "kickoffUtc": "2026-12-08T20:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "CL",
-   "name": "UEFA Champions League",
-   "country": "Europe"
-  },
-  "home": {
-   "id": "81",
-   "name": "FC Barcelona",
-   "short": "FCB"
-  },
-  "away": {
-   "id": "65",
-   "name": "Manchester City FC",
-   "short": "MCI"
-  }
- },
- {
-  "id": "575421",
-  "kickoffUtc": "2026-12-08T20:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "CL",
-   "name": "UEFA Champions League",
-   "country": "Europe"
-  },
-  "home": {
-   "id": "1899",
-   "name": "PAE AEK",
-   "short": "AEK"
-  },
-  "away": {
-   "id": "610",
-   "name": "Galatasaray SK",
-   "short": "GAL"
-  }
- },
- {
   "id": "575417",
   "kickoffUtc": "2026-12-08T20:00:00.000Z",
   "status": "scheduled",
@@ -120,6 +80,66 @@
   }
  },
  {
+  "id": "575415",
+  "kickoffUtc": "2026-12-08T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "CL",
+   "name": "UEFA Champions League",
+   "country": "Europe"
+  },
+  "home": {
+   "id": "81",
+   "name": "FC Barcelona",
+   "short": "FCB"
+  },
+  "away": {
+   "id": "65",
+   "name": "Manchester City FC",
+   "short": "MCI"
+  }
+ },
+ {
+  "id": "575421",
+  "kickoffUtc": "2026-12-08T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "CL",
+   "name": "UEFA Champions League",
+   "country": "Europe"
+  },
+  "home": {
+   "id": "1899",
+   "name": "PAE AEK",
+   "short": "AEK"
+  },
+  "away": {
+   "id": "610",
+   "name": "Galatasaray SK",
+   "short": "GAL"
+  }
+ },
+ {
+  "id": "575418",
+  "kickoffUtc": "2026-12-08T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "CL",
+   "name": "UEFA Champions League",
+   "country": "Europe"
+  },
+  "home": {
+   "id": "113",
+   "name": "SSC Napoli",
+   "short": "NAP"
+  },
+  "away": {
+   "id": "851",
+   "name": "Club Brugge KV",
+   "short": "BRU"
+  }
+ },
+ {
   "id": "575420",
   "kickoffUtc": "2026-12-08T20:00:00.000Z",
   "status": "scheduled",
@@ -157,26 +177,6 @@
    "id": "524",
    "name": "Paris Saint-Germain FC",
    "short": "PSG"
-  }
- },
- {
-  "id": "575418",
-  "kickoffUtc": "2026-12-08T20:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "CL",
-   "name": "UEFA Champions League",
-   "country": "Europe"
-  },
-  "home": {
-   "id": "113",
-   "name": "SSC Napoli",
-   "short": "NAP"
-  },
-  "away": {
-   "id": "851",
-   "name": "Club Brugge KV",
-   "short": "BRU"
   }
  }
 ]

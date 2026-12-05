@@ -2,7 +2,7 @@
  {
   "id": "560676",
   "kickoffUtc": "2026-12-05T12:30:00.000Z",
-  "status": "live",
+  "status": "finished",
   "league": {
    "id": "PL",
    "name": "Premier League",
@@ -22,7 +22,7 @@
  {
   "id": "564772",
   "kickoffUtc": "2026-12-05T13:00:00.000Z",
-  "status": "live",
+  "status": "finished",
   "league": {
    "id": "PD",
    "name": "Primera Division",
@@ -42,7 +42,7 @@
  {
   "id": "558507",
   "kickoffUtc": "2026-12-05T14:00:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "SA",
    "name": "Serie A",
@@ -60,29 +60,9 @@
   }
  },
  {
-  "id": "565879",
-  "kickoffUtc": "2026-12-05T14:30:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "BL1",
-   "name": "Bundesliga",
-   "country": "Germany"
-  },
-  "home": {
-   "id": "721",
-   "name": "RB Leipzig",
-   "short": "RBL"
-  },
-  "away": {
-   "id": "15",
-   "name": "1. FSV Mainz 05",
-   "short": "M05"
-  }
- },
- {
   "id": "565883",
   "kickoffUtc": "2026-12-05T14:30:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "BL1",
    "name": "Bundesliga",
@@ -102,7 +82,7 @@
  {
   "id": "565877",
   "kickoffUtc": "2026-12-05T14:30:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "BL1",
    "name": "Bundesliga",
@@ -120,29 +100,29 @@
   }
  },
  {
-  "id": "565881",
+  "id": "565879",
   "kickoffUtc": "2026-12-05T14:30:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "BL1",
    "name": "Bundesliga",
    "country": "Germany"
   },
   "home": {
-   "id": "17",
-   "name": "SC Freiburg",
-   "short": "SCF"
+   "id": "721",
+   "name": "RB Leipzig",
+   "short": "RBL"
   },
   "away": {
-   "id": "2",
-   "name": "TSG 1899 Hoffenheim",
-   "short": "TSG"
+   "id": "15",
+   "name": "1. FSV Mainz 05",
+   "short": "M05"
   }
  },
  {
   "id": "565875",
   "kickoffUtc": "2026-12-05T14:30:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "BL1",
    "name": "Bundesliga",
@@ -160,29 +140,29 @@
   }
  },
  {
-  "id": "560674",
-  "kickoffUtc": "2026-12-05T15:00:00.000Z",
-  "status": "scheduled",
+  "id": "565881",
+  "kickoffUtc": "2026-12-05T14:30:00.000Z",
+  "status": "finished",
   "league": {
-   "id": "PL",
-   "name": "Premier League",
-   "country": "England"
+   "id": "BL1",
+   "name": "Bundesliga",
+   "country": "Germany"
   },
   "home": {
-   "id": "341",
-   "name": "Leeds United FC",
-   "short": "LEE"
+   "id": "17",
+   "name": "SC Freiburg",
+   "short": "SCF"
   },
   "away": {
-   "id": "349",
-   "name": "Ipswich Town FC",
-   "short": "IPS"
+   "id": "2",
+   "name": "TSG 1899 Hoffenheim",
+   "short": "TSG"
   }
  },
  {
   "id": "560679",
   "kickoffUtc": "2026-12-05T15:00:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "PL",
    "name": "Premier League",
@@ -200,9 +180,29 @@
   }
  },
  {
+  "id": "560674",
+  "kickoffUtc": "2026-12-05T15:00:00.000Z",
+  "status": "finished",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "341",
+   "name": "Leeds United FC",
+   "short": "LEE"
+  },
+  "away": {
+   "id": "349",
+   "name": "Ipswich Town FC",
+   "short": "IPS"
+  }
+ },
+ {
   "id": "560678",
   "kickoffUtc": "2026-12-05T15:00:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "PL",
    "name": "Premier League",
@@ -220,29 +220,9 @@
   }
  },
  {
-  "id": "560673",
-  "kickoffUtc": "2026-12-05T15:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "PL",
-   "name": "Premier League",
-   "country": "England"
-  },
-  "home": {
-   "id": "66",
-   "name": "Manchester United FC",
-   "short": "MUN"
-  },
-  "away": {
-   "id": "1076",
-   "name": "Coventry City FC",
-   "short": "COV"
-  }
- },
- {
   "id": "564777",
   "kickoffUtc": "2026-12-05T15:15:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "PD",
    "name": "Primera Division",
@@ -262,7 +242,7 @@
  {
   "id": "559606",
   "kickoffUtc": "2026-12-05T16:15:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "FL1",
    "name": "Ligue 1",
@@ -280,9 +260,29 @@
   }
  },
  {
+  "id": "560673",
+  "kickoffUtc": "2026-12-05T16:35:00.000Z",
+  "status": "finished",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "66",
+   "name": "Manchester United FC",
+   "short": "MUN"
+  },
+  "away": {
+   "id": "1076",
+   "name": "Coventry City FC",
+   "short": "COV"
+  }
+ },
+ {
   "id": "558501",
   "kickoffUtc": "2026-12-05T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "SA",
    "name": "Serie A",
@@ -302,7 +302,7 @@
  {
   "id": "564776",
   "kickoffUtc": "2026-12-05T17:30:00.000Z",
-  "status": "scheduled",
+  "status": "live",
   "league": {
    "id": "PD",
    "name": "Primera Division",
@@ -320,29 +320,9 @@
   }
  },
  {
-  "id": "560680",
-  "kickoffUtc": "2026-12-05T17:30:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "PL",
-   "name": "Premier League",
-   "country": "England"
-  },
-  "home": {
-   "id": "351",
-   "name": "Nottingham Forest FC",
-   "short": "NOT"
-  },
-  "away": {
-   "id": "397",
-   "name": "Brighton & Hove Albion FC",
-   "short": "BHA"
-  }
- },
- {
   "id": "565878",
   "kickoffUtc": "2026-12-05T17:30:00.000Z",
-  "status": "scheduled",
+  "status": "live",
   "league": {
    "id": "BL1",
    "name": "Bundesliga",
@@ -357,6 +337,26 @@
    "id": "12",
    "name": "SV Werder Bremen",
    "short": "SVW"
+  }
+ },
+ {
+  "id": "560680",
+  "kickoffUtc": "2026-12-05T17:30:00.000Z",
+  "status": "live",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "351",
+   "name": "Nottingham Forest FC",
+   "short": "NOT"
+  },
+  "away": {
+   "id": "397",
+   "name": "Brighton & Hove Albion FC",
+   "short": "BHA"
   }
  },
  {
@@ -420,26 +420,6 @@
   }
  },
  {
-  "id": "559610",
-  "kickoffUtc": "2026-12-05T19:45:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "FL1",
-   "name": "Ligue 1",
-   "country": "France"
-  },
-  "home": {
-   "id": "576",
-   "name": "RC Strasbourg Alsace",
-   "short": "RC "
-  },
-  "away": {
-   "id": "525",
-   "name": "FC Lorient",
-   "short": "FCL"
-  }
- },
- {
   "id": "559605",
   "kickoffUtc": "2026-12-05T19:45:00.000Z",
   "status": "scheduled",
@@ -457,6 +437,26 @@
    "id": "533",
    "name": "Le Havre AC",
    "short": "HAC"
+  }
+ },
+ {
+  "id": "559610",
+  "kickoffUtc": "2026-12-05T19:45:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "FL1",
+   "name": "Ligue 1",
+   "country": "France"
+  },
+  "home": {
+   "id": "576",
+   "name": "RC Strasbourg Alsace",
+   "short": "RC "
+  },
+  "away": {
+   "id": "525",
+   "name": "FC Lorient",
+   "short": "FCL"
   }
  },
  {
