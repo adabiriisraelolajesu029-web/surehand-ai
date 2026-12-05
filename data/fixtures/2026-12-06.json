@@ -40,26 +40,6 @@
   }
  },
  {
-  "id": "560681",
-  "kickoffUtc": "2026-12-06T14:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "PL",
-   "name": "Premier League",
-   "country": "England"
-  },
-  "home": {
-   "id": "62",
-   "name": "Everton FC",
-   "short": "EVE"
-  },
-  "away": {
-   "id": "63",
-   "name": "Fulham FC",
-   "short": "FUL"
-  }
- },
- {
   "id": "560675",
   "kickoffUtc": "2026-12-06T14:00:00.000Z",
   "status": "scheduled",
@@ -117,6 +97,26 @@
    "id": "102",
    "name": "Atalanta BC",
    "short": "ATA"
+  }
+ },
+ {
+  "id": "560681",
+  "kickoffUtc": "2026-12-06T14:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "62",
+   "name": "Everton FC",
+   "short": "EVE"
+  },
+  "away": {
+   "id": "63",
+   "name": "Fulham FC",
+   "short": "FUL"
   }
  },
  {
@@ -260,26 +260,6 @@
   }
  },
  {
-  "id": "558505",
-  "kickoffUtc": "2026-12-06T19:45:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "SA",
-   "name": "Serie A",
-   "country": "Italy"
-  },
-  "home": {
-   "id": "98",
-   "name": "AC Milan",
-   "short": "MIL"
-  },
-  "away": {
-   "id": "112",
-   "name": "Parma Calcio 1913",
-   "short": "PAR"
-  }
- },
- {
   "id": "559607",
   "kickoffUtc": "2026-12-06T19:45:00.000Z",
   "status": "scheduled",
@@ -297,6 +277,26 @@
    "id": "522",
    "name": "OGC Nice",
    "short": "NIC"
+  }
+ },
+ {
+  "id": "558505",
+  "kickoffUtc": "2026-12-06T19:45:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "SA",
+   "name": "Serie A",
+   "country": "Italy"
+  },
+  "home": {
+   "id": "98",
+   "name": "AC Milan",
+   "short": "MIL"
+  },
+  "away": {
+   "id": "112",
+   "name": "Parma Calcio 1913",
+   "short": "PAR"
   }
  },
  {

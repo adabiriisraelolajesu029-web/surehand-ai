@@ -1,0 +1,383 @@
+{
+ "fixtureId": "558505",
+ "kickoffUtc": "2026-12-06T19:45:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "558505",
+   "kickoffUtc": "2026-12-06T19:45:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "SA",
+    "name": "Serie A",
+    "country": "Italy"
+   },
+   "home": {
+    "id": "98",
+    "name": "AC Milan",
+    "short": "MIL"
+   },
+   "away": {
+    "id": "112",
+    "name": "Parma Calcio 1913",
+    "short": "PAR"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.6641221374045803,
+   "awayGoals": 1.4045801526717556
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Cagliari Calcio",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Frosinone Calcio",
+     "venue": "H",
+     "gf": 5,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Genoa CFC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "FC Internazionale Milano",
+     "venue": "H",
+     "gf": 3,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Bologna FC 1909",
+     "venue": "H",
+     "gf": 2,
+     "ga": 4,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Frosinone Calcio",
+     "venue": "A",
+     "gf": 0,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "AS Roma",
+     "venue": "H",
+     "gf": 1,
+     "ga": 5,
+     "res": "L"
+    },
+    {
+     "opp": "Bologna FC 1909",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Atalanta BC",
+     "venue": "A",
+     "gf": 3,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Udinese Calcio",
+     "venue": "H",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 13,
+     "w": 9,
+     "d": 3,
+     "l": 1,
+     "gf": 29,
+     "ga": 14
+    },
+    "home": {
+     "p": 6,
+     "w": 5,
+     "d": 0,
+     "l": 1,
+     "gf": 18,
+     "ga": 8
+    },
+    "away": {
+     "p": 7,
+     "w": 4,
+     "d": 3,
+     "l": 0,
+     "gf": 11,
+     "ga": 6
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 13,
+     "w": 2,
+     "d": 2,
+     "l": 9,
+     "gf": 10,
+     "ga": 25
+    },
+    "home": {
+     "p": 7,
+     "w": 1,
+     "d": 2,
+     "l": 4,
+     "gf": 5,
+     "ga": 13
+    },
+    "away": {
+     "p": 6,
+     "w": 1,
+     "d": 0,
+     "l": 5,
+     "gf": 5,
+     "ga": 12
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-02-22",
+    "homeId": "98",
+    "awayId": "112",
+    "home": "AC Milan",
+    "away": "Parma Calcio 1913",
+    "hg": 0,
+    "ag": 1
+   },
+   {
+    "date": "2025-11-08",
+    "homeId": "112",
+    "awayId": "98",
+    "home": "Parma Calcio 1913",
+    "away": "AC Milan",
+    "hg": 2,
+    "ag": 2
+   },
+   {
+    "date": "2025-01-26",
+    "homeId": "98",
+    "awayId": "112",
+    "home": "AC Milan",
+    "away": "Parma Calcio 1913",
+    "hg": 3,
+    "ag": 2
+   },
+   {
+    "date": "2024-08-24",
+    "homeId": "112",
+    "awayId": "98",
+    "home": "Parma Calcio 1913",
+    "away": "AC Milan",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "date": "2021-04-10",
+    "homeId": "112",
+    "awayId": "98",
+    "home": "Parma Calcio 1913",
+    "away": "AC Milan",
+    "hg": 1,
+    "ag": 3
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "192142",
+    "name": "Alphadjo Cisse",
+    "team": "AC Milan",
+    "pos": "Midfield",
+    "apps": 13,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "3368",
+    "name": "Adrien Rabiot",
+    "team": "AC Milan",
+    "pos": "Midfield",
+    "apps": 11,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "145",
+    "name": "Christian Pulisic",
+    "team": "AC Milan",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "182192",
+    "name": "Diego Moreira",
+    "team": "AC Milan",
+    "pos": "Midfield",
+    "apps": 11,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "101431",
+    "name": "Gonçalo Ramos",
+    "team": "AC Milan",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "299423",
+    "name": "Simone Lontani",
+    "team": "Parma Calcio 1913",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.837,
+   "draw": 0.109,
+   "awayWin": 0.054,
+   "pick": "H",
+   "confidence": 0.8,
+   "reasoning": "Poisson model: expected goals AC Milan 3.00 vs Parma Calcio 1913 0.66, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "AC Milan at home: 5W-0D-1L, 18 scored and 8 conceded in 6 games.",
+    "Parma Calcio 1913 away: 1W-0D-5L, 5 scored and 12 conceded in 6 games.",
+    "League averages this season: home teams 1.66 goals per game, away teams 1.40.",
+    "Recent league form (newest first): AC Milan WWWWL, Parma Calcio 1913 LLLWD (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: AC Milan has 6 home games and Parma Calcio 1913 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "192142",
+    "name": "Alphadjo Cisse",
+    "team": "AC Milan",
+    "probability": 0.462,
+    "confidence": 0.37,
+    "reasoning": "6 of AC Milan's 29 league goals this season (21%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Alphadjo Cisse: 6 league goals in 13 appearances this season.",
+     "AC Milan have scored 29 league goals in 13 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "3368",
+    "name": "Adrien Rabiot",
+    "team": "AC Milan",
+    "probability": 0.462,
+    "confidence": 0.37,
+    "reasoning": "6 of AC Milan's 29 league goals this season (21%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Adrien Rabiot: 6 league goals in 11 appearances this season.",
+     "AC Milan have scored 29 league goals in 13 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "145",
+    "name": "Christian Pulisic",
+    "team": "AC Milan",
+    "probability": 0.404,
+    "confidence": 0.323,
+    "reasoning": "5 of AC Milan's 29 league goals this season (17%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Christian Pulisic: 5 league goals in 13 appearances this season.",
+     "AC Milan have scored 29 league goals in 13 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "2-0",
+    "probability": 0.116
+   },
+   "alternatives": [
+    {
+     "score": "3-0",
+     "probability": 0.116
+    },
+    {
+     "score": "4-0",
+     "probability": 0.087
+    },
+    {
+     "score": "1-0",
+     "probability": 0.077
+    }
+   ],
+   "confidence": 0.289,
+   "reasoning": "2–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 3.00 (AC Milan) and 0.66 (Parma Calcio 1913).",
+    "Top scorelines: 2-0 (11.6%), 3-0 (11.6%), 4-0 (8.7%), 1-0 (7.7%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: AC Milan has 6 home games and Parma Calcio 1913 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-05T14:00:23.640Z",
+ "lockedAt": "2026-12-05T14:00:41.388Z",
+ "result": null
+}
