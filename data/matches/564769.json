@@ -1,0 +1,317 @@
+{
+ "fixtureId": "564769",
+ "kickoffUtc": "2026-12-07T20:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "564769",
+   "kickoffUtc": "2026-12-07T20:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PD",
+    "name": "Primera Division",
+    "country": "Spain"
+   },
+   "home": {
+    "id": "559",
+    "name": "Sevilla FC",
+    "short": "SEV"
+   },
+   "away": {
+    "id": "84",
+    "name": "Málaga CF",
+    "short": "MAL"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.5890410958904109,
+   "awayGoals": 1.3835616438356164
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Real Sociedad de Fútbol",
+     "venue": "A",
+     "gf": 4,
+     "ga": 2,
+     "res": "W"
+    },
+    {
+     "opp": "Real Betis Balompié",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Deportivo Alavés",
+     "venue": "H",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "Getafe CF",
+     "venue": "A",
+     "gf": 1,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "CA Osasuna",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Athletic Club",
+     "venue": "H",
+     "gf": 3,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "CA Osasuna",
+     "venue": "A",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "Real Racing Club de Santander",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Real Betis Balompié",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Deportivo Alavés",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 14,
+     "w": 6,
+     "d": 4,
+     "l": 4,
+     "gf": 22,
+     "ga": 22
+    },
+    "home": {
+     "p": 7,
+     "w": 3,
+     "d": 2,
+     "l": 2,
+     "gf": 8,
+     "ga": 8
+    },
+    "away": {
+     "p": 7,
+     "w": 3,
+     "d": 2,
+     "l": 2,
+     "gf": 14,
+     "ga": 14
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 14,
+     "w": 0,
+     "d": 5,
+     "l": 9,
+     "gf": 12,
+     "ga": 28
+    },
+    "home": {
+     "p": 7,
+     "w": 0,
+     "d": 3,
+     "l": 4,
+     "gf": 9,
+     "ga": 16
+    },
+    "away": {
+     "p": 7,
+     "w": 0,
+     "d": 2,
+     "l": 5,
+     "gf": 3,
+     "ga": 12
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": []
+ },
+ "players": {
+  "home": [
+   {
+    "id": "213043",
+    "name": "Isaac",
+    "team": "Sevilla FC",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "127657",
+    "name": "Félix Correia",
+    "team": "Sevilla FC",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "226950",
+    "name": "Miguel Ángel Sierra",
+    "team": "Sevilla FC",
+    "pos": "Offence",
+    "apps": 8,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "221308",
+    "name": "Adrián",
+    "team": "Málaga CF",
+    "pos": "Offence",
+    "apps": 10,
+    "goals": 7,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.636,
+   "draw": 0.246,
+   "awayWin": 0.118,
+   "pick": "H",
+   "confidence": 0.636,
+   "reasoning": "Poisson model: expected goals Sevilla FC 1.57 vs Málaga CF 0.51, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Sevilla FC at home: 3W-2D-2L, 8 scored and 8 conceded in 7 games.",
+    "Málaga CF away: 0W-2D-5L, 3 scored and 12 conceded in 7 games.",
+    "League averages this season: home teams 1.59 goals per game, away teams 1.38.",
+    "Recent league form (newest first): Sevilla FC WDDLW, Málaga CF LLLLD (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Sevilla FC has 7 home games and Málaga CF 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "213043",
+    "name": "Isaac",
+    "team": "Sevilla FC",
+    "probability": 0.249,
+    "confidence": 0.199,
+    "reasoning": "4 of Sevilla FC's 22 league goals this season (18%), applied to the 1.57 goals the model expects from them here.",
+    "evidence": [
+     "Isaac: 4 league goals in 13 appearances this season.",
+     "Sevilla FC have scored 22 league goals in 14 games; the model expects 1.57 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "221308",
+    "name": "Adrián",
+    "team": "Málaga CF",
+    "probability": 0.226,
+    "confidence": 0.181,
+    "reasoning": "7 of Málaga CF's 12 league goals this season (50%), applied to the 0.51 goals the model expects from them here.",
+    "evidence": [
+     "Adrián: 7 league goals in 10 appearances this season.",
+     "Málaga CF have scored 12 league goals in 14 games; the model expects 0.51 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "127657",
+    "name": "Félix Correia",
+    "team": "Sevilla FC",
+    "probability": 0.193,
+    "confidence": 0.154,
+    "reasoning": "3 of Sevilla FC's 22 league goals this season (14%), applied to the 1.57 goals the model expects from them here.",
+    "evidence": [
+     "Félix Correia: 3 league goals in 11 appearances this season.",
+     "Sevilla FC have scored 22 league goals in 14 games; the model expects 1.57 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "1-0",
+    "probability": 0.195
+   },
+   "alternatives": [
+    {
+     "score": "2-0",
+     "probability": 0.154
+    },
+    {
+     "score": "0-0",
+     "probability": 0.124
+    },
+    {
+     "score": "1-1",
+     "probability": 0.1
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "1–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 1.57 (Sevilla FC) and 0.51 (Málaga CF).",
+    "Top scorelines: 1-0 (19.5%), 2-0 (15.4%), 0-0 (12.4%), 1-1 (10.0%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Sevilla FC has 7 home games and Málaga CF 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-06T14:09:57.874Z",
+ "lockedAt": "2026-12-06T14:10:32.107Z",
+ "result": null
+}

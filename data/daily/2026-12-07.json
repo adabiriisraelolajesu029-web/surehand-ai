@@ -1,0 +1,389 @@
+[
+ {
+  "fixture": {
+   "id": "558503",
+   "kickoffUtc": "2026-12-07T19:45:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "SA",
+    "name": "Serie A",
+    "country": "Italy"
+   },
+   "home": {
+    "id": "99",
+    "name": "ACF Fiorentina",
+    "short": "FIO"
+   },
+   "away": {
+    "id": "104",
+    "name": "Cagliari Calcio",
+    "short": "CAG"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.363,
+    "draw": 0.261,
+    "awayWin": 0.376,
+    "pick": "A",
+    "confidence": 0.376,
+    "reasoning": "Poisson model: expected goals ACF Fiorentina 1.31 vs Cagliari Calcio 1.34, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "ACF Fiorentina at home: 0W-3D-3L, 7 scored and 13 conceded in 6 games.",
+     "Cagliari Calcio away: 3W-0D-4L, 7 scored and 13 conceded in 7 games.",
+     "League averages this season: home teams 1.67 goals per game, away teams 1.41.",
+     "Recent league form (newest first): ACF Fiorentina LLDWD, Cagliari Calcio LLWLL (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: ACF Fiorentina has 6 home games and Cagliari Calcio 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "136113",
+     "name": "Daniel Maldini",
+     "team": "Cagliari Calcio",
+     "probability": 0.487,
+     "confidence": 0.39,
+     "reasoning": "5 of Cagliari Calcio's 10 league goals this season (50%), applied to the 1.34 goals the model expects from them here.",
+     "evidence": [
+      "Daniel Maldini: 5 league goals in 13 appearances this season.",
+      "Cagliari Calcio have scored 10 league goals in 13 games; the model expects 1.34 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "157538",
+     "name": "Mateo Pellegrino",
+     "team": "ACF Fiorentina",
+     "probability": 0.265,
+     "confidence": 0.212,
+     "reasoning": "4 of ACF Fiorentina's 17 league goals this season (24%), applied to the 1.31 goals the model expects from them here.",
+     "evidence": [
+      "Mateo Pellegrino: 4 league goals in 13 appearances this season.",
+      "ACF Fiorentina have scored 17 league goals in 13 games; the model expects 1.31 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "250304",
+     "name": "Franco Mastantuono",
+     "team": "ACF Fiorentina",
+     "probability": 0.265,
+     "confidence": 0.212,
+     "reasoning": "4 of ACF Fiorentina's 17 league goals this season (24%), applied to the 1.31 goals the model expects from them here.",
+     "evidence": [
+      "Franco Mastantuono: 4 league goals in 13 appearances this season.",
+      "ACF Fiorentina have scored 17 league goals in 13 games; the model expects 1.31 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "1-1",
+     "probability": 0.124
+    },
+    "alternatives": [
+     {
+      "score": "0-1",
+      "probability": 0.095
+     },
+     {
+      "score": "1-0",
+      "probability": 0.093
+     },
+     {
+      "score": "1-2",
+      "probability": 0.083
+     }
+    ],
+    "confidence": 0.3,
+    "reasoning": "1–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 1.31 (ACF Fiorentina) and 1.34 (Cagliari Calcio).",
+     "Top scorelines: 1-1 (12.4%), 0-1 (9.5%), 1-0 (9.3%), 1-2 (8.3%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: ACF Fiorentina has 6 home games and Cagliari Calcio 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-06T14:09:57.874Z"
+ },
+ {
+  "fixture": {
+   "id": "558506",
+   "kickoffUtc": "2026-12-07T17:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "SA",
+    "name": "Serie A",
+    "country": "Italy"
+   },
+   "home": {
+    "id": "454",
+    "name": "Venezia FC",
+    "short": "VEN"
+   },
+   "away": {
+    "id": "471",
+    "name": "US Sassuolo Calcio",
+    "short": "SAS"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.317,
+    "draw": 0.284,
+    "awayWin": 0.398,
+    "pick": "A",
+    "confidence": 0.398,
+    "reasoning": "Poisson model: expected goals Venezia FC 1.06 vs US Sassuolo Calcio 1.22, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "Venezia FC at home: 2W-1D-4L, 5 scored and 11 conceded in 7 games.",
+     "US Sassuolo Calcio away: 0W-1D-5L, 6 scored and 15 conceded in 6 games.",
+     "League averages this season: home teams 1.67 goals per game, away teams 1.41.",
+     "Recent league form (newest first): Venezia FC DLWLL, US Sassuolo Calcio DLLLL (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Venezia FC has 7 home games and US Sassuolo Calcio 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "82132",
+     "name": "Akor Adams",
+     "team": "Venezia FC",
+     "probability": 0.232,
+     "confidence": 0.185,
+     "reasoning": "2 of Venezia FC's 8 league goals this season (25%), applied to the 1.06 goals the model expects from them here.",
+     "evidence": [
+      "Akor Adams: 2 league goals in 13 appearances this season.",
+      "Venezia FC have scored 8 league goals in 13 games; the model expects 1.06 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "188464",
+     "name": "Antoine Hainaut",
+     "team": "Venezia FC",
+     "probability": 0.232,
+     "confidence": 0.185,
+     "reasoning": "2 of Venezia FC's 8 league goals this season (25%), applied to the 1.06 goals the model expects from them here.",
+     "evidence": [
+      "Antoine Hainaut: 2 league goals in 13 appearances this season.",
+      "Venezia FC have scored 8 league goals in 13 games; the model expects 1.06 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "183018",
+     "name": "Vasilije Adzic",
+     "team": "US Sassuolo Calcio",
+     "probability": 0.204,
+     "confidence": 0.163,
+     "reasoning": "3 of US Sassuolo Calcio's 16 league goals this season (19%), applied to the 1.22 goals the model expects from them here.",
+     "evidence": [
+      "Vasilije Adzic: 3 league goals in 11 appearances this season.",
+      "US Sassuolo Calcio have scored 16 league goals in 13 games; the model expects 1.22 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "1-1",
+     "probability": 0.132
+    },
+    "alternatives": [
+     {
+      "score": "0-1",
+      "probability": 0.125
+     },
+     {
+      "score": "1-0",
+      "probability": 0.109
+     },
+     {
+      "score": "0-0",
+      "probability": 0.103
+     }
+    ],
+    "confidence": 0.3,
+    "reasoning": "1–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 1.06 (Venezia FC) and 1.22 (US Sassuolo Calcio).",
+     "Top scorelines: 1-1 (13.2%), 0-1 (12.5%), 1-0 (10.9%), 0-0 (10.3%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Venezia FC has 7 home games and US Sassuolo Calcio 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-06T14:09:41.537Z"
+ },
+ {
+  "fixture": {
+   "id": "564769",
+   "kickoffUtc": "2026-12-07T20:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PD",
+    "name": "Primera Division",
+    "country": "Spain"
+   },
+   "home": {
+    "id": "559",
+    "name": "Sevilla FC",
+    "short": "SEV"
+   },
+   "away": {
+    "id": "84",
+    "name": "Málaga CF",
+    "short": "MAL"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.636,
+    "draw": 0.246,
+    "awayWin": 0.118,
+    "pick": "H",
+    "confidence": 0.636,
+    "reasoning": "Poisson model: expected goals Sevilla FC 1.57 vs Málaga CF 0.51, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "Sevilla FC at home: 3W-2D-2L, 8 scored and 8 conceded in 7 games.",
+     "Málaga CF away: 0W-2D-5L, 3 scored and 12 conceded in 7 games.",
+     "League averages this season: home teams 1.59 goals per game, away teams 1.38.",
+     "Recent league form (newest first): Sevilla FC WDDLW, Málaga CF LLLLD (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Sevilla FC has 7 home games and Málaga CF 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "213043",
+     "name": "Isaac",
+     "team": "Sevilla FC",
+     "probability": 0.249,
+     "confidence": 0.199,
+     "reasoning": "4 of Sevilla FC's 22 league goals this season (18%), applied to the 1.57 goals the model expects from them here.",
+     "evidence": [
+      "Isaac: 4 league goals in 13 appearances this season.",
+      "Sevilla FC have scored 22 league goals in 14 games; the model expects 1.57 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "221308",
+     "name": "Adrián",
+     "team": "Málaga CF",
+     "probability": 0.226,
+     "confidence": 0.181,
+     "reasoning": "7 of Málaga CF's 12 league goals this season (50%), applied to the 0.51 goals the model expects from them here.",
+     "evidence": [
+      "Adrián: 7 league goals in 10 appearances this season.",
+      "Málaga CF have scored 12 league goals in 14 games; the model expects 0.51 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "127657",
+     "name": "Félix Correia",
+     "team": "Sevilla FC",
+     "probability": 0.193,
+     "confidence": 0.154,
+     "reasoning": "3 of Sevilla FC's 22 league goals this season (14%), applied to the 1.57 goals the model expects from them here.",
+     "evidence": [
+      "Félix Correia: 3 league goals in 11 appearances this season.",
+      "Sevilla FC have scored 22 league goals in 14 games; the model expects 1.57 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "1-0",
+     "probability": 0.195
+    },
+    "alternatives": [
+     {
+      "score": "2-0",
+      "probability": 0.154
+     },
+     {
+      "score": "0-0",
+      "probability": 0.124
+     },
+     {
+      "score": "1-1",
+      "probability": 0.1
+     }
+    ],
+    "confidence": 0.3,
+    "reasoning": "1–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 1.57 (Sevilla FC) and 0.51 (Málaga CF).",
+     "Top scorelines: 1-0 (19.5%), 2-0 (15.4%), 0-0 (12.4%), 1-1 (10.0%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Sevilla FC has 7 home games and Málaga CF 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-06T14:10:32.107Z"
+ }
+]
