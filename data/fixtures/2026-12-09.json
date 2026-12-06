@@ -60,6 +60,26 @@
   }
  },
  {
+  "id": "575322",
+  "kickoffUtc": "2026-12-09T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "CL",
+   "name": "UEFA Champions League",
+   "country": "Europe"
+  },
+  "home": {
+   "id": "10",
+   "name": "VfB Stuttgart",
+   "short": "VFB"
+  },
+  "away": {
+   "id": "521",
+   "name": "Lille OSC",
+   "short": "LIL"
+  }
+ },
+ {
   "id": "575290",
   "kickoffUtc": "2026-12-09T20:00:00.000Z",
   "status": "scheduled",
@@ -120,46 +140,6 @@
   }
  },
  {
-  "id": "575322",
-  "kickoffUtc": "2026-12-09T20:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "CL",
-   "name": "UEFA Champions League",
-   "country": "Europe"
-  },
-  "home": {
-   "id": "10",
-   "name": "VfB Stuttgart",
-   "short": "VFB"
-  },
-  "away": {
-   "id": "521",
-   "name": "Lille OSC",
-   "short": "LIL"
-  }
- },
- {
-  "id": "575295",
-  "kickoffUtc": "2026-12-09T20:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "CL",
-   "name": "UEFA Champions League",
-   "country": "Europe"
-  },
-  "home": {
-   "id": "64",
-   "name": "Liverpool FC",
-   "short": "LIV"
-  },
-  "away": {
-   "id": "503",
-   "name": "FC Porto",
-   "short": "FCP"
-  }
- },
- {
   "id": "575317",
   "kickoffUtc": "2026-12-09T20:00:00.000Z",
   "status": "scheduled",
@@ -197,6 +177,26 @@
    "id": "108",
    "name": "FC Internazionale Milano",
    "short": "INT"
+  }
+ },
+ {
+  "id": "575295",
+  "kickoffUtc": "2026-12-09T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "CL",
+   "name": "UEFA Champions League",
+   "country": "Europe"
+  },
+  "home": {
+   "id": "64",
+   "name": "Liverpool FC",
+   "short": "LIV"
+  },
+  "away": {
+   "id": "503",
+   "name": "FC Porto",
+   "short": "FCP"
   }
  }
 ]
