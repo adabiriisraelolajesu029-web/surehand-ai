@@ -1,0 +1,82 @@
+[
+ {
+  "id": "565888",
+  "kickoffUtc": "2026-12-11T19:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "BL1",
+   "name": "Bundesliga",
+   "country": "Germany"
+  },
+  "home": {
+   "id": "7",
+   "name": "Hamburger SV",
+   "short": "HSV"
+  },
+  "away": {
+   "id": "6",
+   "name": "FC Schalke 04",
+   "short": "S04"
+  }
+ },
+ {
+  "id": "559602",
+  "kickoffUtc": "2026-12-11T19:45:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "FL1",
+   "name": "Ligue 1",
+   "country": "France"
+  },
+  "home": {
+   "id": "519",
+   "name": "AJ Auxerre",
+   "short": "AJA"
+  },
+  "away": {
+   "id": "511",
+   "name": "Toulouse FC",
+   "short": "TOU"
+  }
+ },
+ {
+  "id": "558491",
+  "kickoffUtc": "2026-12-11T19:45:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "SA",
+   "name": "Serie A",
+   "country": "Italy"
+  },
+  "home": {
+   "id": "115",
+   "name": "Udinese Calcio",
+   "short": "UDI"
+  },
+  "away": {
+   "id": "470",
+   "name": "Frosinone Calcio",
+   "short": "FRO"
+  }
+ },
+ {
+  "id": "564783",
+  "kickoffUtc": "2026-12-11T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PD",
+   "name": "Primera Division",
+   "country": "Spain"
+  },
+  "home": {
+   "id": "285",
+   "name": "Elche CF",
+   "short": "ELC"
+  },
+  "away": {
+   "id": "559",
+   "name": "Sevilla FC",
+   "short": "SEV"
+  }
+ }
+]
