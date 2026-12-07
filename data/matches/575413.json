@@ -1,0 +1,319 @@
+{
+ "fixtureId": "575413",
+ "kickoffUtc": "2026-12-08T17:45:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "575413",
+   "kickoffUtc": "2026-12-08T17:45:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "CL",
+    "name": "UEFA Champions League",
+    "country": "Europe"
+   },
+   "home": {
+    "id": "94",
+    "name": "Villarreal CF",
+    "short": "VIL"
+   },
+   "away": {
+    "id": "10233",
+    "name": "Sabah FK",
+    "short": "SAB"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 2.1333333333333333,
+   "awayGoals": 1.6222222222222222
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "SK Slavia Praha",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Paris Saint-Germain FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 6,
+     "res": "L"
+    },
+    {
+     "opp": "Liverpool FC",
+     "venue": "A",
+     "gf": 3,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "SSC Napoli",
+     "venue": "H",
+     "gf": 3,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Borussia Dortmund",
+     "venue": "A",
+     "gf": 2,
+     "ga": 3,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "FC Barcelona",
+     "venue": "H",
+     "gf": 1,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Viking FK",
+     "venue": "A",
+     "gf": 1,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Borussia Dortmund",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "SK Slavia Praha",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Manchester United FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 4,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 5,
+     "w": 2,
+     "d": 0,
+     "l": 3,
+     "gf": 9,
+     "ga": 14
+    },
+    "home": {
+     "p": 2,
+     "w": 1,
+     "d": 0,
+     "l": 1,
+     "gf": 3,
+     "ga": 7
+    },
+    "away": {
+     "p": 3,
+     "w": 1,
+     "d": 0,
+     "l": 2,
+     "gf": 6,
+     "ga": 7
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 5,
+     "w": 1,
+     "d": 0,
+     "l": 4,
+     "gf": 5,
+     "ga": 14
+    },
+    "home": {
+     "p": 3,
+     "w": 1,
+     "d": 0,
+     "l": 2,
+     "gf": 4,
+     "ga": 6
+    },
+    "away": {
+     "p": 2,
+     "w": 0,
+     "d": 0,
+     "l": 2,
+     "gf": 1,
+     "ga": 8
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": []
+ },
+ "players": {
+  "home": [
+   {
+    "id": "212858",
+    "name": "Santiago Mouriño",
+    "team": "Villarreal CF",
+    "pos": "Defence",
+    "apps": 5,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "136646",
+    "name": "Georges Mikautadze",
+    "team": "Villarreal CF",
+    "pos": "Offence",
+    "apps": 5,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "177826",
+    "name": "Tani Oluwaseyi",
+    "team": "Villarreal CF",
+    "pos": "Offence",
+    "apps": 5,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "216459",
+    "name": "Joy-Lance Mickels",
+    "team": "Sabah FK",
+    "pos": "Offence",
+    "apps": 5,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.722,
+   "draw": 0.146,
+   "awayWin": 0.132,
+   "pick": "H",
+   "confidence": 0.577,
+   "reasoning": "Poisson model: expected goals Villarreal CF 3.00 vs Sabah FK 1.27, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Villarreal CF at home: 1W-0D-1L, 3 scored and 7 conceded in 2 games.",
+    "Sabah FK away: 0W-0D-2L, 1 scored and 8 conceded in 2 games.",
+    "League averages this season: home teams 2.13 goals per game, away teams 1.62.",
+    "Recent league form (newest first): Villarreal CF WLLWL, Sabah FK LLLWL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Villarreal CF has 2 home games and Sabah FK 2 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Champions League: the model only sees this competition's matches (few games per team), not domestic form or club strength, so treat it as rough.",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "212858",
+    "name": "Santiago Mouriño",
+    "team": "Villarreal CF",
+    "probability": 0.487,
+    "confidence": 0.292,
+    "reasoning": "2 of Villarreal CF's 9 league goals this season (22%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Santiago Mouriño: 2 league goals in 5 appearances this season.",
+     "Villarreal CF have scored 9 league goals in 5 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "136646",
+    "name": "Georges Mikautadze",
+    "team": "Villarreal CF",
+    "probability": 0.487,
+    "confidence": 0.292,
+    "reasoning": "2 of Villarreal CF's 9 league goals this season (22%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Georges Mikautadze: 2 league goals in 5 appearances this season.",
+     "Villarreal CF have scored 9 league goals in 5 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "177826",
+    "name": "Tani Oluwaseyi",
+    "team": "Villarreal CF",
+    "probability": 0.487,
+    "confidence": 0.292,
+    "reasoning": "2 of Villarreal CF's 9 league goals this season (22%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Tani Oluwaseyi: 2 league goals in 5 appearances this season.",
+     "Villarreal CF have scored 9 league goals in 5 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "2-1",
+    "probability": 0.08
+   },
+   "alternatives": [
+    {
+     "score": "3-1",
+     "probability": 0.08
+    },
+    {
+     "score": "2-0",
+     "probability": 0.063
+    },
+    {
+     "score": "3-0",
+     "probability": 0.063
+    }
+   ],
+   "confidence": 0.1,
+   "reasoning": "2–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 3.00 (Villarreal CF) and 1.27 (Sabah FK).",
+    "Top scorelines: 2-1 (8.0%), 3-1 (8.0%), 2-0 (6.3%), 3-0 (6.3%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Villarreal CF has 2 home games and Sabah FK 2 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Champions League: the model only sees this competition's matches (few games per team), not domestic form or club strength, so treat it as rough.",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-07T16:36:50.733Z",
+ "lockedAt": "2026-12-07T16:37:22.151Z",
+ "result": null
+}

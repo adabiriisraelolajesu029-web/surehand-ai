@@ -1,0 +1,328 @@
+{
+ "fixtureId": "575420",
+ "kickoffUtc": "2026-12-08T20:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "575420",
+   "kickoffUtc": "2026-12-08T20:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "CL",
+    "name": "UEFA Champions League",
+    "country": "Europe"
+   },
+   "home": {
+    "id": "66",
+    "name": "Manchester United FC",
+    "short": "MUN"
+   },
+   "away": {
+    "id": "721",
+    "name": "RB Leipzig",
+    "short": "RBL"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 2.1333333333333333,
+   "awayGoals": 1.6222222222222222
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Sporting Clube de Portugal",
+     "venue": "A",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "AS Roma",
+     "venue": "H",
+     "gf": 3,
+     "ga": 2,
+     "res": "W"
+    },
+    {
+     "opp": "Como 1907",
+     "venue": "A",
+     "gf": 1,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Club Atlético de Madrid",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Sabah FK",
+     "venue": "H",
+     "gf": 4,
+     "ga": 0,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Racing Club de Lens",
+     "venue": "H",
+     "gf": 3,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Manchester City FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Real Madrid CF",
+     "venue": "A",
+     "gf": 1,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "PSV",
+     "venue": "H",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Como 1907",
+     "venue": "A",
+     "gf": 1,
+     "ga": 4,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 5,
+     "w": 2,
+     "d": 1,
+     "l": 2,
+     "gf": 10,
+     "ga": 10
+    },
+    "home": {
+     "p": 2,
+     "w": 2,
+     "d": 0,
+     "l": 0,
+     "gf": 7,
+     "ga": 2
+    },
+    "away": {
+     "p": 3,
+     "w": 0,
+     "d": 1,
+     "l": 2,
+     "gf": 3,
+     "ga": 8
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 5,
+     "w": 2,
+     "d": 0,
+     "l": 3,
+     "gf": 8,
+     "ga": 12
+    },
+    "home": {
+     "p": 3,
+     "w": 2,
+     "d": 0,
+     "l": 1,
+     "gf": 6,
+     "ga": 4
+    },
+    "away": {
+     "p": 2,
+     "w": 0,
+     "d": 0,
+     "l": 2,
+     "gf": 2,
+     "ga": 8
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2020-12-08",
+    "homeId": "721",
+    "awayId": "66",
+    "home": "RB Leipzig",
+    "away": "Manchester United FC",
+    "hg": 3,
+    "ag": 2
+   },
+   {
+    "date": "2020-10-28",
+    "homeId": "66",
+    "awayId": "721",
+    "home": "Manchester United FC",
+    "away": "RB Leipzig",
+    "hg": 5,
+    "ag": 0
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "3257",
+    "name": "Bruno Fernandes",
+    "team": "Manchester United FC",
+    "pos": "Midfield",
+    "apps": 5,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "30842",
+    "name": "Matheus Cunha",
+    "team": "Manchester United FC",
+    "pos": "Offence",
+    "apps": 4,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "169295",
+    "name": "Antonio Nusa",
+    "team": "RB Leipzig",
+    "pos": "Offence",
+    "apps": 5,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.746,
+   "draw": 0.14,
+   "awayWin": 0.114,
+   "pick": "H",
+   "confidence": 0.596,
+   "reasoning": "Poisson model: expected goals Manchester United FC 3.00 vs RB Leipzig 1.15, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Manchester United FC at home: 2W-0D-0L, 7 scored and 2 conceded in 2 games.",
+    "RB Leipzig away: 0W-0D-2L, 2 scored and 8 conceded in 2 games.",
+    "League averages this season: home teams 2.13 goals per game, away teams 1.62.",
+    "Recent league form (newest first): Manchester United FC DWLLW, RB Leipzig WLLWL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Manchester United FC has 2 home games and RB Leipzig 2 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Champions League: the model only sees this competition's matches (few games per team), not domestic form or club strength, so treat it as rough.",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "3257",
+    "name": "Bruno Fernandes",
+    "team": "Manchester United FC",
+    "probability": 0.699,
+    "confidence": 0.3,
+    "reasoning": "4 of Manchester United FC's 10 league goals this season (40%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Bruno Fernandes: 4 league goals in 5 appearances this season.",
+     "Manchester United FC have scored 10 league goals in 5 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "30842",
+    "name": "Matheus Cunha",
+    "team": "Manchester United FC",
+    "probability": 0.593,
+    "confidence": 0.3,
+    "reasoning": "3 of Manchester United FC's 10 league goals this season (30%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Matheus Cunha: 3 league goals in 4 appearances this season.",
+     "Manchester United FC have scored 10 league goals in 5 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "169295",
+    "name": "Antonio Nusa",
+    "team": "RB Leipzig",
+    "probability": 0.35,
+    "confidence": 0.21,
+    "reasoning": "3 of RB Leipzig's 8 league goals this season (38%), applied to the 1.15 goals the model expects from them here.",
+    "evidence": [
+     "Antonio Nusa: 3 league goals in 5 appearances this season.",
+     "RB Leipzig have scored 8 league goals in 5 games; the model expects 1.15 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "2-1",
+    "probability": 0.082
+   },
+   "alternatives": [
+    {
+     "score": "3-1",
+     "probability": 0.082
+    },
+    {
+     "score": "2-0",
+     "probability": 0.071
+    },
+    {
+     "score": "3-0",
+     "probability": 0.071
+    }
+   ],
+   "confidence": 0.102,
+   "reasoning": "2–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 3.00 (Manchester United FC) and 1.15 (RB Leipzig).",
+    "Top scorelines: 2-1 (8.2%), 3-1 (8.2%), 2-0 (7.1%), 3-0 (7.1%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Manchester United FC has 2 home games and RB Leipzig 2 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Champions League: the model only sees this competition's matches (few games per team), not domestic form or club strength, so treat it as rough.",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-07T16:39:31.250Z",
+ "lockedAt": "2026-12-07T16:39:49.699Z",
+ "result": null
+}

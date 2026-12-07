@@ -1,0 +1,281 @@
+{
+ "fixtureId": "575414",
+ "kickoffUtc": "2026-12-08T17:45:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "575414",
+   "kickoffUtc": "2026-12-08T17:45:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "CL",
+    "name": "UEFA Champions League",
+    "country": "Europe"
+   },
+   "home": {
+    "id": "5720",
+    "name": "Viking FK",
+    "short": "VIK"
+   },
+   "away": {
+    "id": "675",
+    "name": "Feyenoord Rotterdam",
+    "short": "FEY"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 2.1333333333333333,
+   "awayGoals": 1.6222222222222222
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Club Atlético de Madrid",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Sabah FK",
+     "venue": "H",
+     "gf": 4,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Aston Villa FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "FC Bayern München",
+     "venue": "H",
+     "gf": 3,
+     "ga": 3,
+     "res": "D"
+    },
+    {
+     "opp": "VfB Stuttgart",
+     "venue": "A",
+     "gf": 1,
+     "ga": 3,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "FC Porto",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "FC Internazionale Milano",
+     "venue": "H",
+     "gf": 0,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Real Betis Balompié",
+     "venue": "A",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "Como 1907",
+     "venue": "H",
+     "gf": 3,
+     "ga": 2,
+     "res": "W"
+    },
+    {
+     "opp": "FC Barcelona",
+     "venue": "A",
+     "gf": 1,
+     "ga": 5,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 5,
+     "w": 1,
+     "d": 1,
+     "l": 3,
+     "gf": 9,
+     "ga": 12
+    },
+    "home": {
+     "p": 2,
+     "w": 1,
+     "d": 1,
+     "l": 0,
+     "gf": 7,
+     "ga": 4
+    },
+    "away": {
+     "p": 3,
+     "w": 0,
+     "d": 0,
+     "l": 3,
+     "gf": 2,
+     "ga": 8
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 5,
+     "w": 1,
+     "d": 0,
+     "l": 4,
+     "gf": 4,
+     "ga": 12
+    },
+    "home": {
+     "p": 3,
+     "w": 1,
+     "d": 0,
+     "l": 2,
+     "gf": 3,
+     "ga": 6
+    },
+    "away": {
+     "p": 2,
+     "w": 0,
+     "d": 0,
+     "l": 2,
+     "gf": 1,
+     "ga": 6
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": []
+ },
+ "players": {
+  "home": [
+   {
+    "id": "44024",
+    "name": "Zlatko Tripić",
+    "team": "Viking FK",
+    "pos": "Offence",
+    "apps": 5,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "81019",
+    "name": "Peter Christiansen",
+    "team": "Viking FK",
+    "pos": "Offence",
+    "apps": 5,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": []
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.814,
+   "draw": 0.118,
+   "awayWin": 0.068,
+   "pick": "H",
+   "confidence": 0.651,
+   "reasoning": "Poisson model: expected goals Viking FK 3.00 vs Feyenoord Rotterdam 0.79, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Viking FK at home: 1W-1D-0L, 7 scored and 4 conceded in 2 games.",
+    "Feyenoord Rotterdam away: 0W-0D-2L, 1 scored and 6 conceded in 2 games.",
+    "League averages this season: home teams 2.13 goals per game, away teams 1.62.",
+    "Recent league form (newest first): Viking FK LWLDL, Feyenoord Rotterdam LLLWL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Viking FK has 2 home games and Feyenoord Rotterdam 2 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Champions League: the model only sees this competition's matches (few games per team), not domestic form or club strength, so treat it as rough.",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "44024",
+    "name": "Zlatko Tripić",
+    "team": "Viking FK",
+    "probability": 0.487,
+    "confidence": 0.292,
+    "reasoning": "2 of Viking FK's 9 league goals this season (22%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Zlatko Tripić: 2 league goals in 5 appearances this season.",
+     "Viking FK have scored 9 league goals in 5 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "81019",
+    "name": "Peter Christiansen",
+    "team": "Viking FK",
+    "probability": 0.487,
+    "confidence": 0.292,
+    "reasoning": "2 of Viking FK's 9 league goals this season (22%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Peter Christiansen: 2 league goals in 5 appearances this season.",
+     "Viking FK have scored 9 league goals in 5 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "2-0",
+    "probability": 0.102
+   },
+   "alternatives": [
+    {
+     "score": "3-0",
+     "probability": 0.102
+    },
+    {
+     "score": "2-1",
+     "probability": 0.081
+    },
+    {
+     "score": "3-1",
+     "probability": 0.081
+    }
+   ],
+   "confidence": 0.127,
+   "reasoning": "2–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 3.00 (Viking FK) and 0.79 (Feyenoord Rotterdam).",
+    "Top scorelines: 2-0 (10.2%), 3-0 (10.2%), 2-1 (8.1%), 3-1 (8.1%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Viking FK has 2 home games and Feyenoord Rotterdam 2 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Champions League: the model only sees this competition's matches (few games per team), not domestic form or club strength, so treat it as rough.",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-07T16:37:22.152Z",
+ "lockedAt": "2026-12-07T16:37:39.435Z",
+ "result": null
+}

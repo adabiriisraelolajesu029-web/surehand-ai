@@ -1,0 +1,309 @@
+{
+ "fixtureId": "575419",
+ "kickoffUtc": "2026-12-08T20:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "575419",
+   "kickoffUtc": "2026-12-08T20:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "CL",
+    "name": "UEFA Champions League",
+    "country": "Europe"
+   },
+   "home": {
+    "id": "100",
+    "name": "AS Roma",
+    "short": "ROM"
+   },
+   "away": {
+    "id": "498",
+    "name": "Sporting Clube de Portugal",
+    "short": "SPO"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 2.1333333333333333,
+   "awayGoals": 1.6222222222222222
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Paris Saint-Germain FC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "Manchester United FC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "ŠK Slovan Bratislava",
+     "venue": "H",
+     "gf": 4,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Real Madrid CF",
+     "venue": "H",
+     "gf": 3,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Fenerbahçe SK",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Manchester United FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "FK Shakhtar Donetsk",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "LASK Linz",
+     "venue": "H",
+     "gf": 2,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Racing Club de Lens",
+     "venue": "A",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Galatasaray SK",
+     "venue": "H",
+     "gf": 3,
+     "ga": 1,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 5,
+     "w": 1,
+     "d": 2,
+     "l": 2,
+     "gf": 12,
+     "ga": 10
+    },
+    "home": {
+     "p": 2,
+     "w": 1,
+     "d": 0,
+     "l": 1,
+     "gf": 7,
+     "ga": 4
+    },
+    "away": {
+     "p": 3,
+     "w": 0,
+     "d": 2,
+     "l": 1,
+     "gf": 5,
+     "ga": 6
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 5,
+     "w": 3,
+     "d": 1,
+     "l": 1,
+     "gf": 10,
+     "ga": 6
+    },
+    "home": {
+     "p": 3,
+     "w": 1,
+     "d": 1,
+     "l": 1,
+     "gf": 7,
+     "ga": 6
+    },
+    "away": {
+     "p": 2,
+     "w": 2,
+     "d": 0,
+     "l": 0,
+     "gf": 3,
+     "ga": 0
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": []
+ },
+ "players": {
+  "home": [
+   {
+    "id": "7457",
+    "name": "Donyell Malen",
+    "team": "AS Roma",
+    "pos": "Offence",
+    "apps": 5,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "32386",
+    "name": "Luis Suárez",
+    "team": "Sporting Clube de Portugal",
+    "pos": "Offence",
+    "apps": 5,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "188816",
+    "name": "Issa Doumbia",
+    "team": "Sporting Clube de Portugal",
+    "pos": "Midfield",
+    "apps": 5,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.263,
+   "draw": 0.227,
+   "awayWin": 0.51,
+   "pick": "A",
+   "confidence": 0.408,
+   "reasoning": "Poisson model: expected goals AS Roma 1.27 vs Sporting Clube de Portugal 1.85, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "AS Roma at home: 1W-0D-1L, 7 scored and 4 conceded in 2 games.",
+    "Sporting Clube de Portugal away: 2W-0D-0L, 3 scored and 0 conceded in 2 games.",
+    "League averages this season: home teams 2.13 goals per game, away teams 1.62.",
+    "Recent league form (newest first): AS Roma DLWLD, Sporting Clube de Portugal DWLWW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: AS Roma has 2 home games and Sporting Clube de Portugal 2 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Champions League: the model only sees this competition's matches (few games per team), not domestic form or club strength, so treat it as rough.",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "32386",
+    "name": "Luis Suárez",
+    "team": "Sporting Clube de Portugal",
+    "probability": 0.604,
+    "confidence": 0.3,
+    "reasoning": "6 of Sporting Clube de Portugal's 10 league goals this season (50%), applied to the 1.85 goals the model expects from them here.",
+    "evidence": [
+     "Luis Suárez: 6 league goals in 5 appearances this season.",
+     "Sporting Clube de Portugal have scored 10 league goals in 5 games; the model expects 1.85 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "7457",
+    "name": "Donyell Malen",
+    "team": "AS Roma",
+    "probability": 0.411,
+    "confidence": 0.247,
+    "reasoning": "5 of AS Roma's 12 league goals this season (42%), applied to the 1.27 goals the model expects from them here.",
+    "evidence": [
+     "Donyell Malen: 5 league goals in 5 appearances this season.",
+     "AS Roma have scored 12 league goals in 5 games; the model expects 1.27 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "188816",
+    "name": "Issa Doumbia",
+    "team": "Sporting Clube de Portugal",
+    "probability": 0.31,
+    "confidence": 0.186,
+    "reasoning": "2 of Sporting Clube de Portugal's 10 league goals this season (20%), applied to the 1.85 goals the model expects from them here.",
+    "evidence": [
+     "Issa Doumbia: 2 league goals in 5 appearances this season.",
+     "Sporting Clube de Portugal have scored 10 league goals in 5 games; the model expects 1.85 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "1-1",
+    "probability": 0.104
+   },
+   "alternatives": [
+    {
+     "score": "1-2",
+     "probability": 0.096
+    },
+    {
+     "score": "0-1",
+     "probability": 0.082
+    },
+    {
+     "score": "0-2",
+     "probability": 0.075
+    }
+   ],
+   "confidence": 0.13,
+   "reasoning": "1–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 1.27 (AS Roma) and 1.85 (Sporting Clube de Portugal).",
+    "Top scorelines: 1-1 (10.4%), 1-2 (9.6%), 0-1 (8.2%), 0-2 (7.5%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: AS Roma has 2 home games and Sporting Clube de Portugal 2 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Champions League: the model only sees this competition's matches (few games per team), not domestic form or club strength, so treat it as rough.",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-07T16:38:16.714Z",
+ "lockedAt": "2026-12-07T16:38:35.243Z",
+ "result": null
+}

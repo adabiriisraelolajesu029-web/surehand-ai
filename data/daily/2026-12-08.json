@@ -1,0 +1,1113 @@
+[
+ {
+  "fixture": {
+   "id": "575413",
+   "kickoffUtc": "2026-12-08T17:45:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "CL",
+    "name": "UEFA Champions League",
+    "country": "Europe"
+   },
+   "home": {
+    "id": "94",
+    "name": "Villarreal CF",
+    "short": "VIL"
+   },
+   "away": {
+    "id": "10233",
+    "name": "Sabah FK",
+    "short": "SAB"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.722,
+    "draw": 0.146,
+    "awayWin": 0.132,
+    "pick": "H",
+    "confidence": 0.577,
+    "reasoning": "Poisson model: expected goals Villarreal CF 3.00 vs Sabah FK 1.27, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "Villarreal CF at home: 1W-0D-1L, 3 scored and 7 conceded in 2 games.",
+     "Sabah FK away: 0W-0D-2L, 1 scored and 8 conceded in 2 games.",
+     "League averages this season: home teams 2.13 goals per game, away teams 1.62.",
+     "Recent league form (newest first): Villarreal CF WLLWL, Sabah FK LLLWL (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Villarreal CF has 2 home games and Sabah FK 2 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Champions League: the model only sees this competition's matches (few games per team), not domestic form or club strength, so treat it as rough.",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "212858",
+     "name": "Santiago Mouriño",
+     "team": "Villarreal CF",
+     "probability": 0.487,
+     "confidence": 0.292,
+     "reasoning": "2 of Villarreal CF's 9 league goals this season (22%), applied to the 3.00 goals the model expects from them here.",
+     "evidence": [
+      "Santiago Mouriño: 2 league goals in 5 appearances this season.",
+      "Villarreal CF have scored 9 league goals in 5 games; the model expects 3.00 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "136646",
+     "name": "Georges Mikautadze",
+     "team": "Villarreal CF",
+     "probability": 0.487,
+     "confidence": 0.292,
+     "reasoning": "2 of Villarreal CF's 9 league goals this season (22%), applied to the 3.00 goals the model expects from them here.",
+     "evidence": [
+      "Georges Mikautadze: 2 league goals in 5 appearances this season.",
+      "Villarreal CF have scored 9 league goals in 5 games; the model expects 3.00 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "177826",
+     "name": "Tani Oluwaseyi",
+     "team": "Villarreal CF",
+     "probability": 0.487,
+     "confidence": 0.292,
+     "reasoning": "2 of Villarreal CF's 9 league goals this season (22%), applied to the 3.00 goals the model expects from them here.",
+     "evidence": [
+      "Tani Oluwaseyi: 2 league goals in 5 appearances this season.",
+      "Villarreal CF have scored 9 league goals in 5 games; the model expects 3.00 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "2-1",
+     "probability": 0.08
+    },
+    "alternatives": [
+     {
+      "score": "3-1",
+      "probability": 0.08
+     },
+     {
+      "score": "2-0",
+      "probability": 0.063
+     },
+     {
+      "score": "3-0",
+      "probability": 0.063
+     }
+    ],
+    "confidence": 0.1,
+    "reasoning": "2–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 3.00 (Villarreal CF) and 1.27 (Sabah FK).",
+     "Top scorelines: 2-1 (8.0%), 3-1 (8.0%), 2-0 (6.3%), 3-0 (6.3%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Villarreal CF has 2 home games and Sabah FK 2 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Champions League: the model only sees this competition's matches (few games per team), not domestic form or club strength, so treat it as rough.",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-07T16:37:22.151Z"
+ },
+ {
+  "fixture": {
+   "id": "575414",
+   "kickoffUtc": "2026-12-08T17:45:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "CL",
+    "name": "UEFA Champions League",
+    "country": "Europe"
+   },
+   "home": {
+    "id": "5720",
+    "name": "Viking FK",
+    "short": "VIK"
+   },
+   "away": {
+    "id": "675",
+    "name": "Feyenoord Rotterdam",
+    "short": "FEY"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.814,
+    "draw": 0.118,
+    "awayWin": 0.068,
+    "pick": "H",
+    "confidence": 0.651,
+    "reasoning": "Poisson model: expected goals Viking FK 3.00 vs Feyenoord Rotterdam 0.79, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "Viking FK at home: 1W-1D-0L, 7 scored and 4 conceded in 2 games.",
+     "Feyenoord Rotterdam away: 0W-0D-2L, 1 scored and 6 conceded in 2 games.",
+     "League averages this season: home teams 2.13 goals per game, away teams 1.62.",
+     "Recent league form (newest first): Viking FK LWLDL, Feyenoord Rotterdam LLLWL (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Viking FK has 2 home games and Feyenoord Rotterdam 2 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Champions League: the model only sees this competition's matches (few games per team), not domestic form or club strength, so treat it as rough.",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "44024",
+     "name": "Zlatko Tripić",
+     "team": "Viking FK",
+     "probability": 0.487,
+     "confidence": 0.292,
+     "reasoning": "2 of Viking FK's 9 league goals this season (22%), applied to the 3.00 goals the model expects from them here.",
+     "evidence": [
+      "Zlatko Tripić: 2 league goals in 5 appearances this season.",
+      "Viking FK have scored 9 league goals in 5 games; the model expects 3.00 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "81019",
+     "name": "Peter Christiansen",
+     "team": "Viking FK",
+     "probability": 0.487,
+     "confidence": 0.292,
+     "reasoning": "2 of Viking FK's 9 league goals this season (22%), applied to the 3.00 goals the model expects from them here.",
+     "evidence": [
+      "Peter Christiansen: 2 league goals in 5 appearances this season.",
+      "Viking FK have scored 9 league goals in 5 games; the model expects 3.00 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "2-0",
+     "probability": 0.102
+    },
+    "alternatives": [
+     {
+      "score": "3-0",
+      "probability": 0.102
+     },
+     {
+      "score": "2-1",
+      "probability": 0.081
+     },
+     {
+      "score": "3-1",
+      "probability": 0.081
+     }
+    ],
+    "confidence": 0.127,
+    "reasoning": "2–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 3.00 (Viking FK) and 0.79 (Feyenoord Rotterdam).",
+     "Top scorelines: 2-0 (10.2%), 3-0 (10.2%), 2-1 (8.1%), 3-1 (8.1%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Viking FK has 2 home games and Feyenoord Rotterdam 2 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Champions League: the model only sees this competition's matches (few games per team), not domestic form or club strength, so treat it as rough.",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-07T16:37:39.435Z"
+ },
+ {
+  "fixture": {
+   "id": "575415",
+   "kickoffUtc": "2026-12-08T20:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "CL",
+    "name": "UEFA Champions League",
+    "country": "Europe"
+   },
+   "home": {
+    "id": "81",
+    "name": "FC Barcelona",
+    "short": "FCB"
+   },
+   "away": {
+    "id": "65",
+    "name": "Manchester City FC",
+    "short": "MCI"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.684,
+    "draw": 0.154,
+    "awayWin": 0.161,
+    "pick": "H",
+    "confidence": 0.547,
+    "reasoning": "Poisson model: expected goals FC Barcelona 3.00 vs Manchester City FC 1.47, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "FC Barcelona at home: 2W-0D-0L, 8 scored and 1 conceded in 2 games.",
+     "Manchester City FC away: 2W-0D-0L, 5 scored and 2 conceded in 2 games.",
+     "League averages this season: home teams 2.13 goals per game, away teams 1.62.",
+     "Recent league form (newest first): FC Barcelona WWLWW, Manchester City FC DWWLW (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: FC Barcelona has 2 home games and Manchester City FC 2 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Champions League: the model only sees this competition's matches (few games per team), not domestic form or club strength, so treat it as rough.",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "37428",
+     "name": "Raphinha",
+     "team": "FC Barcelona",
+     "probability": 0.487,
+     "confidence": 0.292,
+     "reasoning": "4 of FC Barcelona's 18 league goals this season (22%), applied to the 3.00 goals the model expects from them here.",
+     "evidence": [
+      "Raphinha: 4 league goals in 4 appearances this season.",
+      "FC Barcelona have scored 18 league goals in 5 games; the model expects 3.00 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "38101",
+     "name": "Erling Haaland",
+     "team": "Manchester City FC",
+     "probability": 0.408,
+     "confidence": 0.245,
+     "reasoning": "5 of Manchester City FC's 14 league goals this season (36%), applied to the 1.47 goals the model expects from them here.",
+     "evidence": [
+      "Erling Haaland: 5 league goals in 5 appearances this season.",
+      "Manchester City FC have scored 14 league goals in 5 games; the model expects 1.47 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "82515",
+     "name": "Karim Adeyemi",
+     "team": "FC Barcelona",
+     "probability": 0.393,
+     "confidence": 0.236,
+     "reasoning": "3 of FC Barcelona's 18 league goals this season (17%), applied to the 3.00 goals the model expects from them here.",
+     "evidence": [
+      "Karim Adeyemi: 3 league goals in 5 appearances this season.",
+      "FC Barcelona have scored 18 league goals in 5 games; the model expects 3.00 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "2-1",
+     "probability": 0.076
+    },
+    "alternatives": [
+     {
+      "score": "3-1",
+      "probability": 0.076
+     },
+     {
+      "score": "4-1",
+      "probability": 0.057
+     },
+     {
+      "score": "2-2",
+      "probability": 0.056
+     }
+    ],
+    "confidence": 0.095,
+    "reasoning": "2–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 3.00 (FC Barcelona) and 1.47 (Manchester City FC).",
+     "Top scorelines: 2-1 (7.6%), 3-1 (7.6%), 4-1 (5.7%), 2-2 (5.6%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: FC Barcelona has 2 home games and Manchester City FC 2 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Champions League: the model only sees this competition's matches (few games per team), not domestic form or club strength, so treat it as rough.",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-07T16:38:54.007Z"
+ },
+ {
+  "fixture": {
+   "id": "575416",
+   "kickoffUtc": "2026-12-08T20:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "CL",
+    "name": "UEFA Champions League",
+    "country": "Europe"
+   },
+   "home": {
+    "id": "58",
+    "name": "Aston Villa FC",
+    "short": "AVL"
+   },
+   "away": {
+    "id": "524",
+    "name": "Paris Saint-Germain FC",
+    "short": "PSG"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.343,
+    "draw": 0.188,
+    "awayWin": 0.469,
+    "pick": "A",
+    "confidence": 0.375,
+    "reasoning": "Poisson model: expected goals Aston Villa FC 2.17 vs Paris Saint-Germain FC 2.52, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "Aston Villa FC at home: 2W-0D-0L, 9 scored and 1 conceded in 2 games.",
+     "Paris Saint-Germain FC away: 2W-0D-0L, 10 scored and 2 conceded in 2 games.",
+     "League averages this season: home teams 2.13 goals per game, away teams 1.62.",
+     "Recent league form (newest first): Aston Villa FC LLWWW, Paris Saint-Germain FC DWWWW (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Aston Villa FC has 2 home games and Paris Saint-Germain FC 2 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Champions League: the model only sees this competition's matches (few games per team), not domestic form or club strength, so treat it as rough.",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "152515",
+     "name": "Nicolas Jackson",
+     "team": "Aston Villa FC",
+     "probability": 0.418,
+     "confidence": 0.251,
+     "reasoning": "3 of Aston Villa FC's 12 league goals this season (25%), applied to the 2.17 goals the model expects from them here.",
+     "evidence": [
+      "Nicolas Jackson: 3 league goals in 5 appearances this season.",
+      "Aston Villa FC have scored 12 league goals in 5 games; the model expects 2.17 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "7817",
+     "name": "Ross Barkley",
+     "team": "Aston Villa FC",
+     "probability": 0.418,
+     "confidence": 0.251,
+     "reasoning": "3 of Aston Villa FC's 12 league goals this season (25%), applied to the 2.17 goals the model expects from them here.",
+     "evidence": [
+      "Ross Barkley: 3 league goals in 5 appearances this season.",
+      "Aston Villa FC have scored 12 league goals in 5 games; the model expects 2.17 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "3373",
+     "name": "Ousmane Dembélé",
+     "team": "Paris Saint-Germain FC",
+     "probability": 0.368,
+     "confidence": 0.221,
+     "reasoning": "4 of Paris Saint-Germain FC's 22 league goals this season (18%), applied to the 2.52 goals the model expects from them here.",
+     "evidence": [
+      "Ousmane Dembélé: 4 league goals in 4 appearances this season.",
+      "Paris Saint-Germain FC have scored 22 league goals in 5 games; the model expects 2.52 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "2-2",
+     "probability": 0.069
+    },
+    "alternatives": [
+     {
+      "score": "1-2",
+      "probability": 0.063
+     },
+     {
+      "score": "2-3",
+      "probability": 0.058
+     },
+     {
+      "score": "2-1",
+      "probability": 0.055
+     }
+    ],
+    "confidence": 0.086,
+    "reasoning": "2–2 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 2.17 (Aston Villa FC) and 2.52 (Paris Saint-Germain FC).",
+     "Top scorelines: 2-2 (6.9%), 1-2 (6.3%), 2-3 (5.8%), 2-1 (5.5%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Aston Villa FC has 2 home games and Paris Saint-Germain FC 2 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Champions League: the model only sees this competition's matches (few games per team), not domestic form or club strength, so treat it as rough.",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-07T16:39:12.478Z"
+ },
+ {
+  "fixture": {
+   "id": "575417",
+   "kickoffUtc": "2026-12-08T20:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "CL",
+    "name": "UEFA Champions League",
+    "country": "Europe"
+   },
+   "home": {
+    "id": "5",
+    "name": "FC Bayern München",
+    "short": "FCB"
+   },
+   "away": {
+    "id": "930",
+    "name": "SK Slavia Praha",
+    "short": "SLP"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.842,
+    "draw": 0.107,
+    "awayWin": 0.051,
+    "pick": "H",
+    "confidence": 0.674,
+    "reasoning": "Poisson model: expected goals FC Bayern München 3.00 vs SK Slavia Praha 0.64, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "FC Bayern München at home: 1W-1D-0L, 7 scored and 2 conceded in 2 games.",
+     "SK Slavia Praha away: 0W-1D-1L, 2 scored and 4 conceded in 2 games.",
+     "League averages this season: home teams 2.13 goals per game, away teams 1.62.",
+     "Recent league form (newest first): FC Bayern München LWDDW, SK Slavia Praha LLDLL (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: FC Bayern München has 2 home games and SK Slavia Praha 2 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Champions League: the model only sees this competition's matches (few games per team), not domestic form or club strength, so treat it as rough.",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "8004",
+     "name": "Harry Kane",
+     "team": "FC Bayern München",
+     "probability": 0.603,
+     "confidence": 0.3,
+     "reasoning": "4 of FC Bayern München's 13 league goals this season (31%), applied to the 3.00 goals the model expects from them here.",
+     "evidence": [
+      "Harry Kane: 4 league goals in 4 appearances this season.",
+      "FC Bayern München have scored 13 league goals in 5 games; the model expects 3.00 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "21288",
+     "name": "Alphonso Davies",
+     "team": "FC Bayern München",
+     "probability": 0.37,
+     "confidence": 0.222,
+     "reasoning": "2 of FC Bayern München's 13 league goals this season (15%), applied to the 3.00 goals the model expects from them here.",
+     "evidence": [
+      "Alphonso Davies: 2 league goals in 4 appearances this season.",
+      "FC Bayern München have scored 13 league goals in 5 games; the model expects 3.00 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "113765",
+     "name": "Michael Olise",
+     "team": "FC Bayern München",
+     "probability": 0.37,
+     "confidence": 0.222,
+     "reasoning": "2 of FC Bayern München's 13 league goals this season (15%), applied to the 3.00 goals the model expects from them here.",
+     "evidence": [
+      "Michael Olise: 2 league goals in 3 appearances this season.",
+      "FC Bayern München have scored 13 league goals in 5 games; the model expects 3.00 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "2-0",
+     "probability": 0.119
+    },
+    "alternatives": [
+     {
+      "score": "3-0",
+      "probability": 0.119
+     },
+     {
+      "score": "4-0",
+      "probability": 0.089
+     },
+     {
+      "score": "1-0",
+      "probability": 0.079
+     }
+    ],
+    "confidence": 0.148,
+    "reasoning": "2–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 3.00 (FC Bayern München) and 0.64 (SK Slavia Praha).",
+     "Top scorelines: 2-0 (11.9%), 3-0 (11.9%), 4-0 (8.9%), 1-0 (7.9%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: FC Bayern München has 2 home games and SK Slavia Praha 2 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Champions League: the model only sees this competition's matches (few games per team), not domestic form or club strength, so treat it as rough.",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-07T16:38:16.714Z"
+ },
+ {
+  "fixture": {
+   "id": "575418",
+   "kickoffUtc": "2026-12-08T20:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "CL",
+    "name": "UEFA Champions League",
+    "country": "Europe"
+   },
+   "home": {
+    "id": "113",
+    "name": "SSC Napoli",
+    "short": "NAP"
+   },
+   "away": {
+    "id": "851",
+    "name": "Club Brugge KV",
+    "short": "BRU"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.235,
+    "draw": 0.167,
+    "awayWin": 0.598,
+    "pick": "A",
+    "confidence": 0.479,
+    "reasoning": "Poisson model: expected goals SSC Napoli 1.92 vs Club Brugge KV 3.00, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "SSC Napoli at home: 1W-0D-1L, 4 scored and 4 conceded in 2 games.",
+     "Club Brugge KV away: 2W-0D-0L, 6 scored and 4 conceded in 2 games.",
+     "League averages this season: home teams 2.13 goals per game, away teams 1.62.",
+     "Recent league form (newest first): SSC Napoli DLWLL, Club Brugge KV LWWWL (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: SSC Napoli has 2 home games and Club Brugge KV 2 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Champions League: the model only sees this competition's matches (few games per team), not domestic form or club strength, so treat it as rough.",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "177321",
+     "name": "Nicolo Tresoldi",
+     "team": "Club Brugge KV",
+     "probability": 0.7,
+     "confidence": 0.3,
+     "reasoning": "5 of Club Brugge KV's 11 league goals this season (45%), applied to the 3.00 goals the model expects from them here.",
+     "evidence": [
+      "Nicolo Tresoldi: 5 league goals in 5 appearances this season.",
+      "Club Brugge KV have scored 11 league goals in 5 games; the model expects 3.00 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "7905",
+     "name": "Scott McTominay",
+     "team": "SSC Napoli",
+     "probability": 0.513,
+     "confidence": 0.3,
+     "reasoning": "3 of SSC Napoli's 8 league goals this season (38%), applied to the 1.92 goals the model expects from them here.",
+     "evidence": [
+      "Scott McTominay: 3 league goals in 4 appearances this season.",
+      "SSC Napoli have scored 8 league goals in 5 games; the model expects 1.92 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "1-2",
+     "probability": 0.063
+    },
+    "alternatives": [
+     {
+      "score": "1-3",
+      "probability": 0.063
+     },
+     {
+      "score": "2-2",
+      "probability": 0.061
+     },
+     {
+      "score": "2-3",
+      "probability": 0.061
+     }
+    ],
+    "confidence": 0.079,
+    "reasoning": "1–2 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 1.92 (SSC Napoli) and 3.00 (Club Brugge KV).",
+     "Top scorelines: 1-2 (6.3%), 1-3 (6.3%), 2-2 (6.1%), 2-3 (6.1%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: SSC Napoli has 2 home games and Club Brugge KV 2 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Champions League: the model only sees this competition's matches (few games per team), not domestic form or club strength, so treat it as rough.",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-07T16:39:31.250Z"
+ },
+ {
+  "fixture": {
+   "id": "575419",
+   "kickoffUtc": "2026-12-08T20:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "CL",
+    "name": "UEFA Champions League",
+    "country": "Europe"
+   },
+   "home": {
+    "id": "100",
+    "name": "AS Roma",
+    "short": "ROM"
+   },
+   "away": {
+    "id": "498",
+    "name": "Sporting Clube de Portugal",
+    "short": "SPO"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.263,
+    "draw": 0.227,
+    "awayWin": 0.51,
+    "pick": "A",
+    "confidence": 0.408,
+    "reasoning": "Poisson model: expected goals AS Roma 1.27 vs Sporting Clube de Portugal 1.85, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "AS Roma at home: 1W-0D-1L, 7 scored and 4 conceded in 2 games.",
+     "Sporting Clube de Portugal away: 2W-0D-0L, 3 scored and 0 conceded in 2 games.",
+     "League averages this season: home teams 2.13 goals per game, away teams 1.62.",
+     "Recent league form (newest first): AS Roma DLWLD, Sporting Clube de Portugal DWLWW (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: AS Roma has 2 home games and Sporting Clube de Portugal 2 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Champions League: the model only sees this competition's matches (few games per team), not domestic form or club strength, so treat it as rough.",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "32386",
+     "name": "Luis Suárez",
+     "team": "Sporting Clube de Portugal",
+     "probability": 0.604,
+     "confidence": 0.3,
+     "reasoning": "6 of Sporting Clube de Portugal's 10 league goals this season (50%), applied to the 1.85 goals the model expects from them here.",
+     "evidence": [
+      "Luis Suárez: 6 league goals in 5 appearances this season.",
+      "Sporting Clube de Portugal have scored 10 league goals in 5 games; the model expects 1.85 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "7457",
+     "name": "Donyell Malen",
+     "team": "AS Roma",
+     "probability": 0.411,
+     "confidence": 0.247,
+     "reasoning": "5 of AS Roma's 12 league goals this season (42%), applied to the 1.27 goals the model expects from them here.",
+     "evidence": [
+      "Donyell Malen: 5 league goals in 5 appearances this season.",
+      "AS Roma have scored 12 league goals in 5 games; the model expects 1.27 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "188816",
+     "name": "Issa Doumbia",
+     "team": "Sporting Clube de Portugal",
+     "probability": 0.31,
+     "confidence": 0.186,
+     "reasoning": "2 of Sporting Clube de Portugal's 10 league goals this season (20%), applied to the 1.85 goals the model expects from them here.",
+     "evidence": [
+      "Issa Doumbia: 2 league goals in 5 appearances this season.",
+      "Sporting Clube de Portugal have scored 10 league goals in 5 games; the model expects 1.85 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "1-1",
+     "probability": 0.104
+    },
+    "alternatives": [
+     {
+      "score": "1-2",
+      "probability": 0.096
+     },
+     {
+      "score": "0-1",
+      "probability": 0.082
+     },
+     {
+      "score": "0-2",
+      "probability": 0.075
+     }
+    ],
+    "confidence": 0.13,
+    "reasoning": "1–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 1.27 (AS Roma) and 1.85 (Sporting Clube de Portugal).",
+     "Top scorelines: 1-1 (10.4%), 1-2 (9.6%), 0-1 (8.2%), 0-2 (7.5%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: AS Roma has 2 home games and Sporting Clube de Portugal 2 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Champions League: the model only sees this competition's matches (few games per team), not domestic form or club strength, so treat it as rough.",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-07T16:38:35.243Z"
+ },
+ {
+  "fixture": {
+   "id": "575420",
+   "kickoffUtc": "2026-12-08T20:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "CL",
+    "name": "UEFA Champions League",
+    "country": "Europe"
+   },
+   "home": {
+    "id": "66",
+    "name": "Manchester United FC",
+    "short": "MUN"
+   },
+   "away": {
+    "id": "721",
+    "name": "RB Leipzig",
+    "short": "RBL"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.746,
+    "draw": 0.14,
+    "awayWin": 0.114,
+    "pick": "H",
+    "confidence": 0.596,
+    "reasoning": "Poisson model: expected goals Manchester United FC 3.00 vs RB Leipzig 1.15, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "Manchester United FC at home: 2W-0D-0L, 7 scored and 2 conceded in 2 games.",
+     "RB Leipzig away: 0W-0D-2L, 2 scored and 8 conceded in 2 games.",
+     "League averages this season: home teams 2.13 goals per game, away teams 1.62.",
+     "Recent league form (newest first): Manchester United FC DWLLW, RB Leipzig WLLWL (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Manchester United FC has 2 home games and RB Leipzig 2 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Champions League: the model only sees this competition's matches (few games per team), not domestic form or club strength, so treat it as rough.",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "3257",
+     "name": "Bruno Fernandes",
+     "team": "Manchester United FC",
+     "probability": 0.699,
+     "confidence": 0.3,
+     "reasoning": "4 of Manchester United FC's 10 league goals this season (40%), applied to the 3.00 goals the model expects from them here.",
+     "evidence": [
+      "Bruno Fernandes: 4 league goals in 5 appearances this season.",
+      "Manchester United FC have scored 10 league goals in 5 games; the model expects 3.00 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "30842",
+     "name": "Matheus Cunha",
+     "team": "Manchester United FC",
+     "probability": 0.593,
+     "confidence": 0.3,
+     "reasoning": "3 of Manchester United FC's 10 league goals this season (30%), applied to the 3.00 goals the model expects from them here.",
+     "evidence": [
+      "Matheus Cunha: 3 league goals in 4 appearances this season.",
+      "Manchester United FC have scored 10 league goals in 5 games; the model expects 3.00 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "169295",
+     "name": "Antonio Nusa",
+     "team": "RB Leipzig",
+     "probability": 0.35,
+     "confidence": 0.21,
+     "reasoning": "3 of RB Leipzig's 8 league goals this season (38%), applied to the 1.15 goals the model expects from them here.",
+     "evidence": [
+      "Antonio Nusa: 3 league goals in 5 appearances this season.",
+      "RB Leipzig have scored 8 league goals in 5 games; the model expects 1.15 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "2-1",
+     "probability": 0.082
+    },
+    "alternatives": [
+     {
+      "score": "3-1",
+      "probability": 0.082
+     },
+     {
+      "score": "2-0",
+      "probability": 0.071
+     },
+     {
+      "score": "3-0",
+      "probability": 0.071
+     }
+    ],
+    "confidence": 0.102,
+    "reasoning": "2–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 3.00 (Manchester United FC) and 1.15 (RB Leipzig).",
+     "Top scorelines: 2-1 (8.2%), 3-1 (8.2%), 2-0 (7.1%), 3-0 (7.1%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Manchester United FC has 2 home games and RB Leipzig 2 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Champions League: the model only sees this competition's matches (few games per team), not domestic form or club strength, so treat it as rough.",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-07T16:39:49.699Z"
+ },
+ {
+  "fixture": {
+   "id": "575421",
+   "kickoffUtc": "2026-12-08T20:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "CL",
+    "name": "UEFA Champions League",
+    "country": "Europe"
+   },
+   "home": {
+    "id": "1899",
+    "name": "PAE AEK",
+    "short": "AEK"
+   },
+   "away": {
+    "id": "610",
+    "name": "Galatasaray SK",
+    "short": "GAL"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.223,
+    "draw": 0.204,
+    "awayWin": 0.573,
+    "pick": "A",
+    "confidence": 0.459,
+    "reasoning": "Poisson model: expected goals PAE AEK 1.29 vs Galatasaray SK 2.17, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "PAE AEK at home: 1W-0D-1L, 3 scored and 3 conceded in 2 games.",
+     "Galatasaray SK away: 1W-0D-1L, 5 scored and 5 conceded in 2 games.",
+     "League averages this season: home teams 2.13 goals per game, away teams 1.62.",
+     "Recent league form (newest first): PAE AEK LLLLW, Galatasaray SK WWWLL (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: PAE AEK has 2 home games and Galatasaray SK 2 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Champions League: the model only sees this competition's matches (few games per team), not domestic form or club strength, so treat it as rough.",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "205981",
+     "name": "Aleksey Batrakov",
+     "team": "Galatasaray SK",
+     "probability": 0.619,
+     "confidence": 0.3,
+     "reasoning": "4 of Galatasaray SK's 9 league goals this season (44%), applied to the 2.17 goals the model expects from them here.",
+     "evidence": [
+      "Aleksey Batrakov: 4 league goals in 5 appearances this season.",
+      "Galatasaray SK have scored 9 league goals in 5 games; the model expects 2.17 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "1-2",
+     "probability": 0.095
+    },
+    "alternatives": [
+     {
+      "score": "1-1",
+      "probability": 0.088
+     },
+     {
+      "score": "0-2",
+      "probability": 0.074
+     },
+     {
+      "score": "1-3",
+      "probability": 0.069
+     }
+    ],
+    "confidence": 0.119,
+    "reasoning": "1–2 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 1.29 (PAE AEK) and 2.17 (Galatasaray SK).",
+     "Top scorelines: 1-2 (9.5%), 1-1 (8.8%), 0-2 (7.4%), 1-3 (6.9%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: PAE AEK has 2 home games and Galatasaray SK 2 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Champions League: the model only sees this competition's matches (few games per team), not domestic form or club strength, so treat it as rough.",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-07T16:37:58.052Z"
+ }
+]
