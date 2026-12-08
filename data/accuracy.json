@@ -1,22 +1,44 @@
 {
- "settled": 293,
+ "settled": 295,
  "outcome": {
-  "n": 293,
-  "hit": 147,
-  "rate": 0.5017064846416383
+  "n": 295,
+  "hit": 148,
+  "rate": 0.5016949152542373
  },
  "correctScore": {
-  "n": 293,
+  "n": 295,
   "hit": 25,
-  "rate": 0.08532423208191127
+  "rate": 0.0847457627118644
  },
  "goalscorer": {
   "n": 0,
   "hit": 0,
   "rate": null
  },
- "updatedAt": "2026-12-08T00:24:59.346Z",
+ "updatedAt": "2026-12-08T08:25:20.727Z",
  "tracked": [
+  {
+   "match": "Sevilla FC v Málaga CF",
+   "lockedAt": "2026-12-06T14:10:32.107Z",
+   "pick": "H",
+   "score": "1-0",
+   "actual": {
+    "home": 6,
+    "away": 1
+   },
+   "scorers": []
+  },
+  {
+   "match": "ACF Fiorentina v Cagliari Calcio",
+   "lockedAt": "2026-12-06T14:09:57.874Z",
+   "pick": "A",
+   "score": "1-1",
+   "actual": {
+    "home": 3,
+    "away": 1
+   },
+   "scorers": []
+  },
   {
    "match": "Venezia FC v US Sassuolo Calcio",
    "lockedAt": "2026-12-06T14:09:41.537Z",
@@ -1092,28 +1114,6 @@
    "actual": {
     "home": 8,
     "away": 1
-   },
-   "scorers": []
-  },
-  {
-   "match": "Hamburger SV v FC Bayern München",
-   "lockedAt": "2026-11-27T05:13:28.295Z",
-   "pick": "A",
-   "score": "0-2",
-   "actual": {
-    "home": 0,
-    "away": 0
-   },
-   "scorers": []
-  },
-  {
-   "match": "Frosinone Calcio v Parma Calcio 1913",
-   "lockedAt": "2026-11-27T05:12:59.053Z",
-   "pick": "H",
-   "score": "2-0",
-   "actual": {
-    "home": 3,
-    "away": 0
    },
    "scorers": []
   }

@@ -1,0 +1,235 @@
+{
+ "fixtureId": "575290",
+ "kickoffUtc": "2026-12-09T20:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "575290",
+   "kickoffUtc": "2026-12-09T20:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "CL",
+    "name": "UEFA Champions League",
+    "country": "Europe"
+   },
+   "home": {
+    "id": "674",
+    "name": "PSV",
+    "short": "PSV"
+   },
+   "away": {
+    "id": "78",
+    "name": "Club Atlético de Madrid",
+    "short": "ATL"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 2.1333333333333333,
+   "awayGoals": 1.6222222222222222
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Real Madrid CF",
+     "venue": "A",
+     "gf": 1,
+     "ga": 5,
+     "res": "L"
+    },
+    {
+     "opp": "Club Brugge KV",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "FC Porto",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "RB Leipzig",
+     "venue": "A",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "FK Shakhtar Donetsk",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Viking FK",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "FC Bayern München",
+     "venue": "H",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "VfB Stuttgart",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Manchester United FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Liverpool FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 5,
+     "w": 1,
+     "d": 1,
+     "l": 3,
+     "gf": 4,
+     "ga": 9
+    },
+    "home": {
+     "p": 2,
+     "w": 0,
+     "d": 1,
+     "l": 1,
+     "gf": 2,
+     "ga": 3
+    },
+    "away": {
+     "p": 3,
+     "w": 1,
+     "d": 0,
+     "l": 2,
+     "gf": 2,
+     "ga": 6
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 5,
+     "w": 2,
+     "d": 1,
+     "l": 2,
+     "gf": 6,
+     "ga": 5
+    },
+    "home": {
+     "p": 3,
+     "w": 2,
+     "d": 0,
+     "l": 1,
+     "gf": 4,
+     "ga": 2
+    },
+    "away": {
+     "p": 2,
+     "w": 0,
+     "d": 1,
+     "l": 1,
+     "gf": 2,
+     "ga": 3
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2025-12-09",
+    "homeId": "674",
+    "awayId": "78",
+    "home": "PSV",
+    "away": "Club Atlético de Madrid",
+    "hg": 2,
+    "ag": 3
+   }
+  ]
+ },
+ "players": {
+  "home": [],
+  "away": []
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.204,
+   "draw": 0.352,
+   "awayWin": 0.445,
+   "pick": "A",
+   "confidence": 0.356,
+   "reasoning": "Poisson model: expected goals PSV 0.55 vs Club Atlético de Madrid 0.97, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "PSV at home: 0W-1D-1L, 2 scored and 3 conceded in 2 games.",
+    "Club Atlético de Madrid away: 0W-1D-1L, 2 scored and 3 conceded in 2 games.",
+    "League averages this season: home teams 2.13 goals per game, away teams 1.62.",
+    "Recent league form (newest first): PSV LLWLD, Club Atlético de Madrid WLDWL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: PSV has 2 home games and Club Atlético de Madrid 2 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Champions League: the model only sees this competition's matches (few games per team), not domestic form or club strength, so treat it as rough.",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [],
+  "correctScore": {
+   "top": {
+    "score": "0-0",
+    "probability": 0.218
+   },
+   "alternatives": [
+    {
+     "score": "0-1",
+     "probability": 0.211
+    },
+    {
+     "score": "1-0",
+     "probability": 0.121
+    },
+    {
+     "score": "1-1",
+     "probability": 0.117
+    }
+   ],
+   "confidence": 0.272,
+   "reasoning": "0–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 0.55 (PSV) and 0.97 (Club Atlético de Madrid).",
+    "Top scorelines: 0-0 (21.8%), 0-1 (21.1%), 1-0 (12.1%), 1-1 (11.7%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: PSV has 2 home games and Club Atlético de Madrid 2 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Champions League: the model only sees this competition's matches (few games per team), not domestic form or club strength, so treat it as rough.",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-08T08:23:29.103Z",
+ "lockedAt": "2026-12-08T08:23:47.616Z",
+ "result": null
+}

@@ -1,0 +1,254 @@
+{
+ "fixtureId": "575423",
+ "kickoffUtc": "2026-12-09T17:45:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "575423",
+   "kickoffUtc": "2026-12-09T17:45:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "CL",
+    "name": "UEFA Champions League",
+    "country": "Europe"
+   },
+   "home": {
+    "id": "7509",
+    "name": "ŠK Slovan Bratislava",
+    "short": "SBA"
+   },
+   "away": {
+    "id": "1887",
+    "name": "FK Shakhtar Donetsk",
+    "short": "SHD"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 2.1333333333333333,
+   "awayGoals": 1.6222222222222222
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Real Betis Balompié",
+     "venue": "H",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "LASK Linz",
+     "venue": "A",
+     "gf": 0,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "AS Roma",
+     "venue": "A",
+     "gf": 0,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "VfB Stuttgart",
+     "venue": "H",
+     "gf": 0,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Paris Saint-Germain FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 6,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Fenerbahçe SK",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "Sporting Clube de Portugal",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "FC Internazionale Milano",
+     "venue": "A",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "PAE AEK",
+     "venue": "H",
+     "gf": 3,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "PSV",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 5,
+     "w": 0,
+     "d": 0,
+     "l": 5,
+     "gf": 1,
+     "ga": 19
+    },
+    "home": {
+     "p": 2,
+     "w": 0,
+     "d": 0,
+     "l": 2,
+     "gf": 0,
+     "ga": 5
+    },
+    "away": {
+     "p": 3,
+     "w": 0,
+     "d": 0,
+     "l": 3,
+     "gf": 1,
+     "ga": 14
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 5,
+     "w": 1,
+     "d": 1,
+     "l": 3,
+     "gf": 4,
+     "ga": 5
+    },
+    "home": {
+     "p": 3,
+     "w": 1,
+     "d": 0,
+     "l": 2,
+     "gf": 3,
+     "ga": 3
+    },
+    "away": {
+     "p": 2,
+     "w": 0,
+     "d": 1,
+     "l": 1,
+     "gf": 1,
+     "ga": 2
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": []
+ },
+ "players": {
+  "home": [],
+  "away": [
+   {
+    "id": "250265",
+    "name": "Gleiker Mendoza",
+    "team": "FK Shakhtar Donetsk",
+    "pos": "Offence",
+    "apps": 4,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.079,
+   "draw": 0.318,
+   "awayWin": 0.603,
+   "pick": "A",
+   "confidence": 0.482,
+   "reasoning": "Poisson model: expected goals ŠK Slovan Bratislava 0.25 vs FK Shakhtar Donetsk 1.17, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "ŠK Slovan Bratislava at home: 0W-0D-2L, 0 scored and 5 conceded in 2 games.",
+    "FK Shakhtar Donetsk away: 0W-1D-1L, 1 scored and 2 conceded in 2 games.",
+    "League averages this season: home teams 2.13 goals per game, away teams 1.62.",
+    "Recent league form (newest first): ŠK Slovan Bratislava LLLLL, FK Shakhtar Donetsk LLLWD (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: ŠK Slovan Bratislava has 2 home games and FK Shakhtar Donetsk 2 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Champions League: the model only sees this competition's matches (few games per team), not domestic form or club strength, so treat it as rough.",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "250265",
+    "name": "Gleiker Mendoza",
+    "team": "FK Shakhtar Donetsk",
+    "probability": 0.443,
+    "confidence": 0.266,
+    "reasoning": "2 of FK Shakhtar Donetsk's 4 league goals this season (50%), applied to the 1.17 goals the model expects from them here.",
+    "evidence": [
+     "Gleiker Mendoza: 2 league goals in 4 appearances this season.",
+     "FK Shakhtar Donetsk have scored 4 league goals in 5 games; the model expects 1.17 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "0-1",
+    "probability": 0.283
+   },
+   "alternatives": [
+    {
+     "score": "0-0",
+     "probability": 0.242
+    },
+    {
+     "score": "0-2",
+     "probability": 0.165
+    },
+    {
+     "score": "1-1",
+     "probability": 0.071
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "0–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 0.25 (ŠK Slovan Bratislava) and 1.17 (FK Shakhtar Donetsk).",
+    "Top scorelines: 0-1 (28.3%), 0-0 (24.2%), 0-2 (16.5%), 1-1 (7.1%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: ŠK Slovan Bratislava has 2 home games and FK Shakhtar Donetsk 2 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Champions League: the model only sees this competition's matches (few games per team), not domestic form or club strength, so treat it as rough.",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-08T08:21:13.243Z",
+ "lockedAt": "2026-12-08T08:21:45.155Z",
+ "result": null
+}

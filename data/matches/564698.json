@@ -1,0 +1,393 @@
+{
+ "fixtureId": "564698",
+ "kickoffUtc": "2026-12-09T19:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "564698",
+   "kickoffUtc": "2026-12-09T19:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PD",
+    "name": "Primera Division",
+    "country": "Spain"
+   },
+   "home": {
+    "id": "87",
+    "name": "Rayo Vallecano de Madrid",
+    "short": "RAY"
+   },
+   "away": {
+    "id": "77",
+    "name": "Athletic Club",
+    "short": "ATH"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.6291390728476822,
+   "awayGoals": 1.4105960264900663
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Levante UD",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Real Betis Balompié",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Valencia CF",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "Real Sociedad de Fútbol",
+     "venue": "A",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "RC Celta de Vigo",
+     "venue": "H",
+     "gf": 3,
+     "ga": 0,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Real Madrid CF",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Málaga CF",
+     "venue": "A",
+     "gf": 4,
+     "ga": 3,
+     "res": "W"
+    },
+    {
+     "opp": "RCD Espanyol de Barcelona",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "CA Osasuna",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Real Sociedad de Fútbol",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 14,
+     "w": 5,
+     "d": 3,
+     "l": 6,
+     "gf": 18,
+     "ga": 23
+    },
+    "home": {
+     "p": 7,
+     "w": 4,
+     "d": 1,
+     "l": 2,
+     "gf": 11,
+     "ga": 9
+    },
+    "away": {
+     "p": 7,
+     "w": 1,
+     "d": 2,
+     "l": 4,
+     "gf": 7,
+     "ga": 14
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 14,
+     "w": 5,
+     "d": 5,
+     "l": 4,
+     "gf": 20,
+     "ga": 16
+    },
+    "home": {
+     "p": 8,
+     "w": 3,
+     "d": 3,
+     "l": 2,
+     "gf": 12,
+     "ga": 7
+    },
+    "away": {
+     "p": 6,
+     "w": 2,
+     "d": 2,
+     "l": 2,
+     "gf": 8,
+     "ga": 9
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-02-28",
+    "homeId": "87",
+    "awayId": "77",
+    "home": "Rayo Vallecano de Madrid",
+    "away": "Athletic Club",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "date": "2025-08-25",
+    "homeId": "77",
+    "awayId": "87",
+    "home": "Athletic Club",
+    "away": "Rayo Vallecano de Madrid",
+    "hg": 1,
+    "ag": 0
+   },
+   {
+    "date": "2025-04-13",
+    "homeId": "77",
+    "awayId": "87",
+    "home": "Athletic Club",
+    "away": "Rayo Vallecano de Madrid",
+    "hg": 3,
+    "ag": 1
+   },
+   {
+    "date": "2024-12-01",
+    "homeId": "87",
+    "awayId": "77",
+    "home": "Rayo Vallecano de Madrid",
+    "away": "Athletic Club",
+    "hg": 1,
+    "ag": 2
+   },
+   {
+    "date": "2024-05-25",
+    "homeId": "87",
+    "awayId": "77",
+    "home": "Rayo Vallecano de Madrid",
+    "away": "Athletic Club",
+    "hg": 0,
+    "ag": 1
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "115175",
+    "name": "Sergio Camello",
+    "team": "Rayo Vallecano de Madrid",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 7,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "32312",
+    "name": "Álvaro García",
+    "team": "Rayo Vallecano de Madrid",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "133276",
+    "name": "Jorge de Frutos",
+    "team": "Rayo Vallecano de Madrid",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "2294",
+    "name": "Álex Berenguer",
+    "team": "Athletic Club",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "157135",
+    "name": "Nico Williams",
+    "team": "Athletic Club",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "32629",
+    "name": "Iñaki Williams",
+    "team": "Athletic Club",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "151439",
+    "name": "Aitor Paredes Casamichana",
+    "team": "Athletic Club",
+    "pos": "Defence",
+    "apps": 14,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.364,
+   "draw": 0.265,
+   "awayWin": 0.371,
+   "pick": "A",
+   "confidence": 0.371,
+   "reasoning": "Poisson model: expected goals Rayo Vallecano de Madrid 1.28 vs Athletic Club 1.29, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Rayo Vallecano de Madrid at home: 4W-1D-2L, 11 scored and 9 conceded in 7 games.",
+    "Athletic Club away: 2W-2D-2L, 8 scored and 9 conceded in 6 games.",
+    "League averages this season: home teams 1.63 goals per game, away teams 1.41.",
+    "Recent league form (newest first): Rayo Vallecano de Madrid WWLLW, Athletic Club DWLDW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Rayo Vallecano de Madrid has 7 home games and Athletic Club 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "115175",
+    "name": "Sergio Camello",
+    "team": "Rayo Vallecano de Madrid",
+    "probability": 0.392,
+    "confidence": 0.314,
+    "reasoning": "7 of Rayo Vallecano de Madrid's 18 league goals this season (39%), applied to the 1.28 goals the model expects from them here.",
+    "evidence": [
+     "Sergio Camello: 7 league goals in 14 appearances this season.",
+     "Rayo Vallecano de Madrid have scored 18 league goals in 14 games; the model expects 1.28 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "2294",
+    "name": "Álex Berenguer",
+    "team": "Athletic Club",
+    "probability": 0.276,
+    "confidence": 0.221,
+    "reasoning": "5 of Athletic Club's 20 league goals this season (25%), applied to the 1.29 goals the model expects from them here.",
+    "evidence": [
+     "Álex Berenguer: 5 league goals in 15 appearances this season.",
+     "Athletic Club have scored 20 league goals in 14 games; the model expects 1.29 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "32312",
+    "name": "Álvaro García",
+    "team": "Rayo Vallecano de Madrid",
+    "probability": 0.248,
+    "confidence": 0.198,
+    "reasoning": "4 of Rayo Vallecano de Madrid's 18 league goals this season (22%), applied to the 1.28 goals the model expects from them here.",
+    "evidence": [
+     "Álvaro García: 4 league goals in 14 appearances this season.",
+     "Rayo Vallecano de Madrid have scored 18 league goals in 14 games; the model expects 1.28 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "1-1",
+    "probability": 0.126
+   },
+   "alternatives": [
+    {
+     "score": "0-1",
+     "probability": 0.099
+    },
+    {
+     "score": "1-0",
+     "probability": 0.098
+    },
+    {
+     "score": "1-2",
+     "probability": 0.082
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "1–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 1.28 (Rayo Vallecano de Madrid) and 1.29 (Athletic Club).",
+    "Top scorelines: 1-1 (12.6%), 0-1 (9.9%), 1-0 (9.8%), 1-2 (8.2%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Rayo Vallecano de Madrid has 7 home games and Athletic Club 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-08T08:22:02.281Z",
+ "lockedAt": "2026-12-08T08:22:35.632Z",
+ "result": null
+}
