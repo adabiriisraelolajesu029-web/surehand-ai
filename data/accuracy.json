@@ -1,22 +1,44 @@
 {
- "settled": 295,
+ "settled": 297,
  "outcome": {
-  "n": 295,
-  "hit": 148,
-  "rate": 0.5016949152542373
+  "n": 297,
+  "hit": 150,
+  "rate": 0.5050505050505051
  },
  "correctScore": {
-  "n": 295,
+  "n": 297,
   "hit": 25,
-  "rate": 0.0847457627118644
+  "rate": 0.08417508417508418
  },
  "goalscorer": {
   "n": 0,
   "hit": 0,
   "rate": null
  },
- "updatedAt": "2026-12-08T16:11:07.260Z",
+ "updatedAt": "2026-12-08T22:16:44.550Z",
  "tracked": [
+  {
+   "match": "Villarreal CF v Sabah FK",
+   "lockedAt": "2026-12-07T16:37:22.151Z",
+   "pick": "H",
+   "score": "2-1",
+   "actual": {
+    "home": 4,
+    "away": 2
+   },
+   "scorers": []
+  },
+  {
+   "match": "Viking FK v Feyenoord Rotterdam",
+   "lockedAt": "2026-12-07T16:37:39.435Z",
+   "pick": "H",
+   "score": "2-0",
+   "actual": {
+    "home": 3,
+    "away": 2
+   },
+   "scorers": []
+  },
   {
    "match": "Sevilla FC v Málaga CF",
    "lockedAt": "2026-12-06T14:10:32.107Z",
@@ -1092,28 +1114,6 @@
    "actual": {
     "home": 5,
     "away": 0
-   },
-   "scorers": []
-  },
-  {
-   "match": "1. FSV Mainz 05 v 1. FC Union Berlin",
-   "lockedAt": "2026-11-27T05:14:22.602Z",
-   "pick": "H",
-   "score": "2-0",
-   "actual": {
-    "home": 2,
-    "away": 1
-   },
-   "scorers": []
-  },
-  {
-   "match": "SC Paderborn 07 v FC Schalke 04",
-   "lockedAt": "2026-11-27T05:14:03.988Z",
-   "pick": "D",
-   "score": "0-0",
-   "actual": {
-    "home": 8,
-    "away": 1
    },
    "scorers": []
   }
