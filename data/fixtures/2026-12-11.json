@@ -20,26 +20,6 @@
   }
  },
  {
-  "id": "558491",
-  "kickoffUtc": "2026-12-11T19:45:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "SA",
-   "name": "Serie A",
-   "country": "Italy"
-  },
-  "home": {
-   "id": "115",
-   "name": "Udinese Calcio",
-   "short": "UDI"
-  },
-  "away": {
-   "id": "470",
-   "name": "Frosinone Calcio",
-   "short": "FRO"
-  }
- },
- {
   "id": "559602",
   "kickoffUtc": "2026-12-11T19:45:00.000Z",
   "status": "scheduled",
@@ -57,6 +37,26 @@
    "id": "511",
    "name": "Toulouse FC",
    "short": "TOU"
+  }
+ },
+ {
+  "id": "558491",
+  "kickoffUtc": "2026-12-11T19:45:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "SA",
+   "name": "Serie A",
+   "country": "Italy"
+  },
+  "home": {
+   "id": "115",
+   "name": "Udinese Calcio",
+   "short": "UDI"
+  },
+  "away": {
+   "id": "470",
+   "name": "Frosinone Calcio",
+   "short": "FRO"
   }
  },
  {

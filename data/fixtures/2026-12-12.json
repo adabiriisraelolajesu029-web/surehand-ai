@@ -240,26 +240,6 @@
   }
  },
  {
-  "id": "565892",
-  "kickoffUtc": "2026-12-12T17:30:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "BL1",
-   "name": "Bundesliga",
-   "country": "Germany"
-  },
-  "home": {
-   "id": "18",
-   "name": "Borussia Mönchengladbach",
-   "short": "BMG"
-  },
-  "away": {
-   "id": "19",
-   "name": "Eintracht Frankfurt",
-   "short": "SGE"
-  }
- },
- {
   "id": "560689",
   "kickoffUtc": "2026-12-12T17:30:00.000Z",
   "status": "scheduled",
@@ -277,6 +257,26 @@
    "id": "61",
    "name": "Chelsea FC",
    "short": "CHE"
+  }
+ },
+ {
+  "id": "565892",
+  "kickoffUtc": "2026-12-12T17:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "BL1",
+   "name": "Bundesliga",
+   "country": "Germany"
+  },
+  "home": {
+   "id": "18",
+   "name": "Borussia Mönchengladbach",
+   "short": "BMG"
+  },
+  "away": {
+   "id": "19",
+   "name": "Eintracht Frankfurt",
+   "short": "SGE"
   }
  },
  {
@@ -317,26 +317,6 @@
    "id": "531",
    "name": "ES Troyes AC",
    "short": "ETR"
-  }
- },
- {
-  "id": "558490",
-  "kickoffUtc": "2026-12-12T19:45:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "SA",
-   "name": "Serie A",
-   "country": "Italy"
-  },
-  "home": {
-   "id": "7397",
-   "name": "Como 1907",
-   "short": "COM"
-  },
-  "away": {
-   "id": "103",
-   "name": "Bologna FC 1909",
-   "short": "BOL"
   }
  },
  {
@@ -397,6 +377,26 @@
    "id": "576",
    "name": "RC Strasbourg Alsace",
    "short": "RC "
+  }
+ },
+ {
+  "id": "558490",
+  "kickoffUtc": "2026-12-12T19:45:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "SA",
+   "name": "Serie A",
+   "country": "Italy"
+  },
+  "home": {
+   "id": "7397",
+   "name": "Como 1907",
+   "short": "COM"
+  },
+  "away": {
+   "id": "103",
+   "name": "Bologna FC 1909",
+   "short": "BOL"
   }
  },
  {
