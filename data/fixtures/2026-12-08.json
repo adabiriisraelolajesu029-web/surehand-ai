@@ -40,6 +40,26 @@
   }
  },
  {
+  "id": "575415",
+  "kickoffUtc": "2026-12-08T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "CL",
+   "name": "UEFA Champions League",
+   "country": "Europe"
+  },
+  "home": {
+   "id": "81",
+   "name": "FC Barcelona",
+   "short": "FCB"
+  },
+  "away": {
+   "id": "65",
+   "name": "Manchester City FC",
+   "short": "MCI"
+  }
+ },
+ {
   "id": "575421",
   "kickoffUtc": "2026-12-08T20:00:00.000Z",
   "status": "scheduled",
@@ -100,7 +120,7 @@
   }
  },
  {
-  "id": "575415",
+  "id": "575420",
   "kickoffUtc": "2026-12-08T20:00:00.000Z",
   "status": "scheduled",
   "league": {
@@ -109,14 +129,14 @@
    "country": "Europe"
   },
   "home": {
-   "id": "81",
-   "name": "FC Barcelona",
-   "short": "FCB"
+   "id": "66",
+   "name": "Manchester United FC",
+   "short": "MUN"
   },
   "away": {
-   "id": "65",
-   "name": "Manchester City FC",
-   "short": "MCI"
+   "id": "721",
+   "name": "RB Leipzig",
+   "short": "RBL"
   }
  },
  {
@@ -157,26 +177,6 @@
    "id": "851",
    "name": "Club Brugge KV",
    "short": "BRU"
-  }
- },
- {
-  "id": "575420",
-  "kickoffUtc": "2026-12-08T20:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "CL",
-   "name": "UEFA Champions League",
-   "country": "Europe"
-  },
-  "home": {
-   "id": "66",
-   "name": "Manchester United FC",
-   "short": "MUN"
-  },
-  "away": {
-   "id": "721",
-   "name": "RB Leipzig",
-   "short": "RBL"
   }
  }
 ]

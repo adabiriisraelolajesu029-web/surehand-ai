@@ -1,22 +1,33 @@
 {
- "settled": 292,
+ "settled": 293,
  "outcome": {
-  "n": 292,
+  "n": 293,
   "hit": 147,
-  "rate": 0.5034246575342466
+  "rate": 0.5017064846416383
  },
  "correctScore": {
-  "n": 292,
+  "n": 293,
   "hit": 25,
-  "rate": 0.08561643835616438
+  "rate": 0.08532423208191127
  },
  "goalscorer": {
   "n": 0,
   "hit": 0,
   "rate": null
  },
- "updatedAt": "2026-12-07T16:40:15.035Z",
+ "updatedAt": "2026-12-08T00:24:59.346Z",
  "tracked": [
+  {
+   "match": "Venezia FC v US Sassuolo Calcio",
+   "lockedAt": "2026-12-06T14:09:41.537Z",
+   "pick": "A",
+   "score": "1-1",
+   "actual": {
+    "home": 2,
+    "away": 1
+   },
+   "scorers": []
+  },
   {
    "match": "Club Atlético de Madrid v Real Betis Balompié",
    "lockedAt": "2026-12-05T14:01:00.014Z",
@@ -1103,17 +1114,6 @@
    "actual": {
     "home": 3,
     "away": 0
-   },
-   "scorers": []
-  },
-  {
-   "match": "Real Betis Balompié v Rayo Vallecano de Madrid",
-   "lockedAt": "2026-11-27T05:12:25.260Z",
-   "pick": "H",
-   "score": "2-1",
-   "actual": {
-    "home": 0,
-    "away": 1
    },
    "scorers": []
   }
