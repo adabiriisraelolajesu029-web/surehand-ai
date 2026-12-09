@@ -1,0 +1,82 @@
+[
+ {
+  "id": "558497",
+  "kickoffUtc": "2026-12-14T17:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "SA",
+   "name": "Serie A",
+   "country": "Italy"
+  },
+  "home": {
+   "id": "102",
+   "name": "Atalanta BC",
+   "short": "ATA"
+  },
+  "away": {
+   "id": "107",
+   "name": "Genoa CFC",
+   "short": "GEN"
+  }
+ },
+ {
+  "id": "558496",
+  "kickoffUtc": "2026-12-14T19:45:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "SA",
+   "name": "Serie A",
+   "country": "Italy"
+  },
+  "home": {
+   "id": "109",
+   "name": "Juventus FC",
+   "short": "JUV"
+  },
+  "away": {
+   "id": "5911",
+   "name": "AC Monza",
+   "short": "MON"
+  }
+ },
+ {
+  "id": "560684",
+  "kickoffUtc": "2026-12-14T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "322",
+   "name": "Hull City AFC",
+   "short": "HUL"
+  },
+  "away": {
+   "id": "73",
+   "name": "Tottenham Hotspur FC",
+   "short": "TOT"
+  }
+ },
+ {
+  "id": "564778",
+  "kickoffUtc": "2026-12-14T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PD",
+   "name": "Primera Division",
+   "country": "Spain"
+  },
+  "home": {
+   "id": "80",
+   "name": "RCD Espanyol de Barcelona",
+   "short": "ESP"
+  },
+  "away": {
+   "id": "558",
+   "name": "RC Celta de Vigo",
+   "short": "CEL"
+  }
+ }
+]
