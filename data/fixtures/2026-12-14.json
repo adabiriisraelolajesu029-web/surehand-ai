@@ -40,26 +40,6 @@
   }
  },
  {
-  "id": "560684",
-  "kickoffUtc": "2026-12-14T20:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "PL",
-   "name": "Premier League",
-   "country": "England"
-  },
-  "home": {
-   "id": "322",
-   "name": "Hull City AFC",
-   "short": "HUL"
-  },
-  "away": {
-   "id": "73",
-   "name": "Tottenham Hotspur FC",
-   "short": "TOT"
-  }
- },
- {
   "id": "564778",
   "kickoffUtc": "2026-12-14T20:00:00.000Z",
   "status": "scheduled",
@@ -77,6 +57,26 @@
    "id": "558",
    "name": "RC Celta de Vigo",
    "short": "CEL"
+  }
+ },
+ {
+  "id": "560684",
+  "kickoffUtc": "2026-12-14T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "322",
+   "name": "Hull City AFC",
+   "short": "HUL"
+  },
+  "away": {
+   "id": "73",
+   "name": "Tottenham Hotspur FC",
+   "short": "TOT"
   }
  }
 ]
