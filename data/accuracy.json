@@ -1,22 +1,110 @@
 {
- "settled": 304,
+ "settled": 312,
  "outcome": {
-  "n": 304,
-  "hit": 151,
-  "rate": 0.4967105263157895
+  "n": 312,
+  "hit": 152,
+  "rate": 0.48717948717948717
  },
  "correctScore": {
-  "n": 304,
+  "n": 312,
   "hit": 26,
-  "rate": 0.08552631578947369
+  "rate": 0.08333333333333333
  },
  "goalscorer": {
   "n": 0,
   "hit": 0,
   "rate": null
  },
- "updatedAt": "2026-12-09T18:40:34.948Z",
+ "updatedAt": "2026-12-10T01:24:02.887Z",
  "tracked": [
+  {
+   "match": "Arsenal FC v Real Madrid CF",
+   "lockedAt": "2026-12-08T08:23:10.460Z",
+   "pick": "H",
+   "score": "1-1",
+   "actual": {
+    "home": 2,
+    "away": 4
+   },
+   "scorers": []
+  },
+  {
+   "match": "Borussia Dortmund v FC Internazionale Milano",
+   "lockedAt": "2026-12-08T08:24:24.825Z",
+   "pick": "A",
+   "score": "1-1",
+   "actual": {
+    "home": 2,
+    "away": 1
+   },
+   "scorers": []
+  },
+  {
+   "match": "PSV v Club Atlético de Madrid",
+   "lockedAt": "2026-12-08T08:23:47.616Z",
+   "pick": "A",
+   "score": "0-0",
+   "actual": {
+    "home": 1,
+    "away": 1
+   },
+   "scorers": []
+  },
+  {
+   "match": "Liverpool FC v FC Porto",
+   "lockedAt": "2026-12-08T08:24:43.460Z",
+   "pick": "H",
+   "score": "2-1",
+   "actual": {
+    "home": 1,
+    "away": 2
+   },
+   "scorers": []
+  },
+  {
+   "match": "Racing Club de Lens v FK Bodø/Glimt",
+   "lockedAt": "2026-12-08T08:22:51.800Z",
+   "pick": "A",
+   "score": "1-2",
+   "actual": {
+    "home": 4,
+    "away": 0
+   },
+   "scorers": []
+  },
+  {
+   "match": "VfB Stuttgart v Lille OSC",
+   "lockedAt": "2026-12-08T08:23:29.103Z",
+   "pick": "H",
+   "score": "1-0",
+   "actual": {
+    "home": 0,
+    "away": 1
+   },
+   "scorers": []
+  },
+  {
+   "match": "Real Betis Balompié v Como 1907",
+   "lockedAt": "2026-12-08T08:22:02.280Z",
+   "pick": "A",
+   "score": "1-2",
+   "actual": {
+    "home": 0,
+    "away": 0
+   },
+   "scorers": []
+  },
+  {
+   "match": "ŠK Slovan Bratislava v FK Shakhtar Donetsk",
+   "lockedAt": "2026-12-08T08:21:45.155Z",
+   "pick": "A",
+   "score": "0-1",
+   "actual": {
+    "home": 0,
+    "away": 3
+   },
+   "scorers": []
+  },
   {
    "match": "FC Barcelona v Manchester City FC",
    "lockedAt": "2026-12-07T16:38:54.007Z",
@@ -1026,94 +1114,6 @@
    "actual": {
     "home": 1,
     "away": 0
-   },
-   "scorers": []
-  },
-  {
-   "match": "Real Madrid CF v Deportivo Alavés",
-   "lockedAt": "2026-11-27T14:42:30.236Z",
-   "pick": "H",
-   "score": "2-0",
-   "actual": {
-    "home": 1,
-    "away": 2
-   },
-   "scorers": []
-  },
-  {
-   "match": "FC Internazionale Milano v Genoa CFC",
-   "lockedAt": "2026-11-27T14:40:48.146Z",
-   "pick": "H",
-   "score": "2-0",
-   "actual": {
-    "home": 4,
-    "away": 0
-   },
-   "scorers": []
-  },
-  {
-   "match": "Le Havre AC v RC Strasbourg Alsace",
-   "lockedAt": "2026-11-27T14:41:34.446Z",
-   "pick": "A",
-   "score": "1-2",
-   "actual": {
-    "home": 1,
-    "away": 3
-   },
-   "scorers": []
-  },
-  {
-   "match": "Paris Saint-Germain FC v FC Lorient",
-   "lockedAt": "2026-11-27T14:41:53.133Z",
-   "pick": "H",
-   "score": "0-0",
-   "actual": {
-    "home": 2,
-    "away": 0
-   },
-   "scorers": []
-  },
-  {
-   "match": "Le Mans FC v Lille OSC",
-   "lockedAt": "2026-11-27T14:41:17.194Z",
-   "pick": "A",
-   "score": "0-1",
-   "actual": {
-    "home": 2,
-    "away": 1
-   },
-   "scorers": []
-  },
-  {
-   "match": "OGC Nice v ES Troyes AC",
-   "lockedAt": "2026-11-27T14:42:11.573Z",
-   "pick": "H",
-   "score": "1-0",
-   "actual": {
-    "home": 4,
-    "away": 1
-   },
-   "scorers": []
-  },
-  {
-   "match": "Ipswich Town FC v Aston Villa FC",
-   "lockedAt": "2026-11-27T14:39:44.142Z",
-   "pick": "A",
-   "score": "1-1",
-   "actual": {
-    "home": 2,
-    "away": 2
-   },
-   "scorers": []
-  },
-  {
-   "match": "Elche CF v Club Atlético de Madrid",
-   "lockedAt": "2026-11-27T14:40:16.008Z",
-   "pick": "A",
-   "score": "0-2",
-   "actual": {
-    "home": 2,
-    "away": 3
    },
    "scorers": []
   }

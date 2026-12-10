@@ -40,26 +40,6 @@
   }
  },
  {
-  "id": "564778",
-  "kickoffUtc": "2026-12-14T20:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "PD",
-   "name": "Primera Division",
-   "country": "Spain"
-  },
-  "home": {
-   "id": "80",
-   "name": "RCD Espanyol de Barcelona",
-   "short": "ESP"
-  },
-  "away": {
-   "id": "558",
-   "name": "RC Celta de Vigo",
-   "short": "CEL"
-  }
- },
- {
   "id": "560684",
   "kickoffUtc": "2026-12-14T20:00:00.000Z",
   "status": "scheduled",
@@ -77,6 +57,26 @@
    "id": "73",
    "name": "Tottenham Hotspur FC",
    "short": "TOT"
+  }
+ },
+ {
+  "id": "564778",
+  "kickoffUtc": "2026-12-14T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PD",
+   "name": "Primera Division",
+   "country": "Spain"
+  },
+  "home": {
+   "id": "80",
+   "name": "RCD Espanyol de Barcelona",
+   "short": "ESP"
+  },
+  "away": {
+   "id": "558",
+   "name": "RC Celta de Vigo",
+   "short": "CEL"
   }
  }
 ]
