@@ -1,21 +1,21 @@
 {
- "settled": 312,
+ "settled": 314,
  "outcome": {
-  "n": 312,
-  "hit": 152,
-  "rate": 0.48717948717948717
+  "n": 314,
+  "hit": 153,
+  "rate": 0.4872611464968153
  },
  "correctScore": {
-  "n": 312,
+  "n": 314,
   "hit": 26,
-  "rate": 0.08333333333333333
+  "rate": 0.08280254777070063
  },
  "goalscorer": {
   "n": 0,
   "hit": 0,
   "rate": null
  },
- "updatedAt": "2026-12-10T01:24:02.887Z",
+ "updatedAt": "2026-12-10T11:25:29.299Z",
  "tracked": [
   {
    "match": "Arsenal FC v Real Madrid CF",
@@ -73,6 +73,17 @@
    "scorers": []
   },
   {
+   "match": "LASK Linz v Fenerbahçe SK",
+   "lockedAt": "2026-12-08T08:24:06.251Z",
+   "pick": "H",
+   "score": "2-1",
+   "actual": {
+    "home": 2,
+    "away": 2
+   },
+   "scorers": []
+  },
+  {
    "match": "VfB Stuttgart v Lille OSC",
    "lockedAt": "2026-12-08T08:23:29.103Z",
    "pick": "H",
@@ -80,6 +91,17 @@
    "actual": {
     "home": 0,
     "away": 1
+   },
+   "scorers": []
+  },
+  {
+   "match": "Rayo Vallecano de Madrid v Athletic Club",
+   "lockedAt": "2026-12-08T08:22:35.632Z",
+   "pick": "A",
+   "score": "1-1",
+   "actual": {
+    "home": 0,
+    "away": 5
    },
    "scorers": []
   },
@@ -1092,28 +1114,6 @@
    "actual": {
     "home": 1,
     "away": 1
-   },
-   "scorers": []
-  },
-  {
-   "match": "Everton FC v Liverpool FC",
-   "lockedAt": "2026-11-28T04:48:40.808Z",
-   "pick": "A",
-   "score": "0-1",
-   "actual": {
-    "home": 1,
-    "away": 1
-   },
-   "scorers": []
-  },
-  {
-   "match": "Udinese Calcio v ACF Fiorentina",
-   "lockedAt": "2026-11-28T04:48:10.207Z",
-   "pick": "A",
-   "score": "1-2",
-   "actual": {
-    "home": 1,
-    "away": 0
    },
    "scorers": []
   }

@@ -1,0 +1,373 @@
+{
+ "fixtureId": "559602",
+ "kickoffUtc": "2026-12-11T19:45:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "559602",
+   "kickoffUtc": "2026-12-11T19:45:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "FL1",
+    "name": "Ligue 1",
+    "country": "France"
+   },
+   "home": {
+    "id": "519",
+    "name": "AJ Auxerre",
+    "short": "AJA"
+   },
+   "away": {
+    "id": "511",
+    "name": "Toulouse FC",
+    "short": "TOU"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.5897435897435896,
+   "awayGoals": 1.3675213675213675
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Lille OSC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Olympique de Marseille",
+     "venue": "H",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "AS Monaco FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Paris FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "RC Strasbourg Alsace",
+     "venue": "A",
+     "gf": 1,
+     "ga": 5,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Paris Saint-Germain FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Stade Rennais FC 1901",
+     "venue": "H",
+     "gf": 3,
+     "ga": 2,
+     "res": "W"
+    },
+    {
+     "opp": "Racing Club de Lens",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "RC Strasbourg Alsace",
+     "venue": "H",
+     "gf": 3,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Olympique de Marseille",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 13,
+     "w": 3,
+     "d": 3,
+     "l": 7,
+     "gf": 15,
+     "ga": 28
+    },
+    "home": {
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 5,
+     "ga": 8
+    },
+    "away": {
+     "p": 7,
+     "w": 1,
+     "d": 2,
+     "l": 4,
+     "gf": 10,
+     "ga": 20
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 13,
+     "w": 4,
+     "d": 5,
+     "l": 4,
+     "gf": 19,
+     "ga": 19
+    },
+    "home": {
+     "p": 7,
+     "w": 3,
+     "d": 1,
+     "l": 3,
+     "gf": 9,
+     "ga": 10
+    },
+    "away": {
+     "p": 6,
+     "w": 1,
+     "d": 4,
+     "l": 1,
+     "gf": 10,
+     "ga": 9
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-02-01",
+    "homeId": "511",
+    "awayId": "519",
+    "home": "Toulouse FC",
+    "away": "AJ Auxerre",
+    "hg": 0,
+    "ag": 0
+   },
+   {
+    "date": "2025-09-21",
+    "homeId": "519",
+    "awayId": "511",
+    "home": "AJ Auxerre",
+    "away": "Toulouse FC",
+    "hg": 1,
+    "ag": 0
+   },
+   {
+    "date": "2025-02-09",
+    "homeId": "519",
+    "awayId": "511",
+    "home": "AJ Auxerre",
+    "away": "Toulouse FC",
+    "hg": 2,
+    "ag": 2
+   },
+   {
+    "date": "2024-12-01",
+    "homeId": "511",
+    "awayId": "519",
+    "home": "Toulouse FC",
+    "away": "AJ Auxerre",
+    "hg": 2,
+    "ag": 0
+   },
+   {
+    "date": "2023-05-27",
+    "homeId": "511",
+    "awayId": "519",
+    "home": "Toulouse FC",
+    "away": "AJ Auxerre",
+    "hg": 1,
+    "ag": 1
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "128242",
+    "name": "Cameron Archer",
+    "team": "AJ Auxerre",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 7,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "4289",
+    "name": "Daniel Namaso",
+    "team": "AJ Auxerre",
+    "pos": "Offence",
+    "apps": 10,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "129381",
+    "name": "Casper Tengstedt",
+    "team": "Toulouse FC",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "215679",
+    "name": "Thomas Jørgensen",
+    "team": "Toulouse FC",
+    "pos": "Midfield",
+    "apps": 13,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "182406",
+    "name": "Jacen Russell-Rowe",
+    "team": "Toulouse FC",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.198,
+   "draw": 0.23,
+   "awayWin": 0.571,
+   "pick": "A",
+   "confidence": 0.571,
+   "reasoning": "Poisson model: expected goals AJ Auxerre 0.96 vs Toulouse FC 1.80, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "AJ Auxerre at home: 2W-1D-3L, 5 scored and 8 conceded in 6 games.",
+    "Toulouse FC away: 1W-4D-1L, 10 scored and 9 conceded in 6 games.",
+    "League averages this season: home teams 1.59 goals per game, away teams 1.37.",
+    "Recent league form (newest first): AJ Auxerre DLDLL, Toulouse FC LWDWL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: AJ Auxerre has 6 home games and Toulouse FC 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "129381",
+    "name": "Casper Tengstedt",
+    "team": "Toulouse FC",
+    "probability": 0.433,
+    "confidence": 0.347,
+    "reasoning": "6 of Toulouse FC's 19 league goals this season (32%), applied to the 1.80 goals the model expects from them here.",
+    "evidence": [
+     "Casper Tengstedt: 6 league goals in 11 appearances this season.",
+     "Toulouse FC have scored 19 league goals in 13 games; the model expects 1.80 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "128242",
+    "name": "Cameron Archer",
+    "team": "AJ Auxerre",
+    "probability": 0.36,
+    "confidence": 0.288,
+    "reasoning": "7 of AJ Auxerre's 15 league goals this season (47%), applied to the 0.96 goals the model expects from them here.",
+    "evidence": [
+     "Cameron Archer: 7 league goals in 11 appearances this season.",
+     "AJ Auxerre have scored 15 league goals in 13 games; the model expects 0.96 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "215679",
+    "name": "Thomas Jørgensen",
+    "team": "Toulouse FC",
+    "probability": 0.315,
+    "confidence": 0.252,
+    "reasoning": "4 of Toulouse FC's 19 league goals this season (21%), applied to the 1.80 goals the model expects from them here.",
+    "evidence": [
+     "Thomas Jørgensen: 4 league goals in 13 appearances this season.",
+     "Toulouse FC have scored 19 league goals in 13 games; the model expects 1.80 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "0-1",
+    "probability": 0.114
+   },
+   "alternatives": [
+    {
+     "score": "1-1",
+     "probability": 0.109
+    },
+    {
+     "score": "0-2",
+     "probability": 0.103
+    },
+    {
+     "score": "1-2",
+     "probability": 0.098
+    }
+   ],
+   "confidence": 0.286,
+   "reasoning": "0–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 0.96 (AJ Auxerre) and 1.80 (Toulouse FC).",
+    "Top scorelines: 0-1 (11.4%), 1-1 (10.9%), 0-2 (10.3%), 1-2 (9.8%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: AJ Auxerre has 6 home games and Toulouse FC 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-10T11:23:19.792Z",
+ "lockedAt": "2026-12-10T11:23:50.986Z",
+ "result": null
+}

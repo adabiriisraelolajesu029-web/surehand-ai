@@ -1,0 +1,501 @@
+[
+ {
+  "fixture": {
+   "id": "558491",
+   "kickoffUtc": "2026-12-11T19:45:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "SA",
+    "name": "Serie A",
+    "country": "Italy"
+   },
+   "home": {
+    "id": "115",
+    "name": "Udinese Calcio",
+    "short": "UDI"
+   },
+   "away": {
+    "id": "470",
+    "name": "Frosinone Calcio",
+    "short": "FRO"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.151,
+    "draw": 0.177,
+    "awayWin": 0.672,
+    "pick": "A",
+    "confidence": 0.672,
+    "reasoning": "Poisson model: expected goals Udinese Calcio 1.08 vs Frosinone Calcio 2.44, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "Udinese Calcio at home: 1W-1D-5L, 5 scored and 14 conceded in 7 games.",
+     "Frosinone Calcio away: 1W-2D-3L, 9 scored and 14 conceded in 6 games.",
+     "League averages this season: home teams 1.70 goals per game, away teams 1.39.",
+     "Recent league form (newest first): Udinese Calcio LWDLL, Frosinone Calcio DWLLW (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Udinese Calcio has 7 home games and Frosinone Calcio 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "169216",
+     "name": "Antonio Raimondo",
+     "team": "Frosinone Calcio",
+     "probability": 0.457,
+     "confidence": 0.366,
+     "reasoning": "8 of Frosinone Calcio's 32 league goals this season (25%), applied to the 2.44 goals the model expects from them here.",
+     "evidence": [
+      "Antonio Raimondo: 8 league goals in 12 appearances this season.",
+      "Frosinone Calcio have scored 32 league goals in 14 games; the model expects 2.44 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "40786",
+     "name": "Giacomo Calò",
+     "team": "Frosinone Calcio",
+     "probability": 0.317,
+     "confidence": 0.254,
+     "reasoning": "5 of Frosinone Calcio's 32 league goals this season (16%), applied to the 2.44 goals the model expects from them here.",
+     "evidence": [
+      "Giacomo Calò: 5 league goals in 14 appearances this season.",
+      "Frosinone Calcio have scored 32 league goals in 14 games; the model expects 2.44 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "120722",
+     "name": "Tomáš Bobček",
+     "team": "Frosinone Calcio",
+     "probability": 0.263,
+     "confidence": 0.211,
+     "reasoning": "4 of Frosinone Calcio's 32 league goals this season (13%), applied to the 2.44 goals the model expects from them here.",
+     "evidence": [
+      "Tomáš Bobček: 4 league goals in 12 appearances this season.",
+      "Frosinone Calcio have scored 32 league goals in 14 games; the model expects 2.44 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "1-2",
+     "probability": 0.095
+    },
+    "alternatives": [
+     {
+      "score": "0-2",
+      "probability": 0.088
+     },
+     {
+      "score": "1-1",
+      "probability": 0.078
+     },
+     {
+      "score": "1-3",
+      "probability": 0.078
+     }
+    ],
+    "confidence": 0.238,
+    "reasoning": "1–2 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 1.08 (Udinese Calcio) and 2.44 (Frosinone Calcio).",
+     "Top scorelines: 1-2 (9.5%), 0-2 (8.8%), 1-1 (7.8%), 1-3 (7.8%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Udinese Calcio has 7 home games and Frosinone Calcio 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-10T11:24:23.987Z"
+ },
+ {
+  "fixture": {
+   "id": "559602",
+   "kickoffUtc": "2026-12-11T19:45:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "FL1",
+    "name": "Ligue 1",
+    "country": "France"
+   },
+   "home": {
+    "id": "519",
+    "name": "AJ Auxerre",
+    "short": "AJA"
+   },
+   "away": {
+    "id": "511",
+    "name": "Toulouse FC",
+    "short": "TOU"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.198,
+    "draw": 0.23,
+    "awayWin": 0.571,
+    "pick": "A",
+    "confidence": 0.571,
+    "reasoning": "Poisson model: expected goals AJ Auxerre 0.96 vs Toulouse FC 1.80, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "AJ Auxerre at home: 2W-1D-3L, 5 scored and 8 conceded in 6 games.",
+     "Toulouse FC away: 1W-4D-1L, 10 scored and 9 conceded in 6 games.",
+     "League averages this season: home teams 1.59 goals per game, away teams 1.37.",
+     "Recent league form (newest first): AJ Auxerre DLDLL, Toulouse FC LWDWL (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: AJ Auxerre has 6 home games and Toulouse FC 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "129381",
+     "name": "Casper Tengstedt",
+     "team": "Toulouse FC",
+     "probability": 0.433,
+     "confidence": 0.347,
+     "reasoning": "6 of Toulouse FC's 19 league goals this season (32%), applied to the 1.80 goals the model expects from them here.",
+     "evidence": [
+      "Casper Tengstedt: 6 league goals in 11 appearances this season.",
+      "Toulouse FC have scored 19 league goals in 13 games; the model expects 1.80 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "128242",
+     "name": "Cameron Archer",
+     "team": "AJ Auxerre",
+     "probability": 0.36,
+     "confidence": 0.288,
+     "reasoning": "7 of AJ Auxerre's 15 league goals this season (47%), applied to the 0.96 goals the model expects from them here.",
+     "evidence": [
+      "Cameron Archer: 7 league goals in 11 appearances this season.",
+      "AJ Auxerre have scored 15 league goals in 13 games; the model expects 0.96 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "215679",
+     "name": "Thomas Jørgensen",
+     "team": "Toulouse FC",
+     "probability": 0.315,
+     "confidence": 0.252,
+     "reasoning": "4 of Toulouse FC's 19 league goals this season (21%), applied to the 1.80 goals the model expects from them here.",
+     "evidence": [
+      "Thomas Jørgensen: 4 league goals in 13 appearances this season.",
+      "Toulouse FC have scored 19 league goals in 13 games; the model expects 1.80 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "0-1",
+     "probability": 0.114
+    },
+    "alternatives": [
+     {
+      "score": "1-1",
+      "probability": 0.109
+     },
+     {
+      "score": "0-2",
+      "probability": 0.103
+     },
+     {
+      "score": "1-2",
+      "probability": 0.098
+     }
+    ],
+    "confidence": 0.286,
+    "reasoning": "0–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 0.96 (AJ Auxerre) and 1.80 (Toulouse FC).",
+     "Top scorelines: 0-1 (11.4%), 1-1 (10.9%), 0-2 (10.3%), 1-2 (9.8%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: AJ Auxerre has 6 home games and Toulouse FC 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-10T11:23:50.986Z"
+ },
+ {
+  "fixture": {
+   "id": "564783",
+   "kickoffUtc": "2026-12-11T20:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PD",
+    "name": "Primera Division",
+    "country": "Spain"
+   },
+   "home": {
+    "id": "285",
+    "name": "Elche CF",
+    "short": "ELC"
+   },
+   "away": {
+    "id": "559",
+    "name": "Sevilla FC",
+    "short": "SEV"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.123,
+    "draw": 0.149,
+    "awayWin": 0.727,
+    "pick": "A",
+    "confidence": 0.727,
+    "reasoning": "Poisson model: expected goals Elche CF 1.13 vs Sevilla FC 2.85, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "Elche CF at home: 0W-1D-6L, 6 scored and 17 conceded in 7 games.",
+     "Sevilla FC away: 3W-2D-2L, 14 scored and 14 conceded in 7 games.",
+     "League averages this season: home teams 1.62 goals per game, away teams 1.43.",
+     "Recent league form (newest first): Elche CF LLDLL, Sevilla FC WWDDL (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Elche CF has 7 home games and Sevilla FC 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "213043",
+     "name": "Isaac",
+     "team": "Sevilla FC",
+     "probability": 0.399,
+     "confidence": 0.319,
+     "reasoning": "5 of Sevilla FC's 28 league goals this season (18%), applied to the 2.85 goals the model expects from them here.",
+     "evidence": [
+      "Isaac: 5 league goals in 14 appearances this season.",
+      "Sevilla FC have scored 28 league goals in 15 games; the model expects 2.85 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "214497",
+     "name": "Fer Niño",
+     "team": "Elche CF",
+     "probability": 0.329,
+     "confidence": 0.263,
+     "reasoning": "6 of Elche CF's 17 league goals this season (35%), applied to the 1.13 goals the model expects from them here.",
+     "evidence": [
+      "Fer Niño: 6 league goals in 15 appearances this season.",
+      "Elche CF have scored 17 league goals in 15 games; the model expects 1.13 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "81299",
+     "name": "Youssouf Fofana",
+     "team": "Sevilla FC",
+     "probability": 0.263,
+     "confidence": 0.21,
+     "reasoning": "3 of Sevilla FC's 28 league goals this season (11%), applied to the 2.85 goals the model expects from them here.",
+     "evidence": [
+      "Youssouf Fofana: 3 league goals in 12 appearances this season.",
+      "Sevilla FC have scored 28 league goals in 15 games; the model expects 2.85 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "1-2",
+     "probability": 0.086
+    },
+    "alternatives": [
+     {
+      "score": "1-3",
+      "probability": 0.082
+     },
+     {
+      "score": "0-2",
+      "probability": 0.076
+     },
+     {
+      "score": "0-3",
+      "probability": 0.072
+     }
+    ],
+    "confidence": 0.215,
+    "reasoning": "1–2 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 1.13 (Elche CF) and 2.85 (Sevilla FC).",
+     "Top scorelines: 1-2 (8.6%), 1-3 (8.2%), 0-2 (7.6%), 0-3 (7.2%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Elche CF has 7 home games and Sevilla FC 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-10T11:24:54.504Z"
+ },
+ {
+  "fixture": {
+   "id": "565888",
+   "kickoffUtc": "2026-12-11T19:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "BL1",
+    "name": "Bundesliga",
+    "country": "Germany"
+   },
+   "home": {
+    "id": "7",
+    "name": "Hamburger SV",
+    "short": "HSV"
+   },
+   "away": {
+    "id": "6",
+    "name": "FC Schalke 04",
+    "short": "S04"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.498,
+    "draw": 0.274,
+    "awayWin": 0.228,
+    "pick": "H",
+    "confidence": 0.498,
+    "reasoning": "Poisson model: expected goals Hamburger SV 1.40 vs FC Schalke 04 0.85, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "Hamburger SV at home: 3W-1D-1L, 6 scored and 7 conceded in 5 games.",
+     "FC Schalke 04 away: 1W-1D-4L, 6 scored and 16 conceded in 6 games.",
+     "League averages this season: home teams 2.08 goals per game, away teams 1.34.",
+     "Recent league form (newest first): Hamburger SV WDLWL, FC Schalke 04 LLDLL (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Hamburger SV has 5 home games and FC Schalke 04 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "50215",
+     "name": "Miro Muheim",
+     "team": "Hamburger SV",
+     "probability": 0.295,
+     "confidence": 0.236,
+     "reasoning": "3 of Hamburger SV's 12 league goals this season (25%), applied to the 1.40 goals the model expects from them here.",
+     "evidence": [
+      "Miro Muheim: 3 league goals in 6 appearances this season.",
+      "Hamburger SV have scored 12 league goals in 12 games; the model expects 1.40 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "128453",
+     "name": "Adil Aouchiche",
+     "team": "FC Schalke 04",
+     "probability": 0.246,
+     "confidence": 0.197,
+     "reasoning": "2 of FC Schalke 04's 6 league goals this season (33%), applied to the 0.85 goals the model expects from them here.",
+     "evidence": [
+      "Adil Aouchiche: 2 league goals in 12 appearances this season.",
+      "FC Schalke 04 have scored 6 league goals in 12 games; the model expects 0.85 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "1-0",
+     "probability": 0.148
+    },
+    "alternatives": [
+     {
+      "score": "1-1",
+      "probability": 0.125
+     },
+     {
+      "score": "0-0",
+      "probability": 0.106
+     },
+     {
+      "score": "2-0",
+      "probability": 0.103
+     }
+    ],
+    "confidence": 0.3,
+    "reasoning": "1–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 1.40 (Hamburger SV) and 0.85 (FC Schalke 04).",
+     "Top scorelines: 1-0 (14.8%), 1-1 (12.5%), 0-0 (10.6%), 2-0 (10.3%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Hamburger SV has 5 home games and FC Schalke 04 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-10T11:23:19.792Z"
+ }
+]

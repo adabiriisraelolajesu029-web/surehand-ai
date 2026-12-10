@@ -40,26 +40,6 @@
   }
  },
  {
-  "id": "565884",
-  "kickoffUtc": "2026-12-12T14:30:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "BL1",
-   "name": "Bundesliga",
-   "country": "Germany"
-  },
-  "home": {
-   "id": "29",
-   "name": "SC Paderborn 07",
-   "short": "SCP"
-  },
-  "away": {
-   "id": "719",
-   "name": "SV 07 Elversberg",
-   "short": "ELV"
-  }
- },
- {
   "id": "565887",
   "kickoffUtc": "2026-12-12T14:30:00.000Z",
   "status": "scheduled",
@@ -80,7 +60,7 @@
   }
  },
  {
-  "id": "565886",
+  "id": "565884",
   "kickoffUtc": "2026-12-12T14:30:00.000Z",
   "status": "scheduled",
   "league": {
@@ -89,14 +69,14 @@
    "country": "Germany"
   },
   "home": {
-   "id": "10",
-   "name": "VfB Stuttgart",
-   "short": "VFB"
+   "id": "29",
+   "name": "SC Paderborn 07",
+   "short": "SCP"
   },
   "away": {
-   "id": "28",
-   "name": "1. FC Union Berlin",
-   "short": "UNB"
+   "id": "719",
+   "name": "SV 07 Elversberg",
+   "short": "ELV"
   }
  },
  {
@@ -120,6 +100,26 @@
   }
  },
  {
+  "id": "565886",
+  "kickoffUtc": "2026-12-12T14:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "BL1",
+   "name": "Bundesliga",
+   "country": "Germany"
+  },
+  "home": {
+   "id": "10",
+   "name": "VfB Stuttgart",
+   "short": "VFB"
+  },
+  "away": {
+   "id": "28",
+   "name": "1. FC Union Berlin",
+   "short": "UNB"
+  }
+ },
+ {
   "id": "560691",
   "kickoffUtc": "2026-12-12T15:00:00.000Z",
   "status": "scheduled",
@@ -140,26 +140,6 @@
   }
  },
  {
-  "id": "560686",
-  "kickoffUtc": "2026-12-12T15:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "PL",
-   "name": "Premier League",
-   "country": "England"
-  },
-  "home": {
-   "id": "349",
-   "name": "Ipswich Town FC",
-   "short": "IPS"
-  },
-  "away": {
-   "id": "67",
-   "name": "Newcastle United FC",
-   "short": "NEW"
-  }
- },
- {
   "id": "560690",
   "kickoffUtc": "2026-12-12T15:00:00.000Z",
   "status": "scheduled",
@@ -177,6 +157,26 @@
    "id": "341",
    "name": "Leeds United FC",
    "short": "LEE"
+  }
+ },
+ {
+  "id": "560686",
+  "kickoffUtc": "2026-12-12T15:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "349",
+   "name": "Ipswich Town FC",
+   "short": "IPS"
+  },
+  "away": {
+   "id": "67",
+   "name": "Newcastle United FC",
+   "short": "NEW"
   }
  },
  {
@@ -320,6 +320,26 @@
   }
  },
  {
+  "id": "559597",
+  "kickoffUtc": "2026-12-12T19:45:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "FL1",
+   "name": "Ligue 1",
+   "country": "France"
+  },
+  "home": {
+   "id": "532",
+   "name": "Angers SCO",
+   "short": "ANG"
+  },
+  "away": {
+   "id": "576",
+   "name": "RC Strasbourg Alsace",
+   "short": "RC "
+  }
+ },
+ {
   "id": "558490",
   "kickoffUtc": "2026-12-12T19:45:00.000Z",
   "status": "scheduled",
@@ -377,26 +397,6 @@
    "id": "546",
    "name": "Racing Club de Lens",
    "short": "RCL"
-  }
- },
- {
-  "id": "559597",
-  "kickoffUtc": "2026-12-12T19:45:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "FL1",
-   "name": "Ligue 1",
-   "country": "France"
-  },
-  "home": {
-   "id": "532",
-   "name": "Angers SCO",
-   "short": "ANG"
-  },
-  "away": {
-   "id": "576",
-   "name": "RC Strasbourg Alsace",
-   "short": "RC "
   }
  },
  {
