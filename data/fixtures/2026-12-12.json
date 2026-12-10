@@ -40,26 +40,6 @@
   }
  },
  {
-  "id": "565887",
-  "kickoffUtc": "2026-12-12T14:30:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "BL1",
-   "name": "Bundesliga",
-   "country": "Germany"
-  },
-  "home": {
-   "id": "4",
-   "name": "Borussia Dortmund",
-   "short": "BVB"
-  },
-  "away": {
-   "id": "16",
-   "name": "FC Augsburg",
-   "short": "FCA"
-  }
- },
- {
   "id": "565884",
   "kickoffUtc": "2026-12-12T14:30:00.000Z",
   "status": "scheduled",
@@ -77,6 +57,26 @@
    "id": "719",
    "name": "SV 07 Elversberg",
    "short": "ELV"
+  }
+ },
+ {
+  "id": "565887",
+  "kickoffUtc": "2026-12-12T14:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "BL1",
+   "name": "Bundesliga",
+   "country": "Germany"
+  },
+  "home": {
+   "id": "4",
+   "name": "Borussia Dortmund",
+   "short": "BVB"
+  },
+  "away": {
+   "id": "16",
+   "name": "FC Augsburg",
+   "short": "FCA"
   }
  },
  {
@@ -140,26 +140,6 @@
   }
  },
  {
-  "id": "560690",
-  "kickoffUtc": "2026-12-12T15:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "PL",
-   "name": "Premier League",
-   "country": "England"
-  },
-  "home": {
-   "id": "64",
-   "name": "Liverpool FC",
-   "short": "LIV"
-  },
-  "away": {
-   "id": "341",
-   "name": "Leeds United FC",
-   "short": "LEE"
-  }
- },
- {
   "id": "560686",
   "kickoffUtc": "2026-12-12T15:00:00.000Z",
   "status": "scheduled",
@@ -177,6 +157,26 @@
    "id": "67",
    "name": "Newcastle United FC",
    "short": "NEW"
+  }
+ },
+ {
+  "id": "560690",
+  "kickoffUtc": "2026-12-12T15:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "64",
+   "name": "Liverpool FC",
+   "short": "LIV"
+  },
+  "away": {
+   "id": "341",
+   "name": "Leeds United FC",
+   "short": "LEE"
   }
  },
  {
