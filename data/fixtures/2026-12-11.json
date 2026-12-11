@@ -2,7 +2,7 @@
  {
   "id": "565888",
   "kickoffUtc": "2026-12-11T19:30:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "BL1",
    "name": "Bundesliga",
@@ -22,7 +22,7 @@
  {
   "id": "559602",
   "kickoffUtc": "2026-12-11T19:45:00.000Z",
-  "status": "scheduled",
+  "status": "live",
   "league": {
    "id": "FL1",
    "name": "Ligue 1",
@@ -42,7 +42,7 @@
  {
   "id": "558491",
   "kickoffUtc": "2026-12-11T19:45:00.000Z",
-  "status": "scheduled",
+  "status": "live",
   "league": {
    "id": "SA",
    "name": "Serie A",
@@ -62,7 +62,7 @@
  {
   "id": "564783",
   "kickoffUtc": "2026-12-11T20:00:00.000Z",
-  "status": "scheduled",
+  "status": "live",
   "league": {
    "id": "PD",
    "name": "Primera Division",
