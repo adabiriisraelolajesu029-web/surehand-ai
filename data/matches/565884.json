@@ -1,0 +1,357 @@
+{
+ "fixtureId": "565884",
+ "kickoffUtc": "2026-12-12T14:30:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "565884",
+   "kickoffUtc": "2026-12-12T14:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "BL1",
+    "name": "Bundesliga",
+    "country": "Germany"
+   },
+   "home": {
+    "id": "29",
+    "name": "SC Paderborn 07",
+    "short": "SCP"
+   },
+   "away": {
+    "id": "719",
+    "name": "SV 07 Elversberg",
+    "short": "ELV"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 2.0833333333333335,
+   "awayGoals": 1.3425925925925926
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "FC Bayern München",
+     "venue": "A",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "FC Schalke 04",
+     "venue": "H",
+     "gf": 8,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Bayer 04 Leverkusen",
+     "venue": "A",
+     "gf": 0,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Eintracht Frankfurt",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "Borussia Mönchengladbach",
+     "venue": "A",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    }
+   ],
+   "away": [
+    {
+     "opp": "VfB Stuttgart",
+     "venue": "H",
+     "gf": 5,
+     "ga": 2,
+     "res": "W"
+    },
+    {
+     "opp": "1. FC Köln",
+     "venue": "A",
+     "gf": 0,
+     "ga": 5,
+     "res": "L"
+    },
+    {
+     "opp": "SC Freiburg",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "Borussia Dortmund",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "1. FSV Mainz 05",
+     "venue": "H",
+     "gf": 4,
+     "ga": 1,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 12,
+     "w": 3,
+     "d": 4,
+     "l": 5,
+     "gf": 16,
+     "ga": 17
+    },
+    "home": {
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 14,
+     "ga": 7
+    },
+    "away": {
+     "p": 6,
+     "w": 0,
+     "d": 3,
+     "l": 3,
+     "gf": 2,
+     "ga": 10
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 12,
+     "w": 5,
+     "d": 1,
+     "l": 6,
+     "gf": 22,
+     "ga": 26
+    },
+    "home": {
+     "p": 6,
+     "w": 4,
+     "d": 0,
+     "l": 2,
+     "gf": 17,
+     "ga": 11
+    },
+    "away": {
+     "p": 6,
+     "w": 1,
+     "d": 1,
+     "l": 4,
+     "gf": 5,
+     "ga": 15
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": []
+ },
+ "players": {
+  "home": [
+   {
+    "id": "176617",
+    "name": "Stefano Marino",
+    "team": "SC Paderborn 07",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "10561",
+    "name": "Steffen Tigges",
+    "team": "SC Paderborn 07",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "183780",
+    "name": "Maurice Krattenmacher",
+    "team": "SV 07 Elversberg",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "140191",
+    "name": "Noel Futkeu",
+    "team": "SV 07 Elversberg",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "98330",
+    "name": "Lukas Petkov",
+    "team": "SV 07 Elversberg",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "265182",
+    "name": "Cole Campbell",
+    "team": "SV 07 Elversberg",
+    "pos": "Offence",
+    "apps": 10,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "213737",
+    "name": "David Mokwa Ntusu",
+    "team": "SV 07 Elversberg",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "182225",
+    "name": "Felix Keidel",
+    "team": "SV 07 Elversberg",
+    "pos": "Midfield",
+    "apps": 12,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.72,
+   "draw": 0.163,
+   "awayWin": 0.117,
+   "pick": "H",
+   "confidence": 0.72,
+   "reasoning": "Poisson model: expected goals SC Paderborn 07 2.51 vs SV 07 Elversberg 0.92, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "SC Paderborn 07 at home: 3W-1D-2L, 14 scored and 7 conceded in 6 games.",
+    "SV 07 Elversberg away: 1W-1D-4L, 5 scored and 15 conceded in 6 games.",
+    "League averages this season: home teams 2.08 goals per game, away teams 1.34.",
+    "Recent league form (newest first): SC Paderborn 07 LWLDD, SV 07 Elversberg WLLLW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: SC Paderborn 07 has 6 home games and SV 07 Elversberg 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "176617",
+    "name": "Stefano Marino",
+    "team": "SC Paderborn 07",
+    "probability": 0.544,
+    "confidence": 0.4,
+    "reasoning": "5 of SC Paderborn 07's 16 league goals this season (31%), applied to the 2.51 goals the model expects from them here.",
+    "evidence": [
+     "Stefano Marino: 5 league goals in 12 appearances this season.",
+     "SC Paderborn 07 have scored 16 league goals in 12 games; the model expects 2.51 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "10561",
+    "name": "Steffen Tigges",
+    "team": "SC Paderborn 07",
+    "probability": 0.376,
+    "confidence": 0.3,
+    "reasoning": "3 of SC Paderborn 07's 16 league goals this season (19%), applied to the 2.51 goals the model expects from them here.",
+    "evidence": [
+     "Steffen Tigges: 3 league goals in 12 appearances this season.",
+     "SC Paderborn 07 have scored 16 league goals in 12 games; the model expects 2.51 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "183780",
+    "name": "Maurice Krattenmacher",
+    "team": "SV 07 Elversberg",
+    "probability": 0.188,
+    "confidence": 0.15,
+    "reasoning": "5 of SV 07 Elversberg's 22 league goals this season (23%), applied to the 0.92 goals the model expects from them here.",
+    "evidence": [
+     "Maurice Krattenmacher: 5 league goals in 12 appearances this season.",
+     "SV 07 Elversberg have scored 22 league goals in 12 games; the model expects 0.92 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "2-0",
+    "probability": 0.103
+   },
+   "alternatives": [
+    {
+     "score": "2-1",
+     "probability": 0.094
+    },
+    {
+     "score": "3-0",
+     "probability": 0.086
+    },
+    {
+     "score": "1-0",
+     "probability": 0.082
+    }
+   ],
+   "confidence": 0.256,
+   "reasoning": "2–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 2.51 (SC Paderborn 07) and 0.92 (SV 07 Elversberg).",
+    "Top scorelines: 2-0 (10.3%), 2-1 (9.4%), 3-0 (8.6%), 1-0 (8.2%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: SC Paderborn 07 has 6 home games and SV 07 Elversberg 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-11T04:17:43.384Z",
+ "lockedAt": "2026-12-11T04:17:59.306Z",
+ "result": null
+}

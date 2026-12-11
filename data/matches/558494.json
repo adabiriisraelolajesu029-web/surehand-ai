@@ -1,0 +1,280 @@
+{
+ "fixtureId": "558494",
+ "kickoffUtc": "2026-12-12T14:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "558494",
+   "kickoffUtc": "2026-12-12T14:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "SA",
+    "name": "Serie A",
+    "country": "Italy"
+   },
+   "home": {
+    "id": "104",
+    "name": "Cagliari Calcio",
+    "short": "CAG"
+   },
+   "away": {
+    "id": "454",
+    "name": "Venezia FC",
+    "short": "VEN"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.7,
+   "awayGoals": 1.3928571428571428
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "ACF Fiorentina",
+     "venue": "A",
+     "gf": 1,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "AC Milan",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "Como 1907",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Frosinone Calcio",
+     "venue": "H",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "SS Lazio",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "US Sassuolo Calcio",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Bologna FC 1909",
+     "venue": "H",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "Juventus FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Udinese Calcio",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Como 1907",
+     "venue": "A",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 14,
+     "w": 5,
+     "d": 1,
+     "l": 8,
+     "gf": 11,
+     "ga": 21
+    },
+    "home": {
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 3,
+     "ga": 5
+    },
+    "away": {
+     "p": 8,
+     "w": 3,
+     "d": 0,
+     "l": 5,
+     "gf": 8,
+     "ga": 16
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 14,
+     "w": 3,
+     "d": 1,
+     "l": 10,
+     "gf": 10,
+     "ga": 26
+    },
+    "home": {
+     "p": 8,
+     "w": 3,
+     "d": 1,
+     "l": 4,
+     "gf": 7,
+     "ga": 12
+    },
+    "away": {
+     "p": 6,
+     "w": 0,
+     "d": 0,
+     "l": 6,
+     "gf": 3,
+     "ga": 14
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2025-05-18",
+    "homeId": "104",
+    "awayId": "454",
+    "home": "Cagliari Calcio",
+    "away": "Venezia FC",
+    "hg": 3,
+    "ag": 0
+   },
+   {
+    "date": "2024-12-22",
+    "homeId": "454",
+    "awayId": "104",
+    "home": "Venezia FC",
+    "away": "Cagliari Calcio",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "date": "2022-05-22",
+    "homeId": "454",
+    "awayId": "104",
+    "home": "Venezia FC",
+    "away": "Cagliari Calcio",
+    "hg": 0,
+    "ag": 0
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "136113",
+    "name": "Daniel Maldini",
+    "team": "Cagliari Calcio",
+    "pos": "Midfield",
+    "apps": 14,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": []
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.435,
+   "draw": 0.393,
+   "awayWin": 0.172,
+   "pick": "H",
+   "confidence": 0.435,
+   "reasoning": "Poisson model: expected goals Cagliari Calcio 0.84 vs Venezia FC 0.42, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Cagliari Calcio at home: 2W-1D-3L, 3 scored and 5 conceded in 6 games.",
+    "Venezia FC away: 0W-0D-6L, 3 scored and 14 conceded in 6 games.",
+    "League averages this season: home teams 1.70 goals per game, away teams 1.39.",
+    "Recent league form (newest first): Cagliari Calcio LLLWL, Venezia FC WDLWL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Cagliari Calcio has 6 home games and Venezia FC 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "136113",
+    "name": "Daniel Maldini",
+    "team": "Cagliari Calcio",
+    "probability": 0.318,
+    "confidence": 0.254,
+    "reasoning": "5 of Cagliari Calcio's 11 league goals this season (45%), applied to the 0.84 goals the model expects from them here.",
+    "evidence": [
+     "Daniel Maldini: 5 league goals in 14 appearances this season.",
+     "Cagliari Calcio have scored 11 league goals in 14 games; the model expects 0.84 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "0-0",
+    "probability": 0.284
+   },
+   "alternatives": [
+    {
+     "score": "1-0",
+     "probability": 0.239
+    },
+    {
+     "score": "0-1",
+     "probability": 0.118
+    },
+    {
+     "score": "2-0",
+     "probability": 0.101
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "0–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 0.84 (Cagliari Calcio) and 0.42 (Venezia FC).",
+    "Top scorelines: 0-0 (28.4%), 1-0 (23.9%), 0-1 (11.8%), 2-0 (10.1%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Cagliari Calcio has 6 home games and Venezia FC 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-11T04:16:38.557Z",
+ "lockedAt": "2026-12-11T04:17:11.561Z",
+ "result": null
+}

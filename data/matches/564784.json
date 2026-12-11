@@ -1,0 +1,393 @@
+{
+ "fixtureId": "564784",
+ "kickoffUtc": "2026-12-12T15:15:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "564784",
+   "kickoffUtc": "2026-12-12T15:15:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PD",
+    "name": "Primera Division",
+    "country": "Spain"
+   },
+   "home": {
+    "id": "94",
+    "name": "Villarreal CF",
+    "short": "VIL"
+   },
+   "away": {
+    "id": "87",
+    "name": "Rayo Vallecano de Madrid",
+    "short": "RAY"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.618421052631579,
+   "awayGoals": 1.4342105263157894
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Real Sociedad de Fútbol",
+     "venue": "H",
+     "gf": 3,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "RC Celta de Vigo",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "FC Barcelona",
+     "venue": "A",
+     "gf": 2,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Getafe CF",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "RCD Espanyol de Barcelona",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Athletic Club",
+     "venue": "H",
+     "gf": 0,
+     "ga": 5,
+     "res": "L"
+    },
+    {
+     "opp": "Levante UD",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Real Betis Balompié",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Valencia CF",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "Real Sociedad de Fútbol",
+     "venue": "A",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 15,
+     "w": 6,
+     "d": 3,
+     "l": 6,
+     "gf": 24,
+     "ga": 20
+    },
+    "home": {
+     "p": 7,
+     "w": 3,
+     "d": 1,
+     "l": 3,
+     "gf": 11,
+     "ga": 8
+    },
+    "away": {
+     "p": 8,
+     "w": 3,
+     "d": 2,
+     "l": 3,
+     "gf": 13,
+     "ga": 12
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 15,
+     "w": 5,
+     "d": 3,
+     "l": 7,
+     "gf": 18,
+     "ga": 28
+    },
+    "home": {
+     "p": 8,
+     "w": 4,
+     "d": 1,
+     "l": 3,
+     "gf": 11,
+     "ga": 14
+    },
+    "away": {
+     "p": 7,
+     "w": 1,
+     "d": 2,
+     "l": 4,
+     "gf": 7,
+     "ga": 14
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-05-17",
+    "homeId": "87",
+    "awayId": "94",
+    "home": "Rayo Vallecano de Madrid",
+    "away": "Villarreal CF",
+    "hg": 2,
+    "ag": 0
+   },
+   {
+    "date": "2025-11-01",
+    "homeId": "94",
+    "awayId": "87",
+    "home": "Villarreal CF",
+    "away": "Rayo Vallecano de Madrid",
+    "hg": 4,
+    "ag": 0
+   },
+   {
+    "date": "2025-02-22",
+    "homeId": "87",
+    "awayId": "94",
+    "home": "Rayo Vallecano de Madrid",
+    "away": "Villarreal CF",
+    "hg": 0,
+    "ag": 1
+   },
+   {
+    "date": "2024-12-18",
+    "homeId": "94",
+    "awayId": "87",
+    "home": "Villarreal CF",
+    "away": "Rayo Vallecano de Madrid",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "date": "2024-04-28",
+    "homeId": "94",
+    "awayId": "87",
+    "home": "Villarreal CF",
+    "away": "Rayo Vallecano de Madrid",
+    "hg": 3,
+    "ag": 0
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "136646",
+    "name": "Georges Mikautadze",
+    "team": "Villarreal CF",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "633",
+    "name": "Pape Gueye",
+    "team": "Villarreal CF",
+    "pos": "Midfield",
+    "apps": 14,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "8412",
+    "name": "Nicolas Pépé",
+    "team": "Villarreal CF",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "32719",
+    "name": "Gerard Moreno",
+    "team": "Villarreal CF",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "115175",
+    "name": "Sergio Camello",
+    "team": "Rayo Vallecano de Madrid",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 7,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "32312",
+    "name": "Álvaro García",
+    "team": "Rayo Vallecano de Madrid",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "133276",
+    "name": "Jorge de Frutos",
+    "team": "Rayo Vallecano de Madrid",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.637,
+   "draw": 0.208,
+   "awayWin": 0.155,
+   "pick": "H",
+   "confidence": 0.637,
+   "reasoning": "Poisson model: expected goals Villarreal CF 1.99 vs Rayo Vallecano de Madrid 0.86, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Villarreal CF at home: 3W-1D-3L, 11 scored and 8 conceded in 7 games.",
+    "Rayo Vallecano de Madrid away: 1W-2D-4L, 7 scored and 14 conceded in 7 games.",
+    "League averages this season: home teams 1.62 goals per game, away teams 1.43.",
+    "Recent league form (newest first): Villarreal CF WWLWL, Rayo Vallecano de Madrid LWWLL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Villarreal CF has 7 home games and Rayo Vallecano de Madrid 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "136646",
+    "name": "Georges Mikautadze",
+    "team": "Villarreal CF",
+    "probability": 0.392,
+    "confidence": 0.314,
+    "reasoning": "6 of Villarreal CF's 24 league goals this season (25%), applied to the 1.99 goals the model expects from them here.",
+    "evidence": [
+     "Georges Mikautadze: 6 league goals in 15 appearances this season.",
+     "Villarreal CF have scored 24 league goals in 15 games; the model expects 1.99 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "115175",
+    "name": "Sergio Camello",
+    "team": "Rayo Vallecano de Madrid",
+    "probability": 0.285,
+    "confidence": 0.228,
+    "reasoning": "7 of Rayo Vallecano de Madrid's 18 league goals this season (39%), applied to the 0.86 goals the model expects from them here.",
+    "evidence": [
+     "Sergio Camello: 7 league goals in 14 appearances this season.",
+     "Rayo Vallecano de Madrid have scored 18 league goals in 15 games; the model expects 0.86 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "633",
+    "name": "Pape Gueye",
+    "team": "Villarreal CF",
+    "probability": 0.22,
+    "confidence": 0.176,
+    "reasoning": "3 of Villarreal CF's 24 league goals this season (13%), applied to the 1.99 goals the model expects from them here.",
+    "evidence": [
+     "Pape Gueye: 3 league goals in 14 appearances this season.",
+     "Villarreal CF have scored 24 league goals in 15 games; the model expects 1.99 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "1-0",
+    "probability": 0.115
+   },
+   "alternatives": [
+    {
+     "score": "2-0",
+     "probability": 0.114
+    },
+    {
+     "score": "1-1",
+     "probability": 0.099
+    },
+    {
+     "score": "2-1",
+     "probability": 0.099
+    }
+   ],
+   "confidence": 0.287,
+   "reasoning": "1–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 1.99 (Villarreal CF) and 0.86 (Rayo Vallecano de Madrid).",
+    "Top scorelines: 1-0 (11.5%), 2-0 (11.4%), 1-1 (9.9%), 2-1 (9.9%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Villarreal CF has 7 home games and Rayo Vallecano de Madrid 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-11T04:19:44.722Z",
+ "lockedAt": "2026-12-11T04:20:03.699Z",
+ "result": null
+}

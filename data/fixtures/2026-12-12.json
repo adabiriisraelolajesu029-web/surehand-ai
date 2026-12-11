@@ -40,26 +40,6 @@
   }
  },
  {
-  "id": "565884",
-  "kickoffUtc": "2026-12-12T14:30:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "BL1",
-   "name": "Bundesliga",
-   "country": "Germany"
-  },
-  "home": {
-   "id": "29",
-   "name": "SC Paderborn 07",
-   "short": "SCP"
-  },
-  "away": {
-   "id": "719",
-   "name": "SV 07 Elversberg",
-   "short": "ELV"
-  }
- },
- {
   "id": "565887",
   "kickoffUtc": "2026-12-12T14:30:00.000Z",
   "status": "scheduled",
@@ -80,7 +60,7 @@
   }
  },
  {
-  "id": "565890",
+  "id": "565884",
   "kickoffUtc": "2026-12-12T14:30:00.000Z",
   "status": "scheduled",
   "league": {
@@ -89,14 +69,14 @@
    "country": "Germany"
   },
   "home": {
-   "id": "1",
-   "name": "1. FC Köln",
-   "short": "KOE"
+   "id": "29",
+   "name": "SC Paderborn 07",
+   "short": "SCP"
   },
   "away": {
-   "id": "721",
-   "name": "RB Leipzig",
-   "short": "RBL"
+   "id": "719",
+   "name": "SV 07 Elversberg",
+   "short": "ELV"
   }
  },
  {
@@ -120,6 +100,26 @@
   }
  },
  {
+  "id": "565890",
+  "kickoffUtc": "2026-12-12T14:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "BL1",
+   "name": "Bundesliga",
+   "country": "Germany"
+  },
+  "home": {
+   "id": "1",
+   "name": "1. FC Köln",
+   "short": "KOE"
+  },
+  "away": {
+   "id": "721",
+   "name": "RB Leipzig",
+   "short": "RBL"
+  }
+ },
+ {
   "id": "560691",
   "kickoffUtc": "2026-12-12T15:00:00.000Z",
   "status": "scheduled",
@@ -140,26 +140,6 @@
   }
  },
  {
-  "id": "560686",
-  "kickoffUtc": "2026-12-12T15:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "PL",
-   "name": "Premier League",
-   "country": "England"
-  },
-  "home": {
-   "id": "349",
-   "name": "Ipswich Town FC",
-   "short": "IPS"
-  },
-  "away": {
-   "id": "67",
-   "name": "Newcastle United FC",
-   "short": "NEW"
-  }
- },
- {
   "id": "560690",
   "kickoffUtc": "2026-12-12T15:00:00.000Z",
   "status": "scheduled",
@@ -177,6 +157,26 @@
    "id": "341",
    "name": "Leeds United FC",
    "short": "LEE"
+  }
+ },
+ {
+  "id": "560686",
+  "kickoffUtc": "2026-12-12T15:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "349",
+   "name": "Ipswich Town FC",
+   "short": "IPS"
+  },
+  "away": {
+   "id": "67",
+   "name": "Newcastle United FC",
+   "short": "NEW"
   }
  },
  {
@@ -240,26 +240,6 @@
   }
  },
  {
-  "id": "565892",
-  "kickoffUtc": "2026-12-12T17:30:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "BL1",
-   "name": "Bundesliga",
-   "country": "Germany"
-  },
-  "home": {
-   "id": "18",
-   "name": "Borussia Mönchengladbach",
-   "short": "BMG"
-  },
-  "away": {
-   "id": "19",
-   "name": "Eintracht Frankfurt",
-   "short": "SGE"
-  }
- },
- {
   "id": "560689",
   "kickoffUtc": "2026-12-12T17:30:00.000Z",
   "status": "scheduled",
@@ -277,6 +257,26 @@
    "id": "61",
    "name": "Chelsea FC",
    "short": "CHE"
+  }
+ },
+ {
+  "id": "565892",
+  "kickoffUtc": "2026-12-12T17:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "BL1",
+   "name": "Bundesliga",
+   "country": "Germany"
+  },
+  "home": {
+   "id": "18",
+   "name": "Borussia Mönchengladbach",
+   "short": "BMG"
+  },
+  "away": {
+   "id": "19",
+   "name": "Eintracht Frankfurt",
+   "short": "SGE"
   }
  },
  {
@@ -317,6 +317,26 @@
    "id": "531",
    "name": "ES Troyes AC",
    "short": "ETR"
+  }
+ },
+ {
+  "id": "559595",
+  "kickoffUtc": "2026-12-12T19:45:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "FL1",
+   "name": "Ligue 1",
+   "country": "France"
+  },
+  "home": {
+   "id": "522",
+   "name": "OGC Nice",
+   "short": "NIC"
+  },
+  "away": {
+   "id": "546",
+   "name": "Racing Club de Lens",
+   "short": "RCL"
   }
  },
  {
@@ -377,26 +397,6 @@
    "id": "535",
    "name": "Le Mans FC",
    "short": "LMF"
-  }
- },
- {
-  "id": "559595",
-  "kickoffUtc": "2026-12-12T19:45:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "FL1",
-   "name": "Ligue 1",
-   "country": "France"
-  },
-  "home": {
-   "id": "522",
-   "name": "OGC Nice",
-   "short": "NIC"
-  },
-  "away": {
-   "id": "546",
-   "name": "Racing Club de Lens",
-   "short": "RCL"
   }
  },
  {

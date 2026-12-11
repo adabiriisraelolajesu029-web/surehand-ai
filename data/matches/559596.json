@@ -1,0 +1,366 @@
+{
+ "fixtureId": "559596",
+ "kickoffUtc": "2026-12-12T16:15:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "559596",
+   "kickoffUtc": "2026-12-12T16:15:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "FL1",
+    "name": "Ligue 1",
+    "country": "France"
+   },
+   "home": {
+    "id": "524",
+    "name": "Paris Saint-Germain FC",
+    "short": "PSG"
+   },
+   "away": {
+    "id": "1045",
+    "name": "Paris FC",
+    "short": "PFC"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.5897435897435896,
+   "awayGoals": 1.3675213675213675
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Toulouse FC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "FC Lorient",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "OGC Nice",
+     "venue": "A",
+     "gf": 3,
+     "ga": 2,
+     "res": "W"
+    },
+    {
+     "opp": "ES Troyes AC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Le Havre AC",
+     "venue": "A",
+     "gf": 5,
+     "ga": 1,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Le Mans FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "Stade Brestois 29",
+     "venue": "A",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "Angers SCO",
+     "venue": "H",
+     "gf": 4,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "AJ Auxerre",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "AS Monaco FC",
+     "venue": "H",
+     "gf": 3,
+     "ga": 1,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 13,
+     "w": 10,
+     "d": 2,
+     "l": 1,
+     "gf": 29,
+     "ga": 12
+    },
+    "home": {
+     "p": 5,
+     "w": 4,
+     "d": 0,
+     "l": 1,
+     "gf": 9,
+     "ga": 3
+    },
+    "away": {
+     "p": 8,
+     "w": 6,
+     "d": 2,
+     "l": 0,
+     "gf": 20,
+     "ga": 9
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 13,
+     "w": 7,
+     "d": 3,
+     "l": 3,
+     "gf": 21,
+     "ga": 11
+    },
+    "home": {
+     "p": 7,
+     "w": 5,
+     "d": 2,
+     "l": 0,
+     "gf": 16,
+     "ga": 5
+    },
+    "away": {
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 5,
+     "ga": 6
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-05-17",
+    "homeId": "1045",
+    "awayId": "524",
+    "home": "Paris FC",
+    "away": "Paris Saint-Germain FC",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "date": "2026-01-04",
+    "homeId": "524",
+    "awayId": "1045",
+    "home": "Paris Saint-Germain FC",
+    "away": "Paris FC",
+    "hg": 2,
+    "ag": 1
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "33154",
+    "name": "Ferrán Torres",
+    "team": "Paris Saint-Germain FC",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "246066",
+    "name": "Senny Mayulu",
+    "team": "Paris Saint-Germain FC",
+    "pos": "Midfield",
+    "apps": 9,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "3225",
+    "name": "Marquinhos",
+    "team": "Paris Saint-Germain FC",
+    "pos": "Defence",
+    "apps": 9,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "53",
+    "name": "Achraf Hakimi",
+    "team": "Paris Saint-Germain FC",
+    "pos": "Defence",
+    "apps": 11,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "552",
+    "name": "Lassine Sinayoko",
+    "team": "Paris FC",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 9,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "8352",
+    "name": "Maxime López",
+    "team": "Paris FC",
+    "pos": "Midfield",
+    "apps": 13,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "177248",
+    "name": "Pablo Pagis",
+    "team": "Paris FC",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.531,
+   "draw": 0.299,
+   "awayWin": 0.17,
+   "pick": "H",
+   "confidence": 0.531,
+   "reasoning": "Poisson model: expected goals Paris Saint-Germain FC 1.25 vs Paris FC 0.57, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Paris Saint-Germain FC at home: 4W-0D-1L, 9 scored and 3 conceded in 5 games.",
+    "Paris FC away: 2W-1D-3L, 5 scored and 6 conceded in 6 games.",
+    "League averages this season: home teams 1.59 goals per game, away teams 1.37.",
+    "Recent league form (newest first): Paris Saint-Germain FC WWWWW, Paris FC DLWWW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Paris Saint-Germain FC has 5 home games and Paris FC 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "33154",
+    "name": "Ferrán Torres",
+    "team": "Paris Saint-Germain FC",
+    "probability": 0.228,
+    "confidence": 0.183,
+    "reasoning": "6 of Paris Saint-Germain FC's 29 league goals this season (21%), applied to the 1.25 goals the model expects from them here.",
+    "evidence": [
+     "Ferrán Torres: 6 league goals in 13 appearances this season.",
+     "Paris Saint-Germain FC have scored 29 league goals in 13 games; the model expects 1.25 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "552",
+    "name": "Lassine Sinayoko",
+    "team": "Paris FC",
+    "probability": 0.217,
+    "confidence": 0.174,
+    "reasoning": "9 of Paris FC's 21 league goals this season (43%), applied to the 0.57 goals the model expects from them here.",
+    "evidence": [
+     "Lassine Sinayoko: 9 league goals in 13 appearances this season.",
+     "Paris FC have scored 21 league goals in 13 games; the model expects 0.57 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "246066",
+    "name": "Senny Mayulu",
+    "team": "Paris Saint-Germain FC",
+    "probability": 0.159,
+    "confidence": 0.127,
+    "reasoning": "4 of Paris Saint-Germain FC's 29 league goals this season (14%), applied to the 1.25 goals the model expects from them here.",
+    "evidence": [
+     "Senny Mayulu: 4 league goals in 9 appearances this season.",
+     "Paris Saint-Germain FC have scored 29 league goals in 13 games; the model expects 1.25 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "1-0",
+    "probability": 0.202
+   },
+   "alternatives": [
+    {
+     "score": "0-0",
+     "probability": 0.161
+    },
+    {
+     "score": "2-0",
+     "probability": 0.127
+    },
+    {
+     "score": "1-1",
+     "probability": 0.116
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "1–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 1.25 (Paris Saint-Germain FC) and 0.57 (Paris FC).",
+    "Top scorelines: 1-0 (20.2%), 0-0 (16.1%), 2-0 (12.7%), 1-1 (11.6%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Paris Saint-Germain FC has 5 home games and Paris FC 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-11T04:20:03.700Z",
+ "lockedAt": "2026-12-11T04:20:35.328Z",
+ "result": null
+}
