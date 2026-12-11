@@ -1,0 +1,394 @@
+{
+ "fixtureId": "558490",
+ "kickoffUtc": "2026-12-12T19:45:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "558490",
+   "kickoffUtc": "2026-12-12T19:45:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "SA",
+    "name": "Serie A",
+    "country": "Italy"
+   },
+   "home": {
+    "id": "7397",
+    "name": "Como 1907",
+    "short": "COM"
+   },
+   "away": {
+    "id": "103",
+    "name": "Bologna FC 1909",
+    "short": "BOL"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.7,
+   "awayGoals": 1.3928571428571428
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "AC Monza",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Juventus FC",
+     "venue": "H",
+     "gf": 3,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Cagliari Calcio",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "FC Internazionale Milano",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Venezia FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "AS Roma",
+     "venue": "H",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Venezia FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "Udinese Calcio",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Parma Calcio 1913",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "AC Monza",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 14,
+     "w": 9,
+     "d": 2,
+     "l": 3,
+     "gf": 23,
+     "ga": 12
+    },
+    "home": {
+     "p": 6,
+     "w": 5,
+     "d": 1,
+     "l": 0,
+     "gf": 10,
+     "ga": 1
+    },
+    "away": {
+     "p": 8,
+     "w": 4,
+     "d": 1,
+     "l": 3,
+     "gf": 13,
+     "ga": 11
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 14,
+     "w": 6,
+     "d": 4,
+     "l": 4,
+     "gf": 18,
+     "ga": 15
+    },
+    "home": {
+     "p": 7,
+     "w": 2,
+     "d": 3,
+     "l": 2,
+     "gf": 8,
+     "ga": 9
+    },
+    "away": {
+     "p": 7,
+     "w": 4,
+     "d": 1,
+     "l": 2,
+     "gf": 10,
+     "ga": 6
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-01-10",
+    "homeId": "7397",
+    "awayId": "103",
+    "home": "Como 1907",
+    "away": "Bologna FC 1909",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "date": "2025-08-30",
+    "homeId": "103",
+    "awayId": "7397",
+    "home": "Bologna FC 1909",
+    "away": "Como 1907",
+    "hg": 1,
+    "ag": 0
+   },
+   {
+    "date": "2025-02-01",
+    "homeId": "103",
+    "awayId": "7397",
+    "home": "Bologna FC 1909",
+    "away": "Como 1907",
+    "hg": 2,
+    "ag": 0
+   },
+   {
+    "date": "2024-09-14",
+    "homeId": "7397",
+    "awayId": "103",
+    "home": "Como 1907",
+    "away": "Bologna FC 1909",
+    "hg": 2,
+    "ag": 2
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "43285",
+    "name": "Anastasios Douvikas",
+    "team": "Como 1907",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 7,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "203511",
+    "name": "Nico Paz",
+    "team": "Como 1907",
+    "pos": "Midfield",
+    "apps": 14,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "156912",
+    "name": "Martin Baturina",
+    "team": "Como 1907",
+    "pos": "Midfield",
+    "apps": 14,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "247056",
+    "name": "Jacobo Ramón",
+    "team": "Como 1907",
+    "pos": "Defence",
+    "apps": 14,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "218474",
+    "name": "Assane Diao",
+    "team": "Como 1907",
+    "pos": "Offence",
+    "apps": 8,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "2040",
+    "name": "Federico Bernardeschi",
+    "team": "Bologna FC 1909",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "99013",
+    "name": "Tommaso Pobega",
+    "team": "Bologna FC 1909",
+    "pos": "Midfield",
+    "apps": 14,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "217678",
+    "name": "Samuel Mbangula",
+    "team": "Bologna FC 1909",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.497,
+   "draw": 0.359,
+   "awayWin": 0.144,
+   "pick": "H",
+   "confidence": 0.497,
+   "reasoning": "Poisson model: expected goals Como 1907 0.99 vs Bologna FC 1909 0.39, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Como 1907 at home: 5W-1D-0L, 10 scored and 1 conceded in 6 games.",
+    "Bologna FC 1909 away: 4W-1D-2L, 10 scored and 6 conceded in 7 games.",
+    "League averages this season: home teams 1.70 goals per game, away teams 1.39.",
+    "Recent league form (newest first): Como 1907 LWWLW, Bologna FC 1909 WDDWW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Como 1907 has 6 home games and Bologna FC 1909 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "43285",
+    "name": "Anastasios Douvikas",
+    "team": "Como 1907",
+    "probability": 0.259,
+    "confidence": 0.208,
+    "reasoning": "7 of Como 1907's 23 league goals this season (30%), applied to the 0.99 goals the model expects from them here.",
+    "evidence": [
+     "Anastasios Douvikas: 7 league goals in 14 appearances this season.",
+     "Como 1907 have scored 23 league goals in 14 games; the model expects 0.99 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "203511",
+    "name": "Nico Paz",
+    "team": "Como 1907",
+    "probability": 0.158,
+    "confidence": 0.126,
+    "reasoning": "4 of Como 1907's 23 league goals this season (17%), applied to the 0.99 goals the model expects from them here.",
+    "evidence": [
+     "Nico Paz: 4 league goals in 14 appearances this season.",
+     "Como 1907 have scored 23 league goals in 14 games; the model expects 0.99 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "156912",
+    "name": "Martin Baturina",
+    "team": "Como 1907",
+    "probability": 0.121,
+    "confidence": 0.097,
+    "reasoning": "3 of Como 1907's 23 league goals this season (13%), applied to the 0.99 goals the model expects from them here.",
+    "evidence": [
+     "Martin Baturina: 3 league goals in 14 appearances this season.",
+     "Como 1907 have scored 23 league goals in 14 games; the model expects 0.99 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "0-0",
+    "probability": 0.252
+   },
+   "alternatives": [
+    {
+     "score": "1-0",
+     "probability": 0.249
+    },
+    {
+     "score": "2-0",
+     "probability": 0.123
+    },
+    {
+     "score": "0-1",
+     "probability": 0.099
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "0–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 0.99 (Como 1907) and 0.39 (Bologna FC 1909).",
+    "Top scorelines: 0-0 (25.2%), 1-0 (24.9%), 2-0 (12.3%), 0-1 (9.9%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Como 1907 has 6 home games and Bologna FC 1909 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-11T12:12:13.104Z",
+ "lockedAt": "2026-12-11T12:12:31.773Z",
+ "result": null
+}

@@ -40,46 +40,6 @@
   }
  },
  {
-  "id": "565887",
-  "kickoffUtc": "2026-12-12T14:30:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "BL1",
-   "name": "Bundesliga",
-   "country": "Germany"
-  },
-  "home": {
-   "id": "4",
-   "name": "Borussia Dortmund",
-   "short": "BVB"
-  },
-  "away": {
-   "id": "16",
-   "name": "FC Augsburg",
-   "short": "FCA"
-  }
- },
- {
-  "id": "565884",
-  "kickoffUtc": "2026-12-12T14:30:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "BL1",
-   "name": "Bundesliga",
-   "country": "Germany"
-  },
-  "home": {
-   "id": "29",
-   "name": "SC Paderborn 07",
-   "short": "SCP"
-  },
-  "away": {
-   "id": "719",
-   "name": "SV 07 Elversberg",
-   "short": "ELV"
-  }
- },
- {
   "id": "565886",
   "kickoffUtc": "2026-12-12T14:30:00.000Z",
   "status": "scheduled",
@@ -120,23 +80,43 @@
   }
  },
  {
-  "id": "560691",
-  "kickoffUtc": "2026-12-12T15:00:00.000Z",
+  "id": "565887",
+  "kickoffUtc": "2026-12-12T14:30:00.000Z",
   "status": "scheduled",
   "league": {
-   "id": "PL",
-   "name": "Premier League",
-   "country": "England"
+   "id": "BL1",
+   "name": "Bundesliga",
+   "country": "Germany"
   },
   "home": {
-   "id": "63",
-   "name": "Fulham FC",
-   "short": "FUL"
+   "id": "4",
+   "name": "Borussia Dortmund",
+   "short": "BVB"
   },
   "away": {
-   "id": "402",
-   "name": "Brentford FC",
-   "short": "BRE"
+   "id": "16",
+   "name": "FC Augsburg",
+   "short": "FCA"
+  }
+ },
+ {
+  "id": "565884",
+  "kickoffUtc": "2026-12-12T14:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "BL1",
+   "name": "Bundesliga",
+   "country": "Germany"
+  },
+  "home": {
+   "id": "29",
+   "name": "SC Paderborn 07",
+   "short": "SCP"
+  },
+  "away": {
+   "id": "719",
+   "name": "SV 07 Elversberg",
+   "short": "ELV"
   }
  },
  {
@@ -177,6 +157,26 @@
    "id": "67",
    "name": "Newcastle United FC",
    "short": "NEW"
+  }
+ },
+ {
+  "id": "560691",
+  "kickoffUtc": "2026-12-12T15:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "63",
+   "name": "Fulham FC",
+   "short": "FUL"
+  },
+  "away": {
+   "id": "402",
+   "name": "Brentford FC",
+   "short": "BRE"
   }
  },
  {
@@ -240,6 +240,26 @@
   }
  },
  {
+  "id": "564779",
+  "kickoffUtc": "2026-12-12T17:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PD",
+   "name": "Primera Division",
+   "country": "Spain"
+  },
+  "home": {
+   "id": "84",
+   "name": "Málaga CF",
+   "short": "MAL"
+  },
+  "away": {
+   "id": "81",
+   "name": "FC Barcelona",
+   "short": "FCB"
+  }
+ },
+ {
   "id": "560689",
   "kickoffUtc": "2026-12-12T17:30:00.000Z",
   "status": "scheduled",
@@ -277,46 +297,6 @@
    "id": "19",
    "name": "Eintracht Frankfurt",
    "short": "SGE"
-  }
- },
- {
-  "id": "564779",
-  "kickoffUtc": "2026-12-12T17:30:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "PD",
-   "name": "Primera Division",
-   "country": "Spain"
-  },
-  "home": {
-   "id": "84",
-   "name": "Málaga CF",
-   "short": "MAL"
-  },
-  "away": {
-   "id": "81",
-   "name": "FC Barcelona",
-   "short": "FCB"
-  }
- },
- {
-  "id": "559598",
-  "kickoffUtc": "2026-12-12T19:45:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "FL1",
-   "name": "Ligue 1",
-   "country": "France"
-  },
-  "home": {
-   "id": "512",
-   "name": "Stade Brestois 29",
-   "short": "BRE"
-  },
-  "away": {
-   "id": "531",
-   "name": "ES Troyes AC",
-   "short": "ETR"
   }
  },
  {
@@ -397,6 +377,26 @@
    "id": "535",
    "name": "Le Mans FC",
    "short": "LMF"
+  }
+ },
+ {
+  "id": "559598",
+  "kickoffUtc": "2026-12-12T19:45:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "FL1",
+   "name": "Ligue 1",
+   "country": "France"
+  },
+  "home": {
+   "id": "512",
+   "name": "Stade Brestois 29",
+   "short": "BRE"
+  },
+  "away": {
+   "id": "531",
+   "name": "ES Troyes AC",
+   "short": "ETR"
   }
  },
  {

@@ -1,0 +1,384 @@
+{
+ "fixtureId": "559595",
+ "kickoffUtc": "2026-12-12T19:45:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "559595",
+   "kickoffUtc": "2026-12-12T19:45:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "FL1",
+    "name": "Ligue 1",
+    "country": "France"
+   },
+   "home": {
+    "id": "522",
+    "name": "OGC Nice",
+    "short": "NIC"
+   },
+   "away": {
+    "id": "546",
+    "name": "Racing Club de Lens",
+    "short": "RCL"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.5897435897435896,
+   "awayGoals": 1.3675213675213675
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Olympique de Marseille",
+     "venue": "A",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "ES Troyes AC",
+     "venue": "H",
+     "gf": 4,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Paris Saint-Germain FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Angers SCO",
+     "venue": "A",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Stade Rennais FC 1901",
+     "venue": "H",
+     "gf": 5,
+     "ga": 2,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Le Havre AC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "Angers SCO",
+     "venue": "A",
+     "gf": 5,
+     "ga": 2,
+     "res": "W"
+    },
+    {
+     "opp": "Toulouse FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Olympique de Marseille",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Lille OSC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 13,
+     "w": 6,
+     "d": 2,
+     "l": 5,
+     "gf": 21,
+     "ga": 17
+    },
+    "home": {
+     "p": 7,
+     "w": 4,
+     "d": 2,
+     "l": 1,
+     "gf": 16,
+     "ga": 9
+    },
+    "away": {
+     "p": 6,
+     "w": 2,
+     "d": 0,
+     "l": 4,
+     "gf": 5,
+     "ga": 8
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 13,
+     "w": 5,
+     "d": 2,
+     "l": 6,
+     "gf": 23,
+     "ga": 19
+    },
+    "home": {
+     "p": 7,
+     "w": 3,
+     "d": 1,
+     "l": 3,
+     "gf": 11,
+     "ga": 9
+    },
+    "away": {
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 12,
+     "ga": 10
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-05-02",
+    "homeId": "522",
+    "awayId": "546",
+    "home": "OGC Nice",
+    "away": "Racing Club de Lens",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "date": "2025-12-14",
+    "homeId": "546",
+    "awayId": "522",
+    "home": "Racing Club de Lens",
+    "away": "OGC Nice",
+    "hg": 2,
+    "ag": 0
+   },
+   {
+    "date": "2025-02-08",
+    "homeId": "522",
+    "awayId": "546",
+    "home": "OGC Nice",
+    "away": "Racing Club de Lens",
+    "hg": 2,
+    "ag": 0
+   },
+   {
+    "date": "2024-09-28",
+    "homeId": "546",
+    "awayId": "522",
+    "home": "Racing Club de Lens",
+    "away": "OGC Nice",
+    "hg": 0,
+    "ag": 0
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "156808",
+    "name": "Sepe Elye Wahi",
+    "team": "OGC Nice",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 9,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "180827",
+    "name": "Mohammed Amoura",
+    "team": "OGC Nice",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "1023",
+    "name": "Jonathan Clauss",
+    "team": "OGC Nice",
+    "pos": "Defence",
+    "apps": 13,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "151264",
+    "name": "Abdallah Sima",
+    "team": "Racing Club de Lens",
+    "pos": "Offence",
+    "apps": 8,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "3370",
+    "name": "Florian Thauvin",
+    "team": "Racing Club de Lens",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "183643",
+    "name": "Franjo Ivanovic",
+    "team": "Racing Club de Lens",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "8717",
+    "name": "Matthieu Udol",
+    "team": "Racing Club de Lens",
+    "pos": "Defence",
+    "apps": 12,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.48,
+   "draw": 0.207,
+   "awayWin": 0.312,
+   "pick": "H",
+   "confidence": 0.48,
+   "reasoning": "Poisson model: expected goals OGC Nice 2.14 vs Racing Club de Lens 1.71, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "OGC Nice at home: 4W-2D-1L, 16 scored and 9 conceded in 7 games.",
+    "Racing Club de Lens away: 2W-1D-3L, 12 scored and 10 conceded in 6 games.",
+    "League averages this season: home teams 1.59 goals per game, away teams 1.37.",
+    "Recent league form (newest first): OGC Nice LWLWW, Racing Club de Lens LWDLL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: OGC Nice has 7 home games and Racing Club de Lens 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "156808",
+    "name": "Sepe Elye Wahi",
+    "team": "OGC Nice",
+    "probability": 0.6,
+    "confidence": 0.4,
+    "reasoning": "9 of OGC Nice's 21 league goals this season (43%), applied to the 2.14 goals the model expects from them here.",
+    "evidence": [
+     "Sepe Elye Wahi: 9 league goals in 12 appearances this season.",
+     "OGC Nice have scored 21 league goals in 13 games; the model expects 2.14 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "151264",
+    "name": "Abdallah Sima",
+    "team": "Racing Club de Lens",
+    "probability": 0.359,
+    "confidence": 0.287,
+    "reasoning": "6 of Racing Club de Lens's 23 league goals this season (26%), applied to the 1.71 goals the model expects from them here.",
+    "evidence": [
+     "Abdallah Sima: 6 league goals in 8 appearances this season.",
+     "Racing Club de Lens have scored 23 league goals in 13 games; the model expects 1.71 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "3370",
+    "name": "Florian Thauvin",
+    "team": "Racing Club de Lens",
+    "probability": 0.31,
+    "confidence": 0.248,
+    "reasoning": "5 of Racing Club de Lens's 23 league goals this season (22%), applied to the 1.71 goals the model expects from them here.",
+    "evidence": [
+     "Florian Thauvin: 5 league goals in 13 appearances this season.",
+     "Racing Club de Lens have scored 23 league goals in 13 games; the model expects 1.71 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "2-1",
+    "probability": 0.084
+   },
+   "alternatives": [
+    {
+     "score": "1-1",
+     "probability": 0.078
+    },
+    {
+     "score": "2-2",
+     "probability": 0.071
+    },
+    {
+     "score": "1-2",
+     "probability": 0.067
+    }
+   ],
+   "confidence": 0.209,
+   "reasoning": "2–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 2.14 (OGC Nice) and 1.71 (Racing Club de Lens).",
+    "Top scorelines: 2-1 (8.4%), 1-1 (7.8%), 2-2 (7.1%), 1-2 (6.7%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: OGC Nice has 7 home games and Racing Club de Lens 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-11T12:11:24.729Z",
+ "lockedAt": "2026-12-11T12:11:55.833Z",
+ "result": null
+}

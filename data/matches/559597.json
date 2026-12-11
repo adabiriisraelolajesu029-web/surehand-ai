@@ -1,0 +1,383 @@
+{
+ "fixtureId": "559597",
+ "kickoffUtc": "2026-12-12T19:45:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "559597",
+   "kickoffUtc": "2026-12-12T19:45:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "FL1",
+    "name": "Ligue 1",
+    "country": "France"
+   },
+   "home": {
+    "id": "532",
+    "name": "Angers SCO",
+    "short": "ANG"
+   },
+   "away": {
+    "id": "576",
+    "name": "RC Strasbourg Alsace",
+    "short": "RC "
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.5897435897435896,
+   "awayGoals": 1.3675213675213675
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "AS Monaco FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Racing Club de Lens",
+     "venue": "H",
+     "gf": 2,
+     "ga": 5,
+     "res": "L"
+    },
+    {
+     "opp": "Paris FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "OGC Nice",
+     "venue": "H",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Olympique Lyonnais",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "FC Lorient",
+     "venue": "H",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Le Havre AC",
+     "venue": "A",
+     "gf": 3,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Stade Brestois 29",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "Toulouse FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "AJ Auxerre",
+     "venue": "H",
+     "gf": 5,
+     "ga": 1,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 13,
+     "w": 2,
+     "d": 2,
+     "l": 9,
+     "gf": 12,
+     "ga": 30
+    },
+    "home": {
+     "p": 7,
+     "w": 1,
+     "d": 1,
+     "l": 5,
+     "gf": 7,
+     "ga": 16
+    },
+    "away": {
+     "p": 6,
+     "w": 1,
+     "d": 1,
+     "l": 4,
+     "gf": 5,
+     "ga": 14
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 13,
+     "w": 4,
+     "d": 1,
+     "l": 8,
+     "gf": 21,
+     "ga": 26
+    },
+    "home": {
+     "p": 6,
+     "w": 2,
+     "d": 1,
+     "l": 3,
+     "gf": 9,
+     "ga": 9
+    },
+    "away": {
+     "p": 7,
+     "w": 2,
+     "d": 0,
+     "l": 5,
+     "gf": 12,
+     "ga": 17
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-05-10",
+    "homeId": "532",
+    "awayId": "576",
+    "home": "Angers SCO",
+    "away": "RC Strasbourg Alsace",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "date": "2025-10-05",
+    "homeId": "576",
+    "awayId": "532",
+    "home": "RC Strasbourg Alsace",
+    "away": "Angers SCO",
+    "hg": 5,
+    "ag": 0
+   },
+   {
+    "date": "2025-05-10",
+    "homeId": "532",
+    "awayId": "576",
+    "home": "Angers SCO",
+    "away": "RC Strasbourg Alsace",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "date": "2024-09-15",
+    "homeId": "576",
+    "awayId": "532",
+    "home": "RC Strasbourg Alsace",
+    "away": "Angers SCO",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "date": "2023-02-18",
+    "homeId": "576",
+    "awayId": "532",
+    "home": "RC Strasbourg Alsace",
+    "away": "Angers SCO",
+    "hg": 2,
+    "ag": 1
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "137515",
+    "name": "Amine El Ouazzani",
+    "team": "Angers SCO",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "278087",
+    "name": "Prosper Peter",
+    "team": "Angers SCO",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "245336",
+    "name": "Gessime Yassine",
+    "team": "RC Strasbourg Alsace",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "136733",
+    "name": "Gio Reyna",
+    "team": "RC Strasbourg Alsace",
+    "pos": "Midfield",
+    "apps": 12,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "206744",
+    "name": "Conrad Harder",
+    "team": "RC Strasbourg Alsace",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "206809",
+    "name": "Samuel Amo-Ameyaw",
+    "team": "RC Strasbourg Alsace",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.194,
+   "draw": 0.174,
+   "awayWin": 0.631,
+   "pick": "A",
+   "confidence": 0.631,
+   "reasoning": "Poisson model: expected goals Angers SCO 1.46 vs RC Strasbourg Alsace 2.67, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Angers SCO at home: 1W-1D-5L, 7 scored and 16 conceded in 7 games.",
+    "RC Strasbourg Alsace away: 2W-0D-5L, 12 scored and 17 conceded in 7 games.",
+    "League averages this season: home teams 1.59 goals per game, away teams 1.37.",
+    "Recent league form (newest first): Angers SCO LLLLL, RC Strasbourg Alsace LWLLW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Angers SCO has 7 home games and RC Strasbourg Alsace 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "137515",
+    "name": "Amine El Ouazzani",
+    "team": "Angers SCO",
+    "probability": 0.456,
+    "confidence": 0.365,
+    "reasoning": "5 of Angers SCO's 12 league goals this season (42%), applied to the 1.46 goals the model expects from them here.",
+    "evidence": [
+     "Amine El Ouazzani: 5 league goals in 11 appearances this season.",
+     "Angers SCO have scored 12 league goals in 13 games; the model expects 1.46 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "245336",
+    "name": "Gessime Yassine",
+    "team": "RC Strasbourg Alsace",
+    "probability": 0.398,
+    "confidence": 0.319,
+    "reasoning": "4 of RC Strasbourg Alsace's 21 league goals this season (19%), applied to the 2.67 goals the model expects from them here.",
+    "evidence": [
+     "Gessime Yassine: 4 league goals in 13 appearances this season.",
+     "RC Strasbourg Alsace have scored 21 league goals in 13 games; the model expects 2.67 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "136733",
+    "name": "Gio Reyna",
+    "team": "RC Strasbourg Alsace",
+    "probability": 0.317,
+    "confidence": 0.253,
+    "reasoning": "3 of RC Strasbourg Alsace's 21 league goals this season (14%), applied to the 2.67 goals the model expects from them here.",
+    "evidence": [
+     "Gio Reyna: 3 league goals in 12 appearances this season.",
+     "RC Strasbourg Alsace have scored 21 league goals in 13 games; the model expects 2.67 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "1-2",
+    "probability": 0.084
+   },
+   "alternatives": [
+    {
+     "score": "1-3",
+     "probability": 0.075
+    },
+    {
+     "score": "1-1",
+     "probability": 0.063
+    },
+    {
+     "score": "2-2",
+     "probability": 0.061
+    }
+   ],
+   "confidence": 0.21,
+   "reasoning": "1–2 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 1.46 (Angers SCO) and 2.67 (RC Strasbourg Alsace).",
+    "Top scorelines: 1-2 (8.4%), 1-3 (7.5%), 1-1 (6.3%), 2-2 (6.1%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Angers SCO has 7 home games and RC Strasbourg Alsace 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-11T12:11:55.834Z",
+ "lockedAt": "2026-12-11T12:12:13.104Z",
+ "result": null
+}

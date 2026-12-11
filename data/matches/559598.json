@@ -1,0 +1,384 @@
+{
+ "fixtureId": "559598",
+ "kickoffUtc": "2026-12-12T19:45:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "559598",
+   "kickoffUtc": "2026-12-12T19:45:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "FL1",
+    "name": "Ligue 1",
+    "country": "France"
+   },
+   "home": {
+    "id": "512",
+    "name": "Stade Brestois 29",
+    "short": "BRE"
+   },
+   "away": {
+    "id": "531",
+    "name": "ES Troyes AC",
+    "short": "ETR"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.5897435897435896,
+   "awayGoals": 1.3675213675213675
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Stade Rennais FC 1901",
+     "venue": "A",
+     "gf": 3,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Paris FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "RC Strasbourg Alsace",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Olympique Lyonnais",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "FC Lorient",
+     "venue": "A",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Olympique Lyonnais",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "OGC Nice",
+     "venue": "A",
+     "gf": 1,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Le Havre AC",
+     "venue": "H",
+     "gf": 3,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Paris Saint-Germain FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "Le Mans FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 13,
+     "w": 6,
+     "d": 3,
+     "l": 4,
+     "gf": 23,
+     "ga": 16
+    },
+    "home": {
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 11,
+     "ga": 6
+    },
+    "away": {
+     "p": 7,
+     "w": 3,
+     "d": 2,
+     "l": 2,
+     "gf": 12,
+     "ga": 10
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 13,
+     "w": 3,
+     "d": 2,
+     "l": 8,
+     "gf": 12,
+     "ga": 24
+    },
+    "home": {
+     "p": 7,
+     "w": 2,
+     "d": 1,
+     "l": 4,
+     "gf": 9,
+     "ga": 14
+    },
+    "away": {
+     "p": 6,
+     "w": 1,
+     "d": 1,
+     "l": 4,
+     "gf": 3,
+     "ga": 10
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2023-03-19",
+    "homeId": "531",
+    "awayId": "512",
+    "home": "ES Troyes AC",
+    "away": "Stade Brestois 29",
+    "hg": 2,
+    "ag": 2
+   },
+   {
+    "date": "2022-11-13",
+    "homeId": "512",
+    "awayId": "531",
+    "home": "Stade Brestois 29",
+    "away": "ES Troyes AC",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "date": "2022-02-13",
+    "homeId": "512",
+    "awayId": "531",
+    "home": "Stade Brestois 29",
+    "away": "ES Troyes AC",
+    "hg": 5,
+    "ag": 1
+   },
+   {
+    "date": "2021-12-22",
+    "homeId": "531",
+    "awayId": "512",
+    "home": "ES Troyes AC",
+    "away": "Stade Brestois 29",
+    "hg": 1,
+    "ag": 1
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "723",
+    "name": "Ludovic Ajorque",
+    "team": "Stade Brestois 29",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "175942",
+    "name": "Kamory Doumbia",
+    "team": "Stade Brestois 29",
+    "pos": "Midfield",
+    "apps": 12,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "212975",
+    "name": "Noah Edjouma",
+    "team": "Stade Brestois 29",
+    "pos": "Offence",
+    "apps": 9,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "218249",
+    "name": "Pathé Mboup",
+    "team": "Stade Brestois 29",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "134600",
+    "name": "Antoine Mille",
+    "team": "ES Troyes AC",
+    "pos": "Midfield",
+    "apps": 13,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "851",
+    "name": "Renaud Ripart",
+    "team": "ES Troyes AC",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "178696",
+    "name": "Lucas Maronnier",
+    "team": "ES Troyes AC",
+    "pos": "Defence",
+    "apps": 13,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.75,
+   "draw": 0.175,
+   "awayWin": 0.075,
+   "pick": "H",
+   "confidence": 0.75,
+   "reasoning": "Poisson model: expected goals Stade Brestois 29 2.10 vs ES Troyes AC 0.50, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Stade Brestois 29 at home: 3W-1D-2L, 11 scored and 6 conceded in 6 games.",
+    "ES Troyes AC away: 1W-1D-4L, 3 scored and 10 conceded in 6 games.",
+    "League averages this season: home teams 1.59 goals per game, away teams 1.37.",
+    "Recent league form (newest first): Stade Brestois 29 LWWWW, ES Troyes AC LLWLW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Stade Brestois 29 has 6 home games and ES Troyes AC 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "723",
+    "name": "Ludovic Ajorque",
+    "team": "Stade Brestois 29",
+    "probability": 0.422,
+    "confidence": 0.337,
+    "reasoning": "6 of Stade Brestois 29's 23 league goals this season (26%), applied to the 2.10 goals the model expects from them here.",
+    "evidence": [
+     "Ludovic Ajorque: 6 league goals in 13 appearances this season.",
+     "Stade Brestois 29 have scored 23 league goals in 13 games; the model expects 2.10 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "175942",
+    "name": "Kamory Doumbia",
+    "team": "Stade Brestois 29",
+    "probability": 0.306,
+    "confidence": 0.245,
+    "reasoning": "4 of Stade Brestois 29's 23 league goals this season (17%), applied to the 2.10 goals the model expects from them here.",
+    "evidence": [
+     "Kamory Doumbia: 4 league goals in 12 appearances this season.",
+     "Stade Brestois 29 have scored 23 league goals in 13 games; the model expects 2.10 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "212975",
+    "name": "Noah Edjouma",
+    "team": "Stade Brestois 29",
+    "probability": 0.24,
+    "confidence": 0.192,
+    "reasoning": "3 of Stade Brestois 29's 23 league goals this season (13%), applied to the 2.10 goals the model expects from them here.",
+    "evidence": [
+     "Noah Edjouma: 3 league goals in 9 appearances this season.",
+     "Stade Brestois 29 have scored 23 league goals in 13 games; the model expects 2.10 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "2-0",
+    "probability": 0.165
+   },
+   "alternatives": [
+    {
+     "score": "1-0",
+     "probability": 0.157
+    },
+    {
+     "score": "3-0",
+     "probability": 0.115
+    },
+    {
+     "score": "2-1",
+     "probability": 0.082
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "2–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 2.10 (Stade Brestois 29) and 0.50 (ES Troyes AC).",
+    "Top scorelines: 2-0 (16.5%), 1-0 (15.7%), 3-0 (11.5%), 2-1 (8.2%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Stade Brestois 29 has 6 home games and ES Troyes AC 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-11T12:12:50.293Z",
+ "lockedAt": "2026-12-11T12:13:09.293Z",
+ "result": null
+}
