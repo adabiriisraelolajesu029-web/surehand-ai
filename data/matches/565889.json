@@ -1,0 +1,393 @@
+{
+ "fixtureId": "565889",
+ "kickoffUtc": "2026-12-13T14:30:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "565889",
+   "kickoffUtc": "2026-12-13T14:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "BL1",
+    "name": "Bundesliga",
+    "country": "Germany"
+   },
+   "home": {
+    "id": "15",
+    "name": "1. FSV Mainz 05",
+    "short": "M05"
+   },
+   "away": {
+    "id": "17",
+    "name": "SC Freiburg",
+    "short": "SCF"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 2.0833333333333335,
+   "awayGoals": 1.3425925925925926
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "RB Leipzig",
+     "venue": "A",
+     "gf": 3,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "1. FC Union Berlin",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "FC Augsburg",
+     "venue": "A",
+     "gf": 1,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "FC Bayern München",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "SV 07 Elversberg",
+     "venue": "A",
+     "gf": 1,
+     "ga": 4,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "TSG 1899 Hoffenheim",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "RB Leipzig",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "SV 07 Elversberg",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "1. FC Union Berlin",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "FC Augsburg",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 12,
+     "w": 5,
+     "d": 1,
+     "l": 6,
+     "gf": 24,
+     "ga": 24
+    },
+    "home": {
+     "p": 6,
+     "w": 1,
+     "d": 1,
+     "l": 4,
+     "gf": 9,
+     "ga": 13
+    },
+    "away": {
+     "p": 6,
+     "w": 4,
+     "d": 0,
+     "l": 2,
+     "gf": 15,
+     "ga": 11
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 12,
+     "w": 7,
+     "d": 3,
+     "l": 2,
+     "gf": 24,
+     "ga": 13
+    },
+    "home": {
+     "p": 7,
+     "w": 4,
+     "d": 2,
+     "l": 1,
+     "gf": 17,
+     "ga": 8
+    },
+    "away": {
+     "p": 5,
+     "w": 3,
+     "d": 1,
+     "l": 1,
+     "gf": 7,
+     "ga": 5
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-04-12",
+    "homeId": "15",
+    "awayId": "17",
+    "home": "1. FSV Mainz 05",
+    "away": "SC Freiburg",
+    "hg": 0,
+    "ag": 1
+   },
+   {
+    "date": "2025-11-30",
+    "homeId": "17",
+    "awayId": "15",
+    "home": "SC Freiburg",
+    "away": "1. FSV Mainz 05",
+    "hg": 4,
+    "ag": 0
+   },
+   {
+    "date": "2025-03-15",
+    "homeId": "15",
+    "awayId": "17",
+    "home": "1. FSV Mainz 05",
+    "away": "SC Freiburg",
+    "hg": 2,
+    "ag": 2
+   },
+   {
+    "date": "2024-11-03",
+    "homeId": "17",
+    "awayId": "15",
+    "home": "SC Freiburg",
+    "away": "1. FSV Mainz 05",
+    "hg": 0,
+    "ag": 0
+   },
+   {
+    "date": "2024-04-21",
+    "homeId": "17",
+    "awayId": "15",
+    "home": "SC Freiburg",
+    "away": "1. FSV Mainz 05",
+    "hg": 1,
+    "ag": 1
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "45593",
+    "name": "Phillip Tietz",
+    "team": "1. FSV Mainz 05",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 8,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "8785",
+    "name": "Anthony Caci",
+    "team": "1. FSV Mainz 05",
+    "pos": "Defence",
+    "apps": 12,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "7633",
+    "name": "Sheraldo Becker",
+    "team": "1. FSV Mainz 05",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "137302",
+    "name": "Ransford Königsdörffer",
+    "team": "1. FSV Mainz 05",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "156629",
+    "name": "Igor Matanovic",
+    "team": "SC Freiburg",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "145293",
+    "name": "Yuito Suzuki",
+    "team": "SC Freiburg",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "9452",
+    "name": "Maximilian Eggestein",
+    "team": "SC Freiburg",
+    "pos": "Midfield",
+    "apps": 12,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.174,
+   "draw": 0.202,
+   "awayWin": 0.624,
+   "pick": "A",
+   "confidence": 0.624,
+   "reasoning": "Poisson model: expected goals 1. FSV Mainz 05 1.03 vs SC Freiburg 2.12, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "1. FSV Mainz 05 at home: 1W-1D-4L, 9 scored and 13 conceded in 6 games.",
+    "SC Freiburg away: 3W-1D-1L, 7 scored and 5 conceded in 5 games.",
+    "League averages this season: home teams 2.08 goals per game, away teams 1.34.",
+    "Recent league form (newest first): 1. FSV Mainz 05 WWLLL, SC Freiburg DDWWW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: 1. FSV Mainz 05 has 6 home games and SC Freiburg 5 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "156629",
+    "name": "Igor Matanovic",
+    "team": "SC Freiburg",
+    "probability": 0.411,
+    "confidence": 0.329,
+    "reasoning": "6 of SC Freiburg's 24 league goals this season (25%), applied to the 2.12 goals the model expects from them here.",
+    "evidence": [
+     "Igor Matanovic: 6 league goals in 12 appearances this season.",
+     "SC Freiburg have scored 24 league goals in 12 games; the model expects 2.12 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "145293",
+    "name": "Yuito Suzuki",
+    "team": "SC Freiburg",
+    "probability": 0.357,
+    "confidence": 0.285,
+    "reasoning": "5 of SC Freiburg's 24 league goals this season (21%), applied to the 2.12 goals the model expects from them here.",
+    "evidence": [
+     "Yuito Suzuki: 5 league goals in 11 appearances this season.",
+     "SC Freiburg have scored 24 league goals in 12 games; the model expects 2.12 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "9452",
+    "name": "Maximilian Eggestein",
+    "team": "SC Freiburg",
+    "probability": 0.297,
+    "confidence": 0.238,
+    "reasoning": "4 of SC Freiburg's 24 league goals this season (17%), applied to the 2.12 goals the model expects from them here.",
+    "evidence": [
+     "Maximilian Eggestein: 4 league goals in 12 appearances this season.",
+     "SC Freiburg have scored 24 league goals in 12 games; the model expects 2.12 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "1-2",
+    "probability": 0.099
+   },
+   "alternatives": [
+    {
+     "score": "0-2",
+     "probability": 0.097
+    },
+    {
+     "score": "1-1",
+     "probability": 0.094
+    },
+    {
+     "score": "0-1",
+     "probability": 0.091
+    }
+   ],
+   "confidence": 0.248,
+   "reasoning": "1–2 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 1.03 (1. FSV Mainz 05) and 2.12 (SC Freiburg).",
+    "Top scorelines: 1-2 (9.9%), 0-2 (9.7%), 1-1 (9.4%), 0-1 (9.1%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: 1. FSV Mainz 05 has 6 home games and SC Freiburg 5 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-12T04:03:34.304Z",
+ "lockedAt": "2026-12-12T04:04:05.017Z",
+ "result": null
+}

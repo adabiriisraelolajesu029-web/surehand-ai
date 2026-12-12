@@ -1,0 +1,384 @@
+{
+ "fixtureId": "558495",
+ "kickoffUtc": "2026-12-13T14:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "558495",
+   "kickoffUtc": "2026-12-13T14:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "SA",
+    "name": "Serie A",
+    "country": "Italy"
+   },
+   "home": {
+    "id": "108",
+    "name": "FC Internazionale Milano",
+    "short": "INT"
+   },
+   "away": {
+    "id": "586",
+    "name": "Torino FC",
+    "short": "TOR"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.702127659574468,
+   "awayGoals": 1.4042553191489362
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Frosinone Calcio",
+     "venue": "A",
+     "gf": 4,
+     "ga": 4,
+     "res": "D"
+    },
+    {
+     "opp": "Genoa CFC",
+     "venue": "H",
+     "gf": 4,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Atalanta BC",
+     "venue": "A",
+     "gf": 4,
+     "ga": 4,
+     "res": "D"
+    },
+    {
+     "opp": "Como 1907",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "AC Milan",
+     "venue": "A",
+     "gf": 1,
+     "ga": 3,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Genoa CFC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "SS Lazio",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "SSC Napoli",
+     "venue": "A",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "US Lecce",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Frosinone Calcio",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 14,
+     "w": 10,
+     "d": 3,
+     "l": 1,
+     "gf": 40,
+     "ga": 21
+    },
+    "home": {
+     "p": 7,
+     "w": 7,
+     "d": 0,
+     "l": 0,
+     "gf": 23,
+     "ga": 7
+    },
+    "away": {
+     "p": 7,
+     "w": 3,
+     "d": 3,
+     "l": 1,
+     "gf": 17,
+     "ga": 14
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 14,
+     "w": 4,
+     "d": 3,
+     "l": 7,
+     "gf": 18,
+     "ga": 22
+    },
+    "home": {
+     "p": 7,
+     "w": 2,
+     "d": 1,
+     "l": 4,
+     "gf": 9,
+     "ga": 13
+    },
+    "away": {
+     "p": 7,
+     "w": 2,
+     "d": 2,
+     "l": 3,
+     "gf": 9,
+     "ga": 9
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-04-26",
+    "homeId": "586",
+    "awayId": "108",
+    "home": "Torino FC",
+    "away": "FC Internazionale Milano",
+    "hg": 2,
+    "ag": 2
+   },
+   {
+    "date": "2025-08-25",
+    "homeId": "108",
+    "awayId": "586",
+    "home": "FC Internazionale Milano",
+    "away": "Torino FC",
+    "hg": 5,
+    "ag": 0
+   },
+   {
+    "date": "2025-05-11",
+    "homeId": "586",
+    "awayId": "108",
+    "home": "Torino FC",
+    "away": "FC Internazionale Milano",
+    "hg": 0,
+    "ag": 2
+   },
+   {
+    "date": "2024-10-05",
+    "homeId": "108",
+    "awayId": "586",
+    "home": "FC Internazionale Milano",
+    "away": "Torino FC",
+    "hg": 3,
+    "ag": 2
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "8685",
+    "name": "Marcus Thuram-Ulien",
+    "team": "FC Internazionale Milano",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 9,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "215433",
+    "name": "Francesco Esposito",
+    "team": "FC Internazionale Milano",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 8,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "3220",
+    "name": "Lautaro Martínez",
+    "team": "FC Internazionale Milano",
+    "pos": "Offence",
+    "apps": 9,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "1754",
+    "name": "Hakan Çalhanoğlu",
+    "team": "FC Internazionale Milano",
+    "pos": "Midfield",
+    "apps": 10,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "154013",
+    "name": "Petar Sucic",
+    "team": "FC Internazionale Milano",
+    "pos": "Midfield",
+    "apps": 14,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "2097",
+    "name": "Piotr Zieliński",
+    "team": "FC Internazionale Milano",
+    "pos": "Midfield",
+    "apps": 13,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "4119",
+    "name": "Che Adams",
+    "team": "Torino FC",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.738,
+   "draw": 0.15,
+   "awayWin": 0.112,
+   "pick": "H",
+   "confidence": 0.738,
+   "reasoning": "Poisson model: expected goals FC Internazionale Milano 2.74 vs Torino FC 1.00, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "FC Internazionale Milano at home: 7W-0D-0L, 23 scored and 7 conceded in 7 games.",
+    "Torino FC away: 2W-2D-3L, 9 scored and 9 conceded in 7 games.",
+    "League averages this season: home teams 1.70 goals per game, away teams 1.40.",
+    "Recent league form (newest first): FC Internazionale Milano DWDWL, Torino FC DLLDL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: FC Internazionale Milano has 7 home games and Torino FC 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "8685",
+    "name": "Marcus Thuram-Ulien",
+    "team": "FC Internazionale Milano",
+    "probability": 0.46,
+    "confidence": 0.368,
+    "reasoning": "9 of FC Internazionale Milano's 40 league goals this season (23%), applied to the 2.74 goals the model expects from them here.",
+    "evidence": [
+     "Marcus Thuram-Ulien: 9 league goals in 14 appearances this season.",
+     "FC Internazionale Milano have scored 40 league goals in 14 games; the model expects 2.74 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "215433",
+    "name": "Francesco Esposito",
+    "team": "FC Internazionale Milano",
+    "probability": 0.422,
+    "confidence": 0.338,
+    "reasoning": "8 of FC Internazionale Milano's 40 league goals this season (20%), applied to the 2.74 goals the model expects from them here.",
+    "evidence": [
+     "Francesco Esposito: 8 league goals in 14 appearances this season.",
+     "FC Internazionale Milano have scored 40 league goals in 14 games; the model expects 2.74 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "3220",
+    "name": "Lautaro Martínez",
+    "team": "FC Internazionale Milano",
+    "probability": 0.29,
+    "confidence": 0.232,
+    "reasoning": "5 of FC Internazionale Milano's 40 league goals this season (13%), applied to the 2.74 goals the model expects from them here.",
+    "evidence": [
+     "Lautaro Martínez: 5 league goals in 9 appearances this season.",
+     "FC Internazionale Milano have scored 40 league goals in 14 games; the model expects 2.74 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "2-0",
+    "probability": 0.09
+   },
+   "alternatives": [
+    {
+     "score": "2-1",
+     "probability": 0.089
+    },
+    {
+     "score": "3-0",
+     "probability": 0.082
+    },
+    {
+     "score": "3-1",
+     "probability": 0.082
+    }
+   ],
+   "confidence": 0.224,
+   "reasoning": "2–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 2.74 (FC Internazionale Milano) and 1.00 (Torino FC).",
+    "Top scorelines: 2-0 (9.0%), 2-1 (8.9%), 3-0 (8.2%), 3-1 (8.2%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: FC Internazionale Milano has 7 home games and Torino FC 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-12T04:02:43.373Z",
+ "lockedAt": "2026-12-12T04:03:01.812Z",
+ "result": null
+}
