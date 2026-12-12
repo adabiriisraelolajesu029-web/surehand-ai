@@ -2,7 +2,7 @@
  {
   "id": "564782",
   "kickoffUtc": "2026-12-12T13:00:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "PD",
    "name": "Primera Division",
@@ -22,7 +22,7 @@
  {
   "id": "558494",
   "kickoffUtc": "2026-12-12T14:00:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "SA",
    "name": "Serie A",
@@ -40,49 +40,9 @@
   }
  },
  {
-  "id": "565886",
-  "kickoffUtc": "2026-12-12T14:30:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "BL1",
-   "name": "Bundesliga",
-   "country": "Germany"
-  },
-  "home": {
-   "id": "10",
-   "name": "VfB Stuttgart",
-   "short": "VFB"
-  },
-  "away": {
-   "id": "28",
-   "name": "1. FC Union Berlin",
-   "short": "UNB"
-  }
- },
- {
-  "id": "565890",
-  "kickoffUtc": "2026-12-12T14:30:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "BL1",
-   "name": "Bundesliga",
-   "country": "Germany"
-  },
-  "home": {
-   "id": "1",
-   "name": "1. FC Köln",
-   "short": "KOE"
-  },
-  "away": {
-   "id": "721",
-   "name": "RB Leipzig",
-   "short": "RBL"
-  }
- },
- {
   "id": "565884",
   "kickoffUtc": "2026-12-12T14:30:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "BL1",
    "name": "Bundesliga",
@@ -102,7 +62,7 @@
  {
   "id": "565887",
   "kickoffUtc": "2026-12-12T14:30:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "BL1",
    "name": "Bundesliga",
@@ -120,9 +80,69 @@
   }
  },
  {
+  "id": "565886",
+  "kickoffUtc": "2026-12-12T14:30:00.000Z",
+  "status": "finished",
+  "league": {
+   "id": "BL1",
+   "name": "Bundesliga",
+   "country": "Germany"
+  },
+  "home": {
+   "id": "10",
+   "name": "VfB Stuttgart",
+   "short": "VFB"
+  },
+  "away": {
+   "id": "28",
+   "name": "1. FC Union Berlin",
+   "short": "UNB"
+  }
+ },
+ {
+  "id": "565890",
+  "kickoffUtc": "2026-12-12T14:30:00.000Z",
+  "status": "finished",
+  "league": {
+   "id": "BL1",
+   "name": "Bundesliga",
+   "country": "Germany"
+  },
+  "home": {
+   "id": "1",
+   "name": "1. FC Köln",
+   "short": "KOE"
+  },
+  "away": {
+   "id": "721",
+   "name": "RB Leipzig",
+   "short": "RBL"
+  }
+ },
+ {
+  "id": "560691",
+  "kickoffUtc": "2026-12-12T15:00:00.000Z",
+  "status": "finished",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "63",
+   "name": "Fulham FC",
+   "short": "FUL"
+  },
+  "away": {
+   "id": "402",
+   "name": "Brentford FC",
+   "short": "BRE"
+  }
+ },
+ {
   "id": "560686",
   "kickoffUtc": "2026-12-12T15:00:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "PL",
    "name": "Premier League",
@@ -142,7 +162,7 @@
  {
   "id": "560690",
   "kickoffUtc": "2026-12-12T15:00:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "PL",
    "name": "Premier League",
@@ -160,29 +180,9 @@
   }
  },
  {
-  "id": "560691",
-  "kickoffUtc": "2026-12-12T15:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "PL",
-   "name": "Premier League",
-   "country": "England"
-  },
-  "home": {
-   "id": "63",
-   "name": "Fulham FC",
-   "short": "FUL"
-  },
-  "away": {
-   "id": "402",
-   "name": "Brentford FC",
-   "short": "BRE"
-  }
- },
- {
   "id": "564784",
   "kickoffUtc": "2026-12-12T15:15:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "PD",
    "name": "Primera Division",
@@ -202,7 +202,7 @@
  {
   "id": "559596",
   "kickoffUtc": "2026-12-12T16:15:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "FL1",
    "name": "Ligue 1",
@@ -222,7 +222,7 @@
  {
   "id": "558492",
   "kickoffUtc": "2026-12-12T17:00:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "SA",
    "name": "Serie A",
@@ -240,29 +240,9 @@
   }
  },
  {
-  "id": "564779",
-  "kickoffUtc": "2026-12-12T17:30:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "PD",
-   "name": "Primera Division",
-   "country": "Spain"
-  },
-  "home": {
-   "id": "84",
-   "name": "Málaga CF",
-   "short": "MAL"
-  },
-  "away": {
-   "id": "81",
-   "name": "FC Barcelona",
-   "short": "FCB"
-  }
- },
- {
   "id": "560689",
   "kickoffUtc": "2026-12-12T17:30:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "PL",
    "name": "Premier League",
@@ -282,7 +262,7 @@
  {
   "id": "565892",
   "kickoffUtc": "2026-12-12T17:30:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "BL1",
    "name": "Bundesliga",
@@ -300,9 +280,49 @@
   }
  },
  {
+  "id": "564779",
+  "kickoffUtc": "2026-12-12T17:30:00.000Z",
+  "status": "finished",
+  "league": {
+   "id": "PD",
+   "name": "Primera Division",
+   "country": "Spain"
+  },
+  "home": {
+   "id": "84",
+   "name": "Málaga CF",
+   "short": "MAL"
+  },
+  "away": {
+   "id": "81",
+   "name": "FC Barcelona",
+   "short": "FCB"
+  }
+ },
+ {
+  "id": "559598",
+  "kickoffUtc": "2026-12-12T19:45:00.000Z",
+  "status": "live",
+  "league": {
+   "id": "FL1",
+   "name": "Ligue 1",
+   "country": "France"
+  },
+  "home": {
+   "id": "512",
+   "name": "Stade Brestois 29",
+   "short": "BRE"
+  },
+  "away": {
+   "id": "531",
+   "name": "ES Troyes AC",
+   "short": "ETR"
+  }
+ },
+ {
   "id": "559599",
   "kickoffUtc": "2026-12-12T19:45:00.000Z",
-  "status": "scheduled",
+  "status": "live",
   "league": {
    "id": "FL1",
    "name": "Ligue 1",
@@ -322,7 +342,7 @@
  {
   "id": "559595",
   "kickoffUtc": "2026-12-12T19:45:00.000Z",
-  "status": "scheduled",
+  "status": "live",
   "league": {
    "id": "FL1",
    "name": "Ligue 1",
@@ -342,7 +362,7 @@
  {
   "id": "559597",
   "kickoffUtc": "2026-12-12T19:45:00.000Z",
-  "status": "scheduled",
+  "status": "live",
   "league": {
    "id": "FL1",
    "name": "Ligue 1",
@@ -362,7 +382,7 @@
  {
   "id": "558490",
   "kickoffUtc": "2026-12-12T19:45:00.000Z",
-  "status": "scheduled",
+  "status": "live",
   "league": {
    "id": "SA",
    "name": "Serie A",
@@ -380,29 +400,9 @@
   }
  },
  {
-  "id": "559598",
-  "kickoffUtc": "2026-12-12T19:45:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "FL1",
-   "name": "Ligue 1",
-   "country": "France"
-  },
-  "home": {
-   "id": "512",
-   "name": "Stade Brestois 29",
-   "short": "BRE"
-  },
-  "away": {
-   "id": "531",
-   "name": "ES Troyes AC",
-   "short": "ETR"
-  }
- },
- {
   "id": "564785",
   "kickoffUtc": "2026-12-12T20:00:00.000Z",
-  "status": "scheduled",
+  "status": "live",
   "league": {
    "id": "PD",
    "name": "Primera Division",
