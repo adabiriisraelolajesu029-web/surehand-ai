@@ -1,0 +1,383 @@
+{
+ "fixtureId": "564786",
+ "kickoffUtc": "2026-12-13T17:30:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "564786",
+   "kickoffUtc": "2026-12-13T17:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PD",
+    "name": "Primera Division",
+    "country": "Spain"
+   },
+   "home": {
+    "id": "92",
+    "name": "Real Sociedad de Fútbol",
+    "short": "RSO"
+   },
+   "away": {
+    "id": "82",
+    "name": "Getafe CF",
+    "short": "GET"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.618421052631579,
+   "awayGoals": 1.4342105263157894
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Villarreal CF",
+     "venue": "A",
+     "gf": 1,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Real Madrid CF",
+     "venue": "H",
+     "gf": 0,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Sevilla FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Real Racing Club de Santander",
+     "venue": "A",
+     "gf": 2,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Rayo Vallecano de Madrid",
+     "venue": "H",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Valencia CF",
+     "venue": "H",
+     "gf": 0,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "RCD Espanyol de Barcelona",
+     "venue": "A",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "Club Atlético de Madrid",
+     "venue": "H",
+     "gf": 0,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Villarreal CF",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Sevilla FC",
+     "venue": "H",
+     "gf": 3,
+     "ga": 1,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 16,
+     "w": 7,
+     "d": 1,
+     "l": 8,
+     "gf": 26,
+     "ga": 34
+    },
+    "home": {
+     "p": 8,
+     "w": 4,
+     "d": 1,
+     "l": 3,
+     "gf": 10,
+     "ga": 15
+    },
+    "away": {
+     "p": 8,
+     "w": 3,
+     "d": 0,
+     "l": 5,
+     "gf": 16,
+     "ga": 19
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 15,
+     "w": 3,
+     "d": 4,
+     "l": 8,
+     "gf": 8,
+     "ga": 24
+    },
+    "home": {
+     "p": 8,
+     "w": 3,
+     "d": 3,
+     "l": 2,
+     "gf": 8,
+     "ga": 10
+    },
+    "away": {
+     "p": 7,
+     "w": 0,
+     "d": 1,
+     "l": 6,
+     "gf": 0,
+     "ga": 14
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-04-22",
+    "homeId": "92",
+    "awayId": "82",
+    "home": "Real Sociedad de Fútbol",
+    "away": "Getafe CF",
+    "hg": 0,
+    "ag": 1
+   },
+   {
+    "date": "2026-01-09",
+    "homeId": "82",
+    "awayId": "92",
+    "home": "Getafe CF",
+    "away": "Real Sociedad de Fútbol",
+    "hg": 1,
+    "ag": 2
+   },
+   {
+    "date": "2025-01-26",
+    "homeId": "92",
+    "awayId": "82",
+    "home": "Real Sociedad de Fútbol",
+    "away": "Getafe CF",
+    "hg": 0,
+    "ag": 3
+   },
+   {
+    "date": "2024-09-01",
+    "homeId": "82",
+    "awayId": "92",
+    "home": "Getafe CF",
+    "away": "Real Sociedad de Fútbol",
+    "hg": 0,
+    "ag": 0
+   },
+   {
+    "date": "2024-04-21",
+    "homeId": "82",
+    "awayId": "92",
+    "home": "Getafe CF",
+    "away": "Real Sociedad de Fútbol",
+    "hg": 1,
+    "ag": 1
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "82516",
+    "name": "Luka Sučić",
+    "team": "Real Sociedad de Fútbol",
+    "pos": "Midfield",
+    "apps": 16,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "182319",
+    "name": "Orri Oskarsson",
+    "team": "Real Sociedad de Fútbol",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "3259",
+    "name": "Gonçalo Guedes",
+    "team": "Real Sociedad de Fútbol",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "180137",
+    "name": "Mikel Oyarzabal",
+    "team": "Real Sociedad de Fútbol",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "152458",
+    "name": "Martin Satriano",
+    "team": "Getafe CF",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "33132",
+    "name": "Enes Ünal",
+    "team": "Getafe CF",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.729,
+   "draw": 0.219,
+   "awayWin": 0.052,
+   "pick": "H",
+   "confidence": 0.729,
+   "reasoning": "Poisson model: expected goals Real Sociedad de Fútbol 1.64 vs Getafe CF 0.25, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Real Sociedad de Fútbol at home: 4W-1D-3L, 10 scored and 15 conceded in 8 games.",
+    "Getafe CF away: 0W-1D-6L, 0 scored and 14 conceded in 7 games.",
+    "League averages this season: home teams 1.62 goals per game, away teams 1.43.",
+    "Recent league form (newest first): Real Sociedad de Fútbol LLLLW, Getafe CF LDLLW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Real Sociedad de Fútbol has 8 home games and Getafe CF 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "82516",
+    "name": "Luka Sučić",
+    "team": "Real Sociedad de Fútbol",
+    "probability": 0.316,
+    "confidence": 0.253,
+    "reasoning": "6 of Real Sociedad de Fútbol's 26 league goals this season (23%), applied to the 1.64 goals the model expects from them here.",
+    "evidence": [
+     "Luka Sučić: 6 league goals in 16 appearances this season.",
+     "Real Sociedad de Fútbol have scored 26 league goals in 16 games; the model expects 1.64 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "182319",
+    "name": "Orri Oskarsson",
+    "team": "Real Sociedad de Fútbol",
+    "probability": 0.223,
+    "confidence": 0.179,
+    "reasoning": "4 of Real Sociedad de Fútbol's 26 league goals this season (15%), applied to the 1.64 goals the model expects from them here.",
+    "evidence": [
+     "Orri Oskarsson: 4 league goals in 14 appearances this season.",
+     "Real Sociedad de Fútbol have scored 26 league goals in 16 games; the model expects 1.64 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "3259",
+    "name": "Gonçalo Guedes",
+    "team": "Real Sociedad de Fútbol",
+    "probability": 0.173,
+    "confidence": 0.138,
+    "reasoning": "3 of Real Sociedad de Fútbol's 26 league goals this season (12%), applied to the 1.64 goals the model expects from them here.",
+    "evidence": [
+     "Gonçalo Guedes: 3 league goals in 15 appearances this season.",
+     "Real Sociedad de Fútbol have scored 26 league goals in 16 games; the model expects 1.64 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "1-0",
+    "probability": 0.247
+   },
+   "alternatives": [
+    {
+     "score": "2-0",
+     "probability": 0.203
+    },
+    {
+     "score": "0-0",
+     "probability": 0.151
+    },
+    {
+     "score": "3-0",
+     "probability": 0.111
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "1–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 1.64 (Real Sociedad de Fútbol) and 0.25 (Getafe CF).",
+    "Top scorelines: 1-0 (24.7%), 2-0 (20.3%), 0-0 (15.1%), 3-0 (11.1%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Real Sociedad de Fútbol has 8 home games and Getafe CF 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-12T12:24:44.231Z",
+ "lockedAt": "2026-12-12T12:25:14.219Z",
+ "result": null
+}

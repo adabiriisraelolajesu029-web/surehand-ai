@@ -1,0 +1,393 @@
+{
+ "fixtureId": "559600",
+ "kickoffUtc": "2026-12-13T16:15:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "559600",
+   "kickoffUtc": "2026-12-13T16:15:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "FL1",
+    "name": "Ligue 1",
+    "country": "France"
+   },
+   "home": {
+    "id": "529",
+    "name": "Stade Rennais FC 1901",
+    "short": "REN"
+   },
+   "away": {
+    "id": "548",
+    "name": "AS Monaco FC",
+    "short": "ASM"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.5897435897435896,
+   "awayGoals": 1.3675213675213675
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Stade Brestois 29",
+     "venue": "H",
+     "gf": 4,
+     "ga": 3,
+     "res": "W"
+    },
+    {
+     "opp": "Toulouse FC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "FC Lorient",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Lille OSC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "OGC Nice",
+     "venue": "A",
+     "gf": 2,
+     "ga": 5,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Angers SCO",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Olympique Lyonnais",
+     "venue": "A",
+     "gf": 3,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "AJ Auxerre",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Le Mans FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Paris FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 3,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 13,
+     "w": 6,
+     "d": 2,
+     "l": 5,
+     "gf": 28,
+     "ga": 28
+    },
+    "home": {
+     "p": 7,
+     "w": 5,
+     "d": 1,
+     "l": 1,
+     "gf": 18,
+     "ga": 10
+    },
+    "away": {
+     "p": 6,
+     "w": 1,
+     "d": 1,
+     "l": 4,
+     "gf": 10,
+     "ga": 18
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 13,
+     "w": 6,
+     "d": 5,
+     "l": 2,
+     "gf": 19,
+     "ga": 14
+    },
+    "home": {
+     "p": 6,
+     "w": 3,
+     "d": 3,
+     "l": 0,
+     "gf": 10,
+     "ga": 6
+    },
+    "away": {
+     "p": 7,
+     "w": 3,
+     "d": 2,
+     "l": 2,
+     "gf": 9,
+     "ga": 8
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-01-31",
+    "homeId": "548",
+    "awayId": "529",
+    "home": "AS Monaco FC",
+    "away": "Stade Rennais FC 1901",
+    "hg": 4,
+    "ag": 0
+   },
+   {
+    "date": "2025-11-22",
+    "homeId": "529",
+    "awayId": "548",
+    "home": "Stade Rennais FC 1901",
+    "away": "AS Monaco FC",
+    "hg": 4,
+    "ag": 1
+   },
+   {
+    "date": "2025-01-25",
+    "homeId": "548",
+    "awayId": "529",
+    "home": "AS Monaco FC",
+    "away": "Stade Rennais FC 1901",
+    "hg": 3,
+    "ag": 2
+   },
+   {
+    "date": "2024-10-05",
+    "homeId": "529",
+    "awayId": "548",
+    "home": "Stade Rennais FC 1901",
+    "away": "AS Monaco FC",
+    "hg": 1,
+    "ag": 2
+   },
+   {
+    "date": "2024-04-07",
+    "homeId": "548",
+    "awayId": "529",
+    "home": "AS Monaco FC",
+    "away": "Stade Rennais FC 1901",
+    "hg": 1,
+    "ag": 0
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "149850",
+    "name": "Esteban Lepaul",
+    "team": "Stade Rennais FC 1901",
+    "pos": "Offence",
+    "apps": 10,
+    "goals": 11,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "98299",
+    "name": "Boulaye Dia",
+    "team": "Stade Rennais FC 1901",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "10201",
+    "name": "Sebastian Szymański",
+    "team": "Stade Rennais FC 1901",
+    "pos": "Midfield",
+    "apps": 13,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "8706",
+    "name": "Adrien Thomasson",
+    "team": "Stade Rennais FC 1901",
+    "pos": "Midfield",
+    "apps": 12,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "244696",
+    "name": "Paris Brunner",
+    "team": "AS Monaco FC",
+    "pos": "Offence",
+    "apps": 9,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "170412",
+    "name": "Matthis Abline",
+    "team": "AS Monaco FC",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "204238",
+    "name": "Edan Diop",
+    "team": "AS Monaco FC",
+    "pos": "Midfield",
+    "apps": 10,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.434,
+   "draw": 0.227,
+   "awayWin": 0.34,
+   "pick": "H",
+   "confidence": 0.434,
+   "reasoning": "Poisson model: expected goals Stade Rennais FC 1901 1.79 vs AS Monaco FC 1.56, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Stade Rennais FC 1901 at home: 5W-1D-1L, 18 scored and 10 conceded in 7 games.",
+    "AS Monaco FC away: 3W-2D-2L, 9 scored and 8 conceded in 7 games.",
+    "League averages this season: home teams 1.59 goals per game, away teams 1.37.",
+    "Recent league form (newest first): Stade Rennais FC 1901 WLDLL, AS Monaco FC WWDDL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Stade Rennais FC 1901 has 7 home games and AS Monaco FC 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "149850",
+    "name": "Esteban Lepaul",
+    "team": "Stade Rennais FC 1901",
+    "probability": 0.505,
+    "confidence": 0.4,
+    "reasoning": "11 of Stade Rennais FC 1901's 28 league goals this season (39%), applied to the 1.79 goals the model expects from them here.",
+    "evidence": [
+     "Esteban Lepaul: 11 league goals in 10 appearances this season.",
+     "Stade Rennais FC 1901 have scored 28 league goals in 13 games; the model expects 1.79 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "98299",
+    "name": "Boulaye Dia",
+    "team": "Stade Rennais FC 1901",
+    "probability": 0.319,
+    "confidence": 0.255,
+    "reasoning": "6 of Stade Rennais FC 1901's 28 league goals this season (21%), applied to the 1.79 goals the model expects from them here.",
+    "evidence": [
+     "Boulaye Dia: 6 league goals in 11 appearances this season.",
+     "Stade Rennais FC 1901 have scored 28 league goals in 13 games; the model expects 1.79 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "244696",
+    "name": "Paris Brunner",
+    "team": "AS Monaco FC",
+    "probability": 0.281,
+    "confidence": 0.224,
+    "reasoning": "4 of AS Monaco FC's 19 league goals this season (21%), applied to the 1.56 goals the model expects from them here.",
+    "evidence": [
+     "Paris Brunner: 4 league goals in 9 appearances this season.",
+     "AS Monaco FC have scored 19 league goals in 13 games; the model expects 1.56 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "1-1",
+    "probability": 0.098
+   },
+   "alternatives": [
+    {
+     "score": "2-1",
+     "probability": 0.088
+    },
+    {
+     "score": "1-2",
+     "probability": 0.077
+    },
+    {
+     "score": "2-2",
+     "probability": 0.068
+    }
+   ],
+   "confidence": 0.245,
+   "reasoning": "1–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 1.79 (Stade Rennais FC 1901) and 1.56 (AS Monaco FC).",
+    "Top scorelines: 1-1 (9.8%), 2-1 (8.8%), 1-2 (7.7%), 2-2 (6.8%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Stade Rennais FC 1901 has 7 home games and AS Monaco FC 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-12T12:22:38.460Z",
+ "lockedAt": "2026-12-12T12:23:08.741Z",
+ "result": null
+}

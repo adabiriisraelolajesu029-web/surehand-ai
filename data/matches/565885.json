@@ -1,0 +1,393 @@
+{
+ "fixtureId": "565885",
+ "kickoffUtc": "2026-12-13T18:30:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "565885",
+   "kickoffUtc": "2026-12-13T18:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "BL1",
+    "name": "Bundesliga",
+    "country": "Germany"
+   },
+   "home": {
+    "id": "12",
+    "name": "SV Werder Bremen",
+    "short": "SVW"
+   },
+   "away": {
+    "id": "3",
+    "name": "Bayer 04 Leverkusen",
+    "short": "B04"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 2.073394495412844,
+   "awayGoals": 1.3577981651376148
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Eintracht Frankfurt",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Borussia Mönchengladbach",
+     "venue": "H",
+     "gf": 3,
+     "ga": 3,
+     "res": "D"
+    },
+    {
+     "opp": "Hamburger SV",
+     "venue": "H",
+     "gf": 4,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "VfB Stuttgart",
+     "venue": "A",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "TSG 1899 Hoffenheim",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Borussia Mönchengladbach",
+     "venue": "H",
+     "gf": 3,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Borussia Dortmund",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "SC Paderborn 07",
+     "venue": "H",
+     "gf": 4,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "1. FC Köln",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "VfB Stuttgart",
+     "venue": "H",
+     "gf": 2,
+     "ga": 4,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 12,
+     "w": 5,
+     "d": 4,
+     "l": 3,
+     "gf": 25,
+     "ga": 20
+    },
+    "home": {
+     "p": 6,
+     "w": 4,
+     "d": 2,
+     "l": 0,
+     "gf": 17,
+     "ga": 8
+    },
+    "away": {
+     "p": 6,
+     "w": 1,
+     "d": 2,
+     "l": 3,
+     "gf": 8,
+     "ga": 12
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 12,
+     "w": 8,
+     "d": 1,
+     "l": 3,
+     "gf": 29,
+     "ga": 19
+    },
+    "home": {
+     "p": 6,
+     "w": 5,
+     "d": 0,
+     "l": 1,
+     "gf": 17,
+     "ga": 6
+    },
+    "away": {
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 12,
+     "ga": 13
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-01-24",
+    "homeId": "3",
+    "awayId": "12",
+    "home": "Bayer 04 Leverkusen",
+    "away": "SV Werder Bremen",
+    "hg": 1,
+    "ag": 0
+   },
+   {
+    "date": "2025-08-30",
+    "homeId": "12",
+    "awayId": "3",
+    "home": "SV Werder Bremen",
+    "away": "Bayer 04 Leverkusen",
+    "hg": 3,
+    "ag": 3
+   },
+   {
+    "date": "2025-03-08",
+    "homeId": "3",
+    "awayId": "12",
+    "home": "Bayer 04 Leverkusen",
+    "away": "SV Werder Bremen",
+    "hg": 0,
+    "ag": 2
+   },
+   {
+    "date": "2024-10-26",
+    "homeId": "12",
+    "awayId": "3",
+    "home": "SV Werder Bremen",
+    "away": "Bayer 04 Leverkusen",
+    "hg": 2,
+    "ag": 2
+   },
+   {
+    "date": "2024-04-14",
+    "homeId": "3",
+    "awayId": "12",
+    "home": "Bayer 04 Leverkusen",
+    "away": "SV Werder Bremen",
+    "hg": 5,
+    "ag": 0
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "304",
+    "name": "Niclas Füllkrug",
+    "team": "SV Werder Bremen",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 11,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "150733",
+    "name": "Eren Dinkci",
+    "team": "SV Werder Bremen",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "61630",
+    "name": "Marco Grüll",
+    "team": "SV Werder Bremen",
+    "pos": "Offence",
+    "apps": 10,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "1826",
+    "name": "Patrik Schick",
+    "team": "Bayer 04 Leverkusen",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 13,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "154228",
+    "name": "Nicolás Ezequiel Fernández",
+    "team": "Bayer 04 Leverkusen",
+    "pos": "Defence",
+    "apps": 12,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "202532",
+    "name": "Ibrahim Maza",
+    "team": "Bayer 04 Leverkusen",
+    "pos": "Midfield",
+    "apps": 12,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "274045",
+    "name": "Christian Kofane",
+    "team": "Bayer 04 Leverkusen",
+    "pos": "Offence",
+    "apps": 7,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.546,
+   "draw": 0.181,
+   "awayWin": 0.273,
+   "pick": "H",
+   "confidence": 0.546,
+   "reasoning": "Poisson model: expected goals SV Werder Bremen 2.70 vs Bayer 04 Leverkusen 1.92, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "SV Werder Bremen at home: 4W-2D-0L, 17 scored and 8 conceded in 6 games.",
+    "Bayer 04 Leverkusen away: 3W-1D-2L, 12 scored and 13 conceded in 6 games.",
+    "League averages this season: home teams 2.07 goals per game, away teams 1.36.",
+    "Recent league form (newest first): SV Werder Bremen LDWLW, Bayer 04 Leverkusen WWWWL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: SV Werder Bremen has 6 home games and Bayer 04 Leverkusen 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "304",
+    "name": "Niclas Füllkrug",
+    "team": "SV Werder Bremen",
+    "probability": 0.695,
+    "confidence": 0.4,
+    "reasoning": "11 of SV Werder Bremen's 25 league goals this season (44%), applied to the 2.70 goals the model expects from them here.",
+    "evidence": [
+     "Niclas Füllkrug: 11 league goals in 12 appearances this season.",
+     "SV Werder Bremen have scored 25 league goals in 12 games; the model expects 2.70 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "1826",
+    "name": "Patrik Schick",
+    "team": "Bayer 04 Leverkusen",
+    "probability": 0.577,
+    "confidence": 0.4,
+    "reasoning": "13 of Bayer 04 Leverkusen's 29 league goals this season (45%), applied to the 1.92 goals the model expects from them here.",
+    "evidence": [
+     "Patrik Schick: 13 league goals in 12 appearances this season.",
+     "Bayer 04 Leverkusen have scored 29 league goals in 12 games; the model expects 1.92 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "150733",
+    "name": "Eren Dinkci",
+    "team": "SV Werder Bremen",
+    "probability": 0.35,
+    "confidence": 0.28,
+    "reasoning": "4 of SV Werder Bremen's 25 league goals this season (16%), applied to the 2.70 goals the model expects from them here.",
+    "evidence": [
+     "Eren Dinkci: 4 league goals in 12 appearances this season.",
+     "SV Werder Bremen have scored 25 league goals in 12 games; the model expects 2.70 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "2-1",
+    "probability": 0.069
+   },
+   "alternatives": [
+    {
+     "score": "2-2",
+     "probability": 0.066
+    },
+    {
+     "score": "3-1",
+     "probability": 0.062
+    },
+    {
+     "score": "3-2",
+     "probability": 0.06
+    }
+   ],
+   "confidence": 0.173,
+   "reasoning": "2–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 2.70 (SV Werder Bremen) and 1.92 (Bayer 04 Leverkusen).",
+    "Top scorelines: 2-1 (6.9%), 2-2 (6.6%), 3-1 (6.2%), 3-2 (6.0%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: SV Werder Bremen has 6 home games and Bayer 04 Leverkusen 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-12T12:25:14.219Z",
+ "lockedAt": "2026-12-12T12:25:31.229Z",
+ "result": null
+}

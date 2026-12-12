@@ -1,0 +1,394 @@
+{
+ "fixtureId": "558489",
+ "kickoffUtc": "2026-12-13T19:45:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "558489",
+   "kickoffUtc": "2026-12-13T19:45:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "SA",
+    "name": "Serie A",
+    "country": "Italy"
+   },
+   "home": {
+    "id": "113",
+    "name": "SSC Napoli",
+    "short": "NAP"
+   },
+   "away": {
+    "id": "98",
+    "name": "AC Milan",
+    "short": "MIL"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.7,
+   "awayGoals": 1.3928571428571428
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "US Lecce",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "US Sassuolo Calcio",
+     "venue": "A",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "Torino FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "SS Lazio",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Juventus FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Parma Calcio 1913",
+     "venue": "H",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Cagliari Calcio",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Frosinone Calcio",
+     "venue": "H",
+     "gf": 5,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Genoa CFC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "FC Internazionale Milano",
+     "venue": "H",
+     "gf": 3,
+     "ga": 1,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 14,
+     "w": 5,
+     "d": 4,
+     "l": 5,
+     "gf": 19,
+     "ga": 15
+    },
+    "home": {
+     "p": 7,
+     "w": 3,
+     "d": 2,
+     "l": 2,
+     "gf": 10,
+     "ga": 7
+    },
+    "away": {
+     "p": 7,
+     "w": 2,
+     "d": 2,
+     "l": 3,
+     "gf": 9,
+     "ga": 8
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 14,
+     "w": 10,
+     "d": 3,
+     "l": 1,
+     "gf": 30,
+     "ga": 14
+    },
+    "home": {
+     "p": 7,
+     "w": 6,
+     "d": 0,
+     "l": 1,
+     "gf": 19,
+     "ga": 8
+    },
+    "away": {
+     "p": 7,
+     "w": 4,
+     "d": 3,
+     "l": 0,
+     "gf": 11,
+     "ga": 6
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-04-06",
+    "homeId": "113",
+    "awayId": "98",
+    "home": "SSC Napoli",
+    "away": "AC Milan",
+    "hg": 1,
+    "ag": 0
+   },
+   {
+    "date": "2025-09-28",
+    "homeId": "98",
+    "awayId": "113",
+    "home": "AC Milan",
+    "away": "SSC Napoli",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "date": "2025-03-30",
+    "homeId": "113",
+    "awayId": "98",
+    "home": "SSC Napoli",
+    "away": "AC Milan",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "date": "2024-10-29",
+    "homeId": "98",
+    "awayId": "113",
+    "home": "AC Milan",
+    "away": "SSC Napoli",
+    "hg": 0,
+    "ag": 2
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "3654",
+    "name": "Kevin De Bruyne",
+    "team": "SSC Napoli",
+    "pos": "Midfield",
+    "apps": 12,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "152770",
+    "name": "Rasmus Højlund",
+    "team": "SSC Napoli",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "7905",
+    "name": "Scott McTominay",
+    "team": "SSC Napoli",
+    "pos": "Midfield",
+    "apps": 11,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "192142",
+    "name": "Alphadjo Cisse",
+    "team": "AC Milan",
+    "pos": "Midfield",
+    "apps": 14,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "3368",
+    "name": "Adrien Rabiot",
+    "team": "AC Milan",
+    "pos": "Midfield",
+    "apps": 12,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "145",
+    "name": "Christian Pulisic",
+    "team": "AC Milan",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "182192",
+    "name": "Diego Moreira",
+    "team": "AC Milan",
+    "pos": "Midfield",
+    "apps": 12,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "101431",
+    "name": "Gonçalo Ramos",
+    "team": "AC Milan",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.247,
+   "draw": 0.299,
+   "awayWin": 0.454,
+   "pick": "A",
+   "confidence": 0.454,
+   "reasoning": "Poisson model: expected goals SSC Napoli 0.81 vs AC Milan 1.21, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "SSC Napoli at home: 3W-2D-2L, 10 scored and 7 conceded in 7 games.",
+    "AC Milan away: 4W-3D-0L, 11 scored and 6 conceded in 7 games.",
+    "League averages this season: home teams 1.70 goals per game, away teams 1.39.",
+    "Recent league form (newest first): SSC Napoli LDWDL, AC Milan WWWWW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: SSC Napoli has 7 home games and AC Milan 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "192142",
+    "name": "Alphadjo Cisse",
+    "team": "AC Milan",
+    "probability": 0.214,
+    "confidence": 0.171,
+    "reasoning": "6 of AC Milan's 30 league goals this season (20%), applied to the 1.21 goals the model expects from them here.",
+    "evidence": [
+     "Alphadjo Cisse: 6 league goals in 14 appearances this season.",
+     "AC Milan have scored 30 league goals in 14 games; the model expects 1.21 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "3368",
+    "name": "Adrien Rabiot",
+    "team": "AC Milan",
+    "probability": 0.214,
+    "confidence": 0.171,
+    "reasoning": "6 of AC Milan's 30 league goals this season (20%), applied to the 1.21 goals the model expects from them here.",
+    "evidence": [
+     "Adrien Rabiot: 6 league goals in 12 appearances this season.",
+     "AC Milan have scored 30 league goals in 14 games; the model expects 1.21 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "145",
+    "name": "Christian Pulisic",
+    "team": "AC Milan",
+    "probability": 0.182,
+    "confidence": 0.146,
+    "reasoning": "5 of AC Milan's 30 league goals this season (17%), applied to the 1.21 goals the model expects from them here.",
+    "evidence": [
+     "Christian Pulisic: 5 league goals in 14 appearances this season.",
+     "AC Milan have scored 30 league goals in 14 games; the model expects 1.21 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "0-1",
+    "probability": 0.161
+   },
+   "alternatives": [
+    {
+     "score": "0-0",
+     "probability": 0.134
+    },
+    {
+     "score": "1-1",
+     "probability": 0.13
+    },
+    {
+     "score": "1-0",
+     "probability": 0.108
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "0–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 0.81 (SSC Napoli) and 1.21 (AC Milan).",
+    "Top scorelines: 0-1 (16.1%), 0-0 (13.4%), 1-1 (13.0%), 1-0 (10.8%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: SSC Napoli has 7 home games and AC Milan 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-12T12:25:49.867Z",
+ "lockedAt": "2026-12-12T12:26:08.485Z",
+ "result": null
+}

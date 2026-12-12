@@ -1,0 +1,393 @@
+{
+ "fixtureId": "560683",
+ "kickoffUtc": "2026-12-13T19:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "560683",
+   "kickoffUtc": "2026-12-13T19:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "354",
+    "name": "Crystal Palace FC",
+    "short": "CRY"
+   },
+   "away": {
+    "id": "66",
+    "name": "Manchester United FC",
+    "short": "MUN"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.5571428571428572,
+   "awayGoals": 1.1928571428571428
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Aston Villa FC",
+     "venue": "A",
+     "gf": 3,
+     "ga": 3,
+     "res": "D"
+    },
+    {
+     "opp": "Chelsea FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Hull City AFC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Coventry City FC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Liverpool FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 3,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Coventry City FC",
+     "venue": "H",
+     "gf": 3,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Newcastle United FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Brentford FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Liverpool FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Aston Villa FC",
+     "venue": "H",
+     "gf": 4,
+     "ga": 4,
+     "res": "D"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 14,
+     "w": 2,
+     "d": 2,
+     "l": 10,
+     "gf": 18,
+     "ga": 35
+    },
+    "home": {
+     "p": 6,
+     "w": 1,
+     "d": 0,
+     "l": 5,
+     "gf": 9,
+     "ga": 16
+    },
+    "away": {
+     "p": 8,
+     "w": 1,
+     "d": 2,
+     "l": 5,
+     "gf": 9,
+     "ga": 19
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 14,
+     "w": 2,
+     "d": 5,
+     "l": 7,
+     "gf": 18,
+     "ga": 30
+    },
+    "home": {
+     "p": 7,
+     "w": 2,
+     "d": 2,
+     "l": 3,
+     "gf": 13,
+     "ga": 16
+    },
+    "away": {
+     "p": 7,
+     "w": 0,
+     "d": 3,
+     "l": 4,
+     "gf": 5,
+     "ga": 14
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-03-01",
+    "homeId": "66",
+    "awayId": "354",
+    "home": "Manchester United FC",
+    "away": "Crystal Palace FC",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "date": "2025-11-30",
+    "homeId": "354",
+    "awayId": "66",
+    "home": "Crystal Palace FC",
+    "away": "Manchester United FC",
+    "hg": 1,
+    "ag": 2
+   },
+   {
+    "date": "2025-02-02",
+    "homeId": "66",
+    "awayId": "354",
+    "home": "Manchester United FC",
+    "away": "Crystal Palace FC",
+    "hg": 0,
+    "ag": 2
+   },
+   {
+    "date": "2024-09-21",
+    "homeId": "354",
+    "awayId": "66",
+    "home": "Crystal Palace FC",
+    "away": "Manchester United FC",
+    "hg": 0,
+    "ag": 0
+   },
+   {
+    "date": "2024-05-06",
+    "homeId": "354",
+    "awayId": "66",
+    "home": "Crystal Palace FC",
+    "away": "Manchester United FC",
+    "hg": 4,
+    "ag": 0
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "213269",
+    "name": "Jørgen Strand Larsen",
+    "team": "Crystal Palace FC",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "152505",
+    "name": "Yeremi Pino",
+    "team": "Crystal Palace FC",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "641",
+    "name": "Jean-Philippe Mateta",
+    "team": "Crystal Palace FC",
+    "pos": "Offence",
+    "apps": 6,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "137068",
+    "name": "Tyrick Mitchell",
+    "team": "Crystal Palace FC",
+    "pos": "Defence",
+    "apps": 13,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "3257",
+    "name": "Bruno Fernandes",
+    "team": "Manchester United FC",
+    "pos": "Midfield",
+    "apps": 14,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "8626",
+    "name": "Bryan Mbeumo",
+    "team": "Manchester United FC",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "30842",
+    "name": "Matheus Cunha",
+    "team": "Manchester United FC",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.448,
+   "draw": 0.21,
+   "awayWin": 0.341,
+   "pick": "H",
+   "confidence": 0.448,
+   "reasoning": "Poisson model: expected goals Crystal Palace FC 2.05 vs Manchester United FC 1.78, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Crystal Palace FC at home: 1W-0D-5L, 9 scored and 16 conceded in 6 games.",
+    "Manchester United FC away: 0W-3D-4L, 5 scored and 14 conceded in 7 games.",
+    "League averages this season: home teams 1.56 goals per game, away teams 1.19.",
+    "Recent league form (newest first): Crystal Palace FC DLLLL, Manchester United FC WLLLD (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Crystal Palace FC has 6 home games and Manchester United FC 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "3257",
+    "name": "Bruno Fernandes",
+    "team": "Manchester United FC",
+    "probability": 0.39,
+    "confidence": 0.312,
+    "reasoning": "5 of Manchester United FC's 18 league goals this season (28%), applied to the 1.78 goals the model expects from them here.",
+    "evidence": [
+     "Bruno Fernandes: 5 league goals in 14 appearances this season.",
+     "Manchester United FC have scored 18 league goals in 14 games; the model expects 1.78 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "8626",
+    "name": "Bryan Mbeumo",
+    "team": "Manchester United FC",
+    "probability": 0.327,
+    "confidence": 0.261,
+    "reasoning": "4 of Manchester United FC's 18 league goals this season (22%), applied to the 1.78 goals the model expects from them here.",
+    "evidence": [
+     "Bryan Mbeumo: 4 league goals in 14 appearances this season.",
+     "Manchester United FC have scored 18 league goals in 14 games; the model expects 1.78 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "213269",
+    "name": "Jørgen Strand Larsen",
+    "team": "Crystal Palace FC",
+    "probability": 0.29,
+    "confidence": 0.232,
+    "reasoning": "3 of Crystal Palace FC's 18 league goals this season (17%), applied to the 2.05 goals the model expects from them here.",
+    "evidence": [
+     "Jørgen Strand Larsen: 3 league goals in 12 appearances this season.",
+     "Crystal Palace FC have scored 18 league goals in 14 games; the model expects 2.05 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "2-1",
+    "probability": 0.081
+   },
+   "alternatives": [
+    {
+     "score": "1-1",
+     "probability": 0.079
+    },
+    {
+     "score": "2-2",
+     "probability": 0.072
+    },
+    {
+     "score": "1-2",
+     "probability": 0.07
+    }
+   ],
+   "confidence": 0.203,
+   "reasoning": "2–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 2.05 (Crystal Palace FC) and 1.78 (Manchester United FC).",
+    "Top scorelines: 2-1 (8.1%), 1-1 (7.9%), 2-2 (7.2%), 1-2 (7.0%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Crystal Palace FC has 6 home games and Manchester United FC 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-12T12:25:31.229Z",
+ "lockedAt": "2026-12-12T12:25:49.867Z",
+ "result": null
+}

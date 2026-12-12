@@ -1,0 +1,393 @@
+{
+ "fixtureId": "564780",
+ "kickoffUtc": "2026-12-13T20:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "564780",
+   "kickoffUtc": "2026-12-13T20:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PD",
+    "name": "Primera Division",
+    "country": "Spain"
+   },
+   "home": {
+    "id": "86",
+    "name": "Real Madrid CF",
+    "short": "RMA"
+   },
+   "away": {
+    "id": "79",
+    "name": "CA Osasuna",
+    "short": "OSA"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.618421052631579,
+   "awayGoals": 1.4342105263157894
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Athletic Club",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Real Sociedad de Fútbol",
+     "venue": "A",
+     "gf": 4,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Deportivo Alavés",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "RC Celta de Vigo",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Valencia CF",
+     "venue": "A",
+     "gf": 3,
+     "ga": 0,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Elche CF",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Valencia CF",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Málaga CF",
+     "venue": "H",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Athletic Club",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "RC Deportivo La Coruña",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 16,
+     "w": 12,
+     "d": 1,
+     "l": 3,
+     "gf": 39,
+     "ga": 14
+    },
+    "home": {
+     "p": 7,
+     "w": 6,
+     "d": 0,
+     "l": 1,
+     "gf": 20,
+     "ga": 6
+    },
+    "away": {
+     "p": 9,
+     "w": 6,
+     "d": 1,
+     "l": 2,
+     "gf": 19,
+     "ga": 8
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 15,
+     "w": 5,
+     "d": 4,
+     "l": 6,
+     "gf": 16,
+     "ga": 24
+    },
+    "home": {
+     "p": 8,
+     "w": 4,
+     "d": 3,
+     "l": 1,
+     "gf": 8,
+     "ga": 4
+    },
+    "away": {
+     "p": 7,
+     "w": 1,
+     "d": 1,
+     "l": 5,
+     "gf": 8,
+     "ga": 20
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-02-21",
+    "homeId": "79",
+    "awayId": "86",
+    "home": "CA Osasuna",
+    "away": "Real Madrid CF",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "date": "2025-08-19",
+    "homeId": "86",
+    "awayId": "79",
+    "home": "Real Madrid CF",
+    "away": "CA Osasuna",
+    "hg": 1,
+    "ag": 0
+   },
+   {
+    "date": "2025-02-15",
+    "homeId": "79",
+    "awayId": "86",
+    "home": "CA Osasuna",
+    "away": "Real Madrid CF",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "date": "2024-11-09",
+    "homeId": "86",
+    "awayId": "79",
+    "home": "Real Madrid CF",
+    "away": "CA Osasuna",
+    "hg": 4,
+    "ag": 0
+   },
+   {
+    "date": "2024-03-16",
+    "homeId": "79",
+    "awayId": "86",
+    "home": "CA Osasuna",
+    "away": "Real Madrid CF",
+    "hg": 2,
+    "ag": 4
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "3374",
+    "name": "Kylian Mbappé",
+    "team": "Real Madrid CF",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 14,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "125010",
+    "name": "Jude Bellingham",
+    "team": "Real Madrid CF",
+    "pos": "Midfield",
+    "apps": 15,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "169162",
+    "name": "Arda Guler",
+    "team": "Real Madrid CF",
+    "pos": "Midfield",
+    "apps": 16,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "247061",
+    "name": "Carlos Espí",
+    "team": "Real Madrid CF",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "277484",
+    "name": "Yan Diomandé",
+    "team": "Real Madrid CF",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "1556",
+    "name": "Vinicius Junior",
+    "team": "Real Madrid CF",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "2237",
+    "name": "Ante Budimir",
+    "team": "CA Osasuna",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 10,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.841,
+   "draw": 0.107,
+   "awayWin": 0.051,
+   "pick": "H",
+   "confidence": 0.8,
+   "reasoning": "Poisson model: expected goals Real Madrid CF 3.00 vs CA Osasuna 0.64, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Real Madrid CF at home: 6W-0D-1L, 20 scored and 6 conceded in 7 games.",
+    "CA Osasuna away: 1W-1D-5L, 8 scored and 20 conceded in 7 games.",
+    "League averages this season: home teams 1.62 goals per game, away teams 1.43.",
+    "Recent league form (newest first): Real Madrid CF DWLWW, CA Osasuna WDWDL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Real Madrid CF has 7 home games and CA Osasuna 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "3374",
+    "name": "Kylian Mbappé",
+    "team": "Real Madrid CF",
+    "probability": 0.659,
+    "confidence": 0.4,
+    "reasoning": "14 of Real Madrid CF's 39 league goals this season (36%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Kylian Mbappé: 14 league goals in 16 appearances this season.",
+     "Real Madrid CF have scored 39 league goals in 16 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "125010",
+    "name": "Jude Bellingham",
+    "team": "Real Madrid CF",
+    "probability": 0.319,
+    "confidence": 0.255,
+    "reasoning": "5 of Real Madrid CF's 39 league goals this season (13%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Jude Bellingham: 5 league goals in 15 appearances this season.",
+     "Real Madrid CF have scored 39 league goals in 16 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "2237",
+    "name": "Ante Budimir",
+    "team": "CA Osasuna",
+    "probability": 0.275,
+    "confidence": 0.22,
+    "reasoning": "10 of CA Osasuna's 16 league goals this season (50%), applied to the 0.64 goals the model expects from them here.",
+    "evidence": [
+     "Ante Budimir: 10 league goals in 15 appearances this season.",
+     "CA Osasuna have scored 16 league goals in 15 games; the model expects 0.64 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "2-0",
+    "probability": 0.118
+   },
+   "alternatives": [
+    {
+     "score": "3-0",
+     "probability": 0.118
+    },
+    {
+     "score": "4-0",
+     "probability": 0.089
+    },
+    {
+     "score": "1-0",
+     "probability": 0.079
+    }
+   ],
+   "confidence": 0.296,
+   "reasoning": "2–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 3.00 (Real Madrid CF) and 0.64 (CA Osasuna).",
+    "Top scorelines: 2-0 (11.8%), 3-0 (11.8%), 4-0 (8.9%), 1-0 (7.9%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Real Madrid CF has 7 home games and CA Osasuna 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-12T12:26:27.129Z",
+ "lockedAt": "2026-12-12T12:26:45.626Z",
+ "result": null
+}
