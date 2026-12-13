@@ -1,0 +1,373 @@
+{
+ "fixtureId": "558496",
+ "kickoffUtc": "2026-12-14T19:45:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "558496",
+   "kickoffUtc": "2026-12-14T19:45:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "SA",
+    "name": "Serie A",
+    "country": "Italy"
+   },
+   "home": {
+    "id": "109",
+    "name": "Juventus FC",
+    "short": "JUV"
+   },
+   "away": {
+    "id": "5911",
+    "name": "AC Monza",
+    "short": "MON"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.6805555555555556,
+   "awayGoals": 1.3888888888888888
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Udinese Calcio",
+     "venue": "H",
+     "gf": 4,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Como 1907",
+     "venue": "A",
+     "gf": 0,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Venezia FC",
+     "venue": "H",
+     "gf": 4,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "ACF Fiorentina",
+     "venue": "A",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "SSC Napoli",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Como 1907",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "AS Roma",
+     "venue": "A",
+     "gf": 0,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "ACF Fiorentina",
+     "venue": "H",
+     "gf": 3,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Atalanta BC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "Bologna FC 1909",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 14,
+     "w": 7,
+     "d": 3,
+     "l": 4,
+     "gf": 23,
+     "ga": 15
+    },
+    "home": {
+     "p": 7,
+     "w": 5,
+     "d": 1,
+     "l": 1,
+     "gf": 15,
+     "ga": 4
+    },
+    "away": {
+     "p": 7,
+     "w": 2,
+     "d": 2,
+     "l": 3,
+     "gf": 8,
+     "ga": 11
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 14,
+     "w": 4,
+     "d": 1,
+     "l": 9,
+     "gf": 22,
+     "ga": 29
+    },
+    "home": {
+     "p": 7,
+     "w": 4,
+     "d": 0,
+     "l": 3,
+     "gf": 14,
+     "ga": 9
+    },
+    "away": {
+     "p": 7,
+     "w": 0,
+     "d": 1,
+     "l": 6,
+     "gf": 8,
+     "ga": 20
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2025-04-27",
+    "homeId": "109",
+    "awayId": "5911",
+    "home": "Juventus FC",
+    "away": "AC Monza",
+    "hg": 2,
+    "ag": 0
+   },
+   {
+    "date": "2024-12-22",
+    "homeId": "5911",
+    "awayId": "109",
+    "home": "AC Monza",
+    "away": "Juventus FC",
+    "hg": 1,
+    "ag": 2
+   },
+   {
+    "date": "2024-05-25",
+    "homeId": "109",
+    "awayId": "5911",
+    "home": "Juventus FC",
+    "away": "AC Monza",
+    "hg": 2,
+    "ag": 0
+   },
+   {
+    "date": "2023-12-01",
+    "homeId": "5911",
+    "awayId": "109",
+    "home": "AC Monza",
+    "away": "Juventus FC",
+    "hg": 1,
+    "ag": 2
+   },
+   {
+    "date": "2023-01-29",
+    "homeId": "109",
+    "awayId": "5911",
+    "home": "Juventus FC",
+    "away": "AC Monza",
+    "hg": 0,
+    "ag": 2
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "1106",
+    "name": "Bremer",
+    "team": "Juventus FC",
+    "pos": "Defence",
+    "apps": 14,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "133547",
+    "name": "Nick Woltemade",
+    "team": "Juventus FC",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "7693",
+    "name": "Teun Koopmeiners",
+    "team": "Juventus FC",
+    "pos": "Midfield",
+    "apps": 14,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "252836",
+    "name": "Gustavo Varela",
+    "team": "AC Monza",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 12,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "265567",
+    "name": "Jay Robinson",
+    "team": "AC Monza",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.842,
+   "draw": 0.107,
+   "awayWin": 0.051,
+   "pick": "H",
+   "confidence": 0.8,
+   "reasoning": "Poisson model: expected goals Juventus FC 3.00 vs AC Monza 0.64, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Juventus FC at home: 5W-1D-1L, 15 scored and 4 conceded in 7 games.",
+    "AC Monza away: 0W-1D-6L, 8 scored and 20 conceded in 7 games.",
+    "League averages this season: home teams 1.68 goals per game, away teams 1.39.",
+    "Recent league form (newest first): Juventus FC WLWDW, AC Monza WLWLL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Juventus FC has 7 home games and AC Monza 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "1106",
+    "name": "Bremer",
+    "team": "Juventus FC",
+    "probability": 0.324,
+    "confidence": 0.259,
+    "reasoning": "3 of Juventus FC's 23 league goals this season (13%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Bremer: 3 league goals in 14 appearances this season.",
+     "Juventus FC have scored 23 league goals in 14 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "133547",
+    "name": "Nick Woltemade",
+    "team": "Juventus FC",
+    "probability": 0.324,
+    "confidence": 0.259,
+    "reasoning": "3 of Juventus FC's 23 league goals this season (13%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Nick Woltemade: 3 league goals in 12 appearances this season.",
+     "Juventus FC have scored 23 league goals in 14 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "252836",
+    "name": "Gustavo Varela",
+    "team": "AC Monza",
+    "probability": 0.274,
+    "confidence": 0.22,
+    "reasoning": "12 of AC Monza's 22 league goals this season (50%), applied to the 0.64 goals the model expects from them here.",
+    "evidence": [
+     "Gustavo Varela: 12 league goals in 13 appearances this season.",
+     "AC Monza have scored 22 league goals in 14 games; the model expects 0.64 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "2-0",
+    "probability": 0.118
+   },
+   "alternatives": [
+    {
+     "score": "3-0",
+     "probability": 0.118
+    },
+    {
+     "score": "4-0",
+     "probability": 0.089
+    },
+    {
+     "score": "1-0",
+     "probability": 0.079
+    }
+   ],
+   "confidence": 0.296,
+   "reasoning": "2–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 3.00 (Juventus FC) and 0.64 (AC Monza).",
+    "Top scorelines: 2-0 (11.8%), 3-0 (11.8%), 4-0 (8.9%), 1-0 (7.9%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Juventus FC has 7 home games and AC Monza 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-13T10:06:21.908Z",
+ "lockedAt": "2026-12-13T10:06:37.860Z",
+ "result": null
+}

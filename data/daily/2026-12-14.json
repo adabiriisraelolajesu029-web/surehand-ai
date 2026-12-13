@@ -1,0 +1,518 @@
+[
+ {
+  "fixture": {
+   "id": "558496",
+   "kickoffUtc": "2026-12-14T19:45:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "SA",
+    "name": "Serie A",
+    "country": "Italy"
+   },
+   "home": {
+    "id": "109",
+    "name": "Juventus FC",
+    "short": "JUV"
+   },
+   "away": {
+    "id": "5911",
+    "name": "AC Monza",
+    "short": "MON"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.842,
+    "draw": 0.107,
+    "awayWin": 0.051,
+    "pick": "H",
+    "confidence": 0.8,
+    "reasoning": "Poisson model: expected goals Juventus FC 3.00 vs AC Monza 0.64, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "Juventus FC at home: 5W-1D-1L, 15 scored and 4 conceded in 7 games.",
+     "AC Monza away: 0W-1D-6L, 8 scored and 20 conceded in 7 games.",
+     "League averages this season: home teams 1.68 goals per game, away teams 1.39.",
+     "Recent league form (newest first): Juventus FC WLWDW, AC Monza WLWLL (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Juventus FC has 7 home games and AC Monza 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "1106",
+     "name": "Bremer",
+     "team": "Juventus FC",
+     "probability": 0.324,
+     "confidence": 0.259,
+     "reasoning": "3 of Juventus FC's 23 league goals this season (13%), applied to the 3.00 goals the model expects from them here.",
+     "evidence": [
+      "Bremer: 3 league goals in 14 appearances this season.",
+      "Juventus FC have scored 23 league goals in 14 games; the model expects 3.00 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "133547",
+     "name": "Nick Woltemade",
+     "team": "Juventus FC",
+     "probability": 0.324,
+     "confidence": 0.259,
+     "reasoning": "3 of Juventus FC's 23 league goals this season (13%), applied to the 3.00 goals the model expects from them here.",
+     "evidence": [
+      "Nick Woltemade: 3 league goals in 12 appearances this season.",
+      "Juventus FC have scored 23 league goals in 14 games; the model expects 3.00 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "252836",
+     "name": "Gustavo Varela",
+     "team": "AC Monza",
+     "probability": 0.274,
+     "confidence": 0.22,
+     "reasoning": "12 of AC Monza's 22 league goals this season (50%), applied to the 0.64 goals the model expects from them here.",
+     "evidence": [
+      "Gustavo Varela: 12 league goals in 13 appearances this season.",
+      "AC Monza have scored 22 league goals in 14 games; the model expects 0.64 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "2-0",
+     "probability": 0.118
+    },
+    "alternatives": [
+     {
+      "score": "3-0",
+      "probability": 0.118
+     },
+     {
+      "score": "4-0",
+      "probability": 0.089
+     },
+     {
+      "score": "1-0",
+      "probability": 0.079
+     }
+    ],
+    "confidence": 0.296,
+    "reasoning": "2–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 3.00 (Juventus FC) and 0.64 (AC Monza).",
+     "Top scorelines: 2-0 (11.8%), 3-0 (11.8%), 4-0 (8.9%), 1-0 (7.9%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Juventus FC has 7 home games and AC Monza 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-13T10:06:37.860Z"
+ },
+ {
+  "fixture": {
+   "id": "558497",
+   "kickoffUtc": "2026-12-14T17:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "SA",
+    "name": "Serie A",
+    "country": "Italy"
+   },
+   "home": {
+    "id": "102",
+    "name": "Atalanta BC",
+    "short": "ATA"
+   },
+   "away": {
+    "id": "107",
+    "name": "Genoa CFC",
+    "short": "GEN"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.56,
+    "draw": 0.21,
+    "awayWin": 0.23,
+    "pick": "H",
+    "confidence": 0.56,
+    "reasoning": "Poisson model: expected goals Atalanta BC 2.08 vs Genoa CFC 1.28, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "Atalanta BC at home: 3W-2D-2L, 15 scored and 15 conceded in 7 games.",
+     "Genoa CFC away: 2W-0D-4L, 5 scored and 10 conceded in 6 games.",
+     "League averages this season: home teams 1.68 goals per game, away teams 1.39.",
+     "Recent league form (newest first): Atalanta BC DWDWL, Genoa CFC DLWLW (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Atalanta BC has 7 home games and Genoa CFC 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "120679",
+     "name": "Nikola Krstović",
+     "team": "Atalanta BC",
+     "probability": 0.528,
+     "confidence": 0.4,
+     "reasoning": "9 of Atalanta BC's 25 league goals this season (36%), applied to the 2.08 goals the model expects from them here.",
+     "evidence": [
+      "Nikola Krstović: 9 league goals in 14 appearances this season.",
+      "Atalanta BC have scored 25 league goals in 14 games; the model expects 2.08 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "67743",
+     "name": "Milutin Osmajić",
+     "team": "Genoa CFC",
+     "probability": 0.4,
+     "confidence": 0.32,
+     "reasoning": "6 of Genoa CFC's 15 league goals this season (40%), applied to the 1.28 goals the model expects from them here.",
+     "evidence": [
+      "Milutin Osmajić: 6 league goals in 13 appearances this season.",
+      "Genoa CFC have scored 15 league goals in 14 games; the model expects 1.28 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "97869",
+     "name": "Junior Messias",
+     "team": "Genoa CFC",
+     "probability": 0.225,
+     "confidence": 0.18,
+     "reasoning": "3 of Genoa CFC's 15 league goals this season (20%), applied to the 1.28 goals the model expects from them here.",
+     "evidence": [
+      "Junior Messias: 3 league goals in 14 appearances this season.",
+      "Genoa CFC have scored 15 league goals in 14 games; the model expects 1.28 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "2-1",
+     "probability": 0.096
+    },
+    "alternatives": [
+     {
+      "score": "1-1",
+      "probability": 0.092
+     },
+     {
+      "score": "2-0",
+      "probability": 0.075
+     },
+     {
+      "score": "1-0",
+      "probability": 0.072
+     }
+    ],
+    "confidence": 0.241,
+    "reasoning": "2–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 2.08 (Atalanta BC) and 1.28 (Genoa CFC).",
+     "Top scorelines: 2-1 (9.6%), 1-1 (9.2%), 2-0 (7.5%), 1-0 (7.2%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Atalanta BC has 7 home games and Genoa CFC 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-13T10:06:21.908Z"
+ },
+ {
+  "fixture": {
+   "id": "560684",
+   "kickoffUtc": "2026-12-14T20:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "322",
+    "name": "Hull City AFC",
+    "short": "HUL"
+   },
+   "away": {
+    "id": "73",
+    "name": "Tottenham Hotspur FC",
+    "short": "TOT"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.383,
+    "draw": 0.362,
+    "awayWin": 0.255,
+    "pick": "H",
+    "confidence": 0.383,
+    "reasoning": "Poisson model: expected goals Hull City AFC 0.87 vs Tottenham Hotspur FC 0.65, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "Hull City AFC at home: 2W-5D-0L, 10 scored and 6 conceded in 7 games.",
+     "Tottenham Hotspur FC away: 2W-2D-2L, 5 scored and 5 conceded in 6 games.",
+     "League averages this season: home teams 1.56 goals per game, away teams 1.19.",
+     "Recent league form (newest first): Hull City AFC WDWWL, Tottenham Hotspur FC DDWWL (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Hull City AFC has 7 home games and Tottenham Hotspur FC 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "4359",
+     "name": "Oliver McBurnie",
+     "team": "Hull City AFC",
+     "probability": 0.24,
+     "confidence": 0.192,
+     "reasoning": "6 of Hull City AFC's 19 league goals this season (32%), applied to the 0.87 goals the model expects from them here.",
+     "evidence": [
+      "Oliver McBurnie: 6 league goals in 13 appearances this season.",
+      "Hull City AFC have scored 19 league goals in 14 games; the model expects 0.87 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "213072",
+     "name": "Mohamed Belloumi",
+     "team": "Hull City AFC",
+     "probability": 0.167,
+     "confidence": 0.134,
+     "reasoning": "4 of Hull City AFC's 19 league goals this season (21%), applied to the 0.87 goals the model expects from them here.",
+     "evidence": [
+      "Mohamed Belloumi: 4 league goals in 13 appearances this season.",
+      "Hull City AFC have scored 19 league goals in 14 games; the model expects 0.87 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "3992",
+     "name": "James Maddison",
+     "team": "Tottenham Hotspur FC",
+     "probability": 0.114,
+     "confidence": 0.091,
+     "reasoning": "3 of Tottenham Hotspur FC's 16 league goals this season (19%), applied to the 0.65 goals the model expects from them here.",
+     "evidence": [
+      "James Maddison: 3 league goals in 11 appearances this season.",
+      "Tottenham Hotspur FC have scored 16 league goals in 14 games; the model expects 0.65 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "0-0",
+     "probability": 0.22
+    },
+    "alternatives": [
+     {
+      "score": "1-0",
+      "probability": 0.191
+     },
+     {
+      "score": "0-1",
+      "probability": 0.142
+     },
+     {
+      "score": "1-1",
+      "probability": 0.123
+     }
+    ],
+    "confidence": 0.3,
+    "reasoning": "0–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 0.87 (Hull City AFC) and 0.65 (Tottenham Hotspur FC).",
+     "Top scorelines: 0-0 (22.0%), 1-0 (19.1%), 0-1 (14.2%), 1-1 (12.3%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Hull City AFC has 7 home games and Tottenham Hotspur FC 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-13T10:07:10.886Z"
+ },
+ {
+  "fixture": {
+   "id": "564778",
+   "kickoffUtc": "2026-12-14T20:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PD",
+    "name": "Primera Division",
+    "country": "Spain"
+   },
+   "home": {
+    "id": "80",
+    "name": "RCD Espanyol de Barcelona",
+    "short": "ESP"
+   },
+   "away": {
+    "id": "558",
+    "name": "RC Celta de Vigo",
+    "short": "CEL"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.429,
+    "draw": 0.403,
+    "awayWin": 0.168,
+    "pick": "H",
+    "confidence": 0.429,
+    "reasoning": "Poisson model: expected goals RCD Espanyol de Barcelona 0.81 vs RC Celta de Vigo 0.40, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "RCD Espanyol de Barcelona at home: 1W-3D-3L, 6 scored and 7 conceded in 7 games.",
+     "RC Celta de Vigo away: 0W-4D-3L, 3 scored and 10 conceded in 7 games.",
+     "League averages this season: home teams 1.61 goals per game, away teams 1.45.",
+     "Recent league form (newest first): RCD Espanyol de Barcelona DDWDW, RC Celta de Vigo LLLDL (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: RCD Espanyol de Barcelona has 7 home games and RC Celta de Vigo 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "180218",
+     "name": "Roberto Fernández",
+     "team": "RCD Espanyol de Barcelona",
+     "probability": 0.334,
+     "confidence": 0.267,
+     "reasoning": "8 of RCD Espanyol de Barcelona's 16 league goals this season (50%), applied to the 0.81 goals the model expects from them here.",
+     "evidence": [
+      "Roberto Fernández: 8 league goals in 15 appearances this season.",
+      "RCD Espanyol de Barcelona have scored 16 league goals in 15 games; the model expects 0.81 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "83406",
+     "name": "Ferran Jutglà",
+     "team": "RC Celta de Vigo",
+     "probability": 0.087,
+     "confidence": 0.07,
+     "reasoning": "3 of RC Celta de Vigo's 13 league goals this season (23%), applied to the 0.40 goals the model expects from them here.",
+     "evidence": [
+      "Ferran Jutglà: 3 league goals in 15 appearances this season.",
+      "RC Celta de Vigo have scored 13 league goals in 15 games; the model expects 0.40 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "188859",
+     "name": "Pablo Duran",
+     "team": "RC Celta de Vigo",
+     "probability": 0.087,
+     "confidence": 0.07,
+     "reasoning": "3 of RC Celta de Vigo's 13 league goals this season (23%), applied to the 0.40 goals the model expects from them here.",
+     "evidence": [
+      "Pablo Duran: 3 league goals in 14 appearances this season.",
+      "RC Celta de Vigo have scored 13 league goals in 15 games; the model expects 0.40 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "0-0",
+     "probability": 0.299
+    },
+    "alternatives": [
+     {
+      "score": "1-0",
+      "probability": 0.243
+     },
+     {
+      "score": "0-1",
+      "probability": 0.118
+     },
+     {
+      "score": "2-0",
+      "probability": 0.098
+     }
+    ],
+    "confidence": 0.3,
+    "reasoning": "0–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 0.81 (RCD Espanyol de Barcelona) and 0.40 (RC Celta de Vigo).",
+     "Top scorelines: 0-0 (29.9%), 1-0 (24.3%), 0-1 (11.8%), 2-0 (9.8%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: RCD Espanyol de Barcelona has 7 home games and RC Celta de Vigo 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-13T10:07:42.199Z"
+ }
+]

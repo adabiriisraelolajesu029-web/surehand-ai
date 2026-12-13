@@ -1,0 +1,374 @@
+{
+ "fixtureId": "558497",
+ "kickoffUtc": "2026-12-14T17:30:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "558497",
+   "kickoffUtc": "2026-12-14T17:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "SA",
+    "name": "Serie A",
+    "country": "Italy"
+   },
+   "home": {
+    "id": "102",
+    "name": "Atalanta BC",
+    "short": "ATA"
+   },
+   "away": {
+    "id": "107",
+    "name": "Genoa CFC",
+    "short": "GEN"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.6805555555555556,
+   "awayGoals": 1.3888888888888888
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "SS Lazio",
+     "venue": "A",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "US Lecce",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "FC Internazionale Milano",
+     "venue": "H",
+     "gf": 4,
+     "ga": 4,
+     "res": "D"
+    },
+    {
+     "opp": "AC Monza",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Parma Calcio 1913",
+     "venue": "H",
+     "gf": 0,
+     "ga": 3,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Torino FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "FC Internazionale Milano",
+     "venue": "A",
+     "gf": 0,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "US Sassuolo Calcio",
+     "venue": "A",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "AC Milan",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "US Lecce",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 14,
+     "w": 5,
+     "d": 4,
+     "l": 5,
+     "gf": 25,
+     "ga": 27
+    },
+    "home": {
+     "p": 7,
+     "w": 3,
+     "d": 2,
+     "l": 2,
+     "gf": 15,
+     "ga": 15
+    },
+    "away": {
+     "p": 7,
+     "w": 2,
+     "d": 2,
+     "l": 3,
+     "gf": 10,
+     "ga": 12
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 14,
+     "w": 5,
+     "d": 2,
+     "l": 7,
+     "gf": 15,
+     "ga": 22
+    },
+    "home": {
+     "p": 8,
+     "w": 3,
+     "d": 2,
+     "l": 3,
+     "gf": 10,
+     "ga": 12
+    },
+    "away": {
+     "p": 6,
+     "w": 2,
+     "d": 0,
+     "l": 4,
+     "gf": 5,
+     "ga": 10
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-05-02",
+    "homeId": "102",
+    "awayId": "107",
+    "home": "Atalanta BC",
+    "away": "Genoa CFC",
+    "hg": 0,
+    "ag": 0
+   },
+   {
+    "date": "2025-12-21",
+    "homeId": "107",
+    "awayId": "102",
+    "home": "Genoa CFC",
+    "away": "Atalanta BC",
+    "hg": 0,
+    "ag": 1
+   },
+   {
+    "date": "2025-05-17",
+    "homeId": "107",
+    "awayId": "102",
+    "home": "Genoa CFC",
+    "away": "Atalanta BC",
+    "hg": 2,
+    "ag": 3
+   },
+   {
+    "date": "2024-10-05",
+    "homeId": "102",
+    "awayId": "107",
+    "home": "Atalanta BC",
+    "away": "Genoa CFC",
+    "hg": 5,
+    "ag": 1
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "120679",
+    "name": "Nikola Krstović",
+    "team": "Atalanta BC",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 9,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "1747",
+    "name": "Franck Kessié",
+    "team": "Atalanta BC",
+    "pos": "Midfield",
+    "apps": 8,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "30629",
+    "name": "Eljif Elmas",
+    "team": "Atalanta BC",
+    "pos": "Midfield",
+    "apps": 13,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "129947",
+    "name": "Charles De Ketelaere",
+    "team": "Atalanta BC",
+    "pos": "Midfield",
+    "apps": 14,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "67743",
+    "name": "Milutin Osmajić",
+    "team": "Genoa CFC",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "97869",
+    "name": "Junior Messias",
+    "team": "Genoa CFC",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.56,
+   "draw": 0.21,
+   "awayWin": 0.23,
+   "pick": "H",
+   "confidence": 0.56,
+   "reasoning": "Poisson model: expected goals Atalanta BC 2.08 vs Genoa CFC 1.28, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Atalanta BC at home: 3W-2D-2L, 15 scored and 15 conceded in 7 games.",
+    "Genoa CFC away: 2W-0D-4L, 5 scored and 10 conceded in 6 games.",
+    "League averages this season: home teams 1.68 goals per game, away teams 1.39.",
+    "Recent league form (newest first): Atalanta BC DWDWL, Genoa CFC DLWLW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Atalanta BC has 7 home games and Genoa CFC 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "120679",
+    "name": "Nikola Krstović",
+    "team": "Atalanta BC",
+    "probability": 0.528,
+    "confidence": 0.4,
+    "reasoning": "9 of Atalanta BC's 25 league goals this season (36%), applied to the 2.08 goals the model expects from them here.",
+    "evidence": [
+     "Nikola Krstović: 9 league goals in 14 appearances this season.",
+     "Atalanta BC have scored 25 league goals in 14 games; the model expects 2.08 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "67743",
+    "name": "Milutin Osmajić",
+    "team": "Genoa CFC",
+    "probability": 0.4,
+    "confidence": 0.32,
+    "reasoning": "6 of Genoa CFC's 15 league goals this season (40%), applied to the 1.28 goals the model expects from them here.",
+    "evidence": [
+     "Milutin Osmajić: 6 league goals in 13 appearances this season.",
+     "Genoa CFC have scored 15 league goals in 14 games; the model expects 1.28 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "97869",
+    "name": "Junior Messias",
+    "team": "Genoa CFC",
+    "probability": 0.225,
+    "confidence": 0.18,
+    "reasoning": "3 of Genoa CFC's 15 league goals this season (20%), applied to the 1.28 goals the model expects from them here.",
+    "evidence": [
+     "Junior Messias: 3 league goals in 14 appearances this season.",
+     "Genoa CFC have scored 15 league goals in 14 games; the model expects 1.28 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "2-1",
+    "probability": 0.096
+   },
+   "alternatives": [
+    {
+     "score": "1-1",
+     "probability": 0.092
+    },
+    {
+     "score": "2-0",
+     "probability": 0.075
+    },
+    {
+     "score": "1-0",
+     "probability": 0.072
+    }
+   ],
+   "confidence": 0.241,
+   "reasoning": "2–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 2.08 (Atalanta BC) and 1.28 (Genoa CFC).",
+    "Top scorelines: 2-1 (9.6%), 1-1 (9.2%), 2-0 (7.5%), 1-0 (7.2%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Atalanta BC has 7 home games and Genoa CFC 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-13T10:05:49.168Z",
+ "lockedAt": "2026-12-13T10:06:21.908Z",
+ "result": null
+}
