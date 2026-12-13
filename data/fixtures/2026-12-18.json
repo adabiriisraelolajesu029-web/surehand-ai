@@ -1,0 +1,62 @@
+[
+ {
+  "id": "558482",
+  "kickoffUtc": "2026-12-18T17:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "SA",
+   "name": "Serie A",
+   "country": "Italy"
+  },
+  "home": {
+   "id": "470",
+   "name": "Frosinone Calcio",
+   "short": "FRO"
+  },
+  "away": {
+   "id": "110",
+   "name": "SS Lazio",
+   "short": "LAZ"
+  }
+ },
+ {
+  "id": "565894",
+  "kickoffUtc": "2026-12-18T19:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "BL1",
+   "name": "Bundesliga",
+   "country": "Germany"
+  },
+  "home": {
+   "id": "5",
+   "name": "FC Bayern München",
+   "short": "FCB"
+  },
+  "away": {
+   "id": "12",
+   "name": "SV Werder Bremen",
+   "short": "SVW"
+  }
+ },
+ {
+  "id": "558486",
+  "kickoffUtc": "2026-12-18T19:45:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "SA",
+   "name": "Serie A",
+   "country": "Italy"
+  },
+  "home": {
+   "id": "5890",
+   "name": "US Lecce",
+   "short": "USL"
+  },
+  "away": {
+   "id": "108",
+   "name": "FC Internazionale Milano",
+   "short": "INT"
+  }
+ }
+]
