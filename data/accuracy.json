@@ -1,22 +1,33 @@
 {
- "settled": 358,
+ "settled": 359,
  "outcome": {
-  "n": 358,
-  "hit": 172,
-  "rate": 0.48044692737430167
+  "n": 359,
+  "hit": 173,
+  "rate": 0.4818941504178273
  },
  "correctScore": {
-  "n": 358,
+  "n": 359,
   "hit": 28,
-  "rate": 0.0782122905027933
+  "rate": 0.07799442896935933
  },
  "goalscorer": {
   "n": 0,
   "hit": 0,
   "rate": null
  },
- "updatedAt": "2026-12-14T10:53:49.134Z",
+ "updatedAt": "2026-12-14T21:57:32.872Z",
  "tracked": [
+  {
+   "match": "Atalanta BC v Genoa CFC",
+   "lockedAt": "2026-12-13T10:06:21.908Z",
+   "pick": "H",
+   "score": "2-1",
+   "actual": {
+    "home": 3,
+    "away": 0
+   },
+   "scorers": []
+  },
   {
    "match": "Real Madrid CF v CA Osasuna",
    "lockedAt": "2026-12-12T12:26:45.626Z",
@@ -1103,17 +1114,6 @@
    "actual": {
     "home": 3,
     "away": 3
-   },
-   "scorers": []
-  },
-  {
-   "match": "1. FC Union Berlin v Hamburger SV",
-   "lockedAt": "2026-12-04T05:44:40.067Z",
-   "pick": "H",
-   "score": "1-1",
-   "actual": {
-    "home": 1,
-    "away": 2
    },
    "scorers": []
   }
