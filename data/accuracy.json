@@ -1,22 +1,33 @@
 {
- "settled": 359,
+ "settled": 360,
  "outcome": {
-  "n": 359,
-  "hit": 173,
-  "rate": 0.4818941504178273
+  "n": 360,
+  "hit": 174,
+  "rate": 0.48333333333333334
  },
  "correctScore": {
-  "n": 359,
+  "n": 360,
   "hit": 28,
-  "rate": 0.07799442896935933
+  "rate": 0.07777777777777778
  },
  "goalscorer": {
   "n": 0,
   "hit": 0,
   "rate": null
  },
- "updatedAt": "2026-12-14T21:57:32.872Z",
+ "updatedAt": "2026-12-15T08:25:48.453Z",
  "tracked": [
+  {
+   "match": "Hull City AFC v Tottenham Hotspur FC",
+   "lockedAt": "2026-12-13T10:07:10.886Z",
+   "pick": "H",
+   "score": "0-0",
+   "actual": {
+    "home": 2,
+    "away": 0
+   },
+   "scorers": []
+  },
   {
    "match": "Atalanta BC v Genoa CFC",
    "lockedAt": "2026-12-13T10:06:21.908Z",
@@ -1103,17 +1114,6 @@
    "actual": {
     "home": 0,
     "away": 2
-   },
-   "scorers": []
-  },
-  {
-   "match": "Aston Villa FC v Crystal Palace FC",
-   "lockedAt": "2026-12-04T05:46:50.271Z",
-   "pick": "H",
-   "score": "2-0",
-   "actual": {
-    "home": 3,
-    "away": 3
    },
    "scorers": []
   }

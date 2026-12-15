@@ -60,26 +60,6 @@
   }
  },
  {
-  "id": "565895",
-  "kickoffUtc": "2026-12-19T14:30:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "BL1",
-   "name": "Bundesliga",
-   "country": "Germany"
-  },
-  "home": {
-   "id": "719",
-   "name": "SV 07 Elversberg",
-   "short": "ELV"
-  },
-  "away": {
-   "id": "7",
-   "name": "Hamburger SV",
-   "short": "HSV"
-  }
- },
- {
   "id": "565901",
   "kickoffUtc": "2026-12-19T14:30:00.000Z",
   "status": "scheduled",
@@ -97,6 +77,26 @@
    "id": "29",
    "name": "SC Paderborn 07",
    "short": "SCP"
+  }
+ },
+ {
+  "id": "565895",
+  "kickoffUtc": "2026-12-19T14:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "BL1",
+   "name": "Bundesliga",
+   "country": "Germany"
+  },
+  "home": {
+   "id": "719",
+   "name": "SV 07 Elversberg",
+   "short": "ELV"
+  },
+  "away": {
+   "id": "7",
+   "name": "Hamburger SV",
+   "short": "HSV"
   }
  },
  {
