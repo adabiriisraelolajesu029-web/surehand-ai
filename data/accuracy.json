@@ -1,21 +1,21 @@
 {
- "settled": 360,
+ "settled": 361,
  "outcome": {
-  "n": 360,
+  "n": 361,
   "hit": 174,
-  "rate": 0.48333333333333334
+  "rate": 0.481994459833795
  },
  "correctScore": {
-  "n": 360,
+  "n": 361,
   "hit": 28,
-  "rate": 0.07777777777777778
+  "rate": 0.07756232686980609
  },
  "goalscorer": {
   "n": 0,
   "hit": 0,
   "rate": null
  },
- "updatedAt": "2026-12-15T16:53:51.407Z",
+ "updatedAt": "2026-12-16T00:54:41.583Z",
  "tracked": [
   {
    "match": "Hull City AFC v Tottenham Hotspur FC",
@@ -25,6 +25,17 @@
    "actual": {
     "home": 2,
     "away": 0
+   },
+   "scorers": []
+  },
+  {
+   "match": "RCD Espanyol de Barcelona v RC Celta de Vigo",
+   "lockedAt": "2026-12-13T10:07:42.199Z",
+   "pick": "H",
+   "score": "0-0",
+   "actual": {
+    "home": 1,
+    "away": 1
    },
    "scorers": []
   },
@@ -1103,17 +1114,6 @@
    "actual": {
     "home": 2,
     "away": 1
-   },
-   "scorers": []
-  },
-  {
-   "match": "AFC Bournemouth v Hull City AFC",
-   "lockedAt": "2026-12-04T05:45:54.432Z",
-   "pick": "H",
-   "score": "1-0",
-   "actual": {
-    "home": 0,
-    "away": 2
    },
    "scorers": []
   }
