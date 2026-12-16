@@ -240,26 +240,6 @@
   }
  },
  {
-  "id": "560700",
-  "kickoffUtc": "2026-12-19T17:30:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "PL",
-   "name": "Premier League",
-   "country": "England"
-  },
-  "home": {
-   "id": "64",
-   "name": "Liverpool FC",
-   "short": "LIV"
-  },
-  "away": {
-   "id": "73",
-   "name": "Tottenham Hotspur FC",
-   "short": "TOT"
-  }
- },
- {
   "id": "565898",
   "kickoffUtc": "2026-12-19T17:30:00.000Z",
   "status": "scheduled",
@@ -277,6 +257,26 @@
    "id": "4",
    "name": "Borussia Dortmund",
    "short": "BVB"
+  }
+ },
+ {
+  "id": "560700",
+  "kickoffUtc": "2026-12-19T17:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "64",
+   "name": "Liverpool FC",
+   "short": "LIV"
+  },
+  "away": {
+   "id": "73",
+   "name": "Tottenham Hotspur FC",
+   "short": "TOT"
   }
  },
  {

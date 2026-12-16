@@ -1,21 +1,21 @@
 {
- "settled": 361,
+ "settled": 362,
  "outcome": {
-  "n": 361,
+  "n": 362,
   "hit": 174,
-  "rate": 0.481994459833795
+  "rate": 0.48066298342541436
  },
  "correctScore": {
-  "n": 361,
+  "n": 362,
   "hit": 28,
-  "rate": 0.07756232686980609
+  "rate": 0.07734806629834254
  },
  "goalscorer": {
   "n": 0,
   "hit": 0,
   "rate": null
  },
- "updatedAt": "2026-12-16T00:54:41.583Z",
+ "updatedAt": "2026-12-16T04:59:06.845Z",
  "tracked": [
   {
    "match": "Hull City AFC v Tottenham Hotspur FC",
@@ -36,6 +36,17 @@
    "actual": {
     "home": 1,
     "away": 1
+   },
+   "scorers": []
+  },
+  {
+   "match": "Juventus FC v AC Monza",
+   "lockedAt": "2026-12-13T10:06:37.860Z",
+   "pick": "H",
+   "score": "2-0",
+   "actual": {
+    "home": 1,
+    "away": 2
    },
    "scorers": []
   },
@@ -1102,17 +1113,6 @@
    "score": "2-1",
    "actual": {
     "home": 3,
-    "away": 1
-   },
-   "scorers": []
-  },
-  {
-   "match": "Leeds United FC v Ipswich Town FC",
-   "lockedAt": "2026-12-04T05:46:31.792Z",
-   "pick": "H",
-   "score": "2-0",
-   "actual": {
-    "home": 2,
     "away": 1
    },
    "scorers": []
