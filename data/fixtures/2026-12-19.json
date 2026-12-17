@@ -60,26 +60,6 @@
   }
  },
  {
-  "id": "565901",
-  "kickoffUtc": "2026-12-19T14:30:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "BL1",
-   "name": "Bundesliga",
-   "country": "Germany"
-  },
-  "home": {
-   "id": "16",
-   "name": "FC Augsburg",
-   "short": "FCA"
-  },
-  "away": {
-   "id": "29",
-   "name": "SC Paderborn 07",
-   "short": "SCP"
-  }
- },
- {
   "id": "565895",
   "kickoffUtc": "2026-12-19T14:30:00.000Z",
   "status": "scheduled",
@@ -100,7 +80,7 @@
   }
  },
  {
-  "id": "565899",
+  "id": "565901",
   "kickoffUtc": "2026-12-19T14:30:00.000Z",
   "status": "scheduled",
   "league": {
@@ -109,14 +89,14 @@
    "country": "Germany"
   },
   "home": {
-   "id": "15",
-   "name": "1. FSV Mainz 05",
-   "short": "M05"
+   "id": "16",
+   "name": "FC Augsburg",
+   "short": "FCA"
   },
   "away": {
-   "id": "1",
-   "name": "1. FC Köln",
-   "short": "KOE"
+   "id": "29",
+   "name": "SC Paderborn 07",
+   "short": "SCP"
   }
  },
  {
@@ -140,23 +120,23 @@
   }
  },
  {
-  "id": "560696",
-  "kickoffUtc": "2026-12-19T15:00:00.000Z",
+  "id": "565899",
+  "kickoffUtc": "2026-12-19T14:30:00.000Z",
   "status": "scheduled",
   "league": {
-   "id": "PL",
-   "name": "Premier League",
-   "country": "England"
+   "id": "BL1",
+   "name": "Bundesliga",
+   "country": "Germany"
   },
   "home": {
-   "id": "65",
-   "name": "Manchester City FC",
-   "short": "MCI"
+   "id": "15",
+   "name": "1. FSV Mainz 05",
+   "short": "M05"
   },
   "away": {
-   "id": "322",
-   "name": "Hull City AFC",
-   "short": "HUL"
+   "id": "1",
+   "name": "1. FC Köln",
+   "short": "KOE"
   }
  },
  {
@@ -177,6 +157,26 @@
    "id": "63",
    "name": "Fulham FC",
    "short": "FUL"
+  }
+ },
+ {
+  "id": "560696",
+  "kickoffUtc": "2026-12-19T15:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "65",
+   "name": "Manchester City FC",
+   "short": "MCI"
+  },
+  "away": {
+   "id": "322",
+   "name": "Hull City AFC",
+   "short": "HUL"
   }
  },
  {
@@ -240,26 +240,6 @@
   }
  },
  {
-  "id": "565898",
-  "kickoffUtc": "2026-12-19T17:30:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "BL1",
-   "name": "Bundesliga",
-   "country": "Germany"
-  },
-  "home": {
-   "id": "721",
-   "name": "RB Leipzig",
-   "short": "RBL"
-  },
-  "away": {
-   "id": "4",
-   "name": "Borussia Dortmund",
-   "short": "BVB"
-  }
- },
- {
   "id": "560700",
   "kickoffUtc": "2026-12-19T17:30:00.000Z",
   "status": "scheduled",
@@ -277,6 +257,26 @@
    "id": "73",
    "name": "Tottenham Hotspur FC",
    "short": "TOT"
+  }
+ },
+ {
+  "id": "565898",
+  "kickoffUtc": "2026-12-19T17:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "BL1",
+   "name": "Bundesliga",
+   "country": "Germany"
+  },
+  "home": {
+   "id": "721",
+   "name": "RB Leipzig",
+   "short": "RBL"
+  },
+  "away": {
+   "id": "4",
+   "name": "Borussia Dortmund",
+   "short": "BVB"
   }
  },
  {
