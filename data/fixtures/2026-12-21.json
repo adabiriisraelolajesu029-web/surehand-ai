@@ -1,25 +1,5 @@
 [
  {
-  "id": "564788",
-  "kickoffUtc": "2026-12-21T20:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "PD",
-   "name": "Primera Division",
-   "country": "Spain"
-  },
-  "home": {
-   "id": "77",
-   "name": "Athletic Club",
-   "short": "ATH"
-  },
-  "away": {
-   "id": "90",
-   "name": "Real Betis Balompié",
-   "short": "BET"
-  }
- },
- {
   "id": "560701",
   "kickoffUtc": "2026-12-21T20:00:00.000Z",
   "status": "scheduled",
@@ -37,6 +17,26 @@
    "id": "58",
    "name": "Aston Villa FC",
    "short": "AVL"
+  }
+ },
+ {
+  "id": "564788",
+  "kickoffUtc": "2026-12-21T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PD",
+   "name": "Primera Division",
+   "country": "Spain"
+  },
+  "home": {
+   "id": "77",
+   "name": "Athletic Club",
+   "short": "ATH"
+  },
+  "away": {
+   "id": "90",
+   "name": "Real Betis Balompié",
+   "short": "BET"
   }
  }
 ]

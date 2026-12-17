@@ -60,26 +60,6 @@
   }
  },
  {
-  "id": "565895",
-  "kickoffUtc": "2026-12-19T14:30:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "BL1",
-   "name": "Bundesliga",
-   "country": "Germany"
-  },
-  "home": {
-   "id": "719",
-   "name": "SV 07 Elversberg",
-   "short": "ELV"
-  },
-  "away": {
-   "id": "7",
-   "name": "Hamburger SV",
-   "short": "HSV"
-  }
- },
- {
   "id": "565901",
   "kickoffUtc": "2026-12-19T14:30:00.000Z",
   "status": "scheduled",
@@ -100,7 +80,7 @@
   }
  },
  {
-  "id": "565896",
+  "id": "565895",
   "kickoffUtc": "2026-12-19T14:30:00.000Z",
   "status": "scheduled",
   "league": {
@@ -109,14 +89,14 @@
    "country": "Germany"
   },
   "home": {
-   "id": "3",
-   "name": "Bayer 04 Leverkusen",
-   "short": "B04"
+   "id": "719",
+   "name": "SV 07 Elversberg",
+   "short": "ELV"
   },
   "away": {
-   "id": "19",
-   "name": "Eintracht Frankfurt",
-   "short": "SGE"
+   "id": "7",
+   "name": "Hamburger SV",
+   "short": "HSV"
   }
  },
  {
@@ -140,23 +120,23 @@
   }
  },
  {
-  "id": "560692",
-  "kickoffUtc": "2026-12-19T15:00:00.000Z",
+  "id": "565896",
+  "kickoffUtc": "2026-12-19T14:30:00.000Z",
   "status": "scheduled",
   "league": {
-   "id": "PL",
-   "name": "Premier League",
-   "country": "England"
+   "id": "BL1",
+   "name": "Bundesliga",
+   "country": "Germany"
   },
   "home": {
-   "id": "341",
-   "name": "Leeds United FC",
-   "short": "LEE"
+   "id": "3",
+   "name": "Bayer 04 Leverkusen",
+   "short": "B04"
   },
   "away": {
-   "id": "63",
-   "name": "Fulham FC",
-   "short": "FUL"
+   "id": "19",
+   "name": "Eintracht Frankfurt",
+   "short": "SGE"
   }
  },
  {
@@ -177,6 +157,26 @@
    "id": "322",
    "name": "Hull City AFC",
    "short": "HUL"
+  }
+ },
+ {
+  "id": "560692",
+  "kickoffUtc": "2026-12-19T15:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "341",
+   "name": "Leeds United FC",
+   "short": "LEE"
+  },
+  "away": {
+   "id": "63",
+   "name": "Fulham FC",
+   "short": "FUL"
   }
  },
  {
