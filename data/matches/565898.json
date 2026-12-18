@@ -1,0 +1,423 @@
+{
+ "fixtureId": "565898",
+ "kickoffUtc": "2026-12-19T17:30:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "565898",
+   "kickoffUtc": "2026-12-19T17:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "BL1",
+    "name": "Bundesliga",
+    "country": "Germany"
+   },
+   "home": {
+    "id": "721",
+    "name": "RB Leipzig",
+    "short": "RBL"
+   },
+   "away": {
+    "id": "4",
+    "name": "Borussia Dortmund",
+    "short": "BVB"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 2.076923076923077,
+   "awayGoals": 1.4188034188034189
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "1. FC Köln",
+     "venue": "A",
+     "gf": 1,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "1. FSV Mainz 05",
+     "venue": "H",
+     "gf": 1,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "SC Freiburg",
+     "venue": "A",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "1. FC Union Berlin",
+     "venue": "A",
+     "gf": 5,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "FC Augsburg",
+     "venue": "H",
+     "gf": 5,
+     "ga": 2,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "FC Augsburg",
+     "venue": "H",
+     "gf": 4,
+     "ga": 2,
+     "res": "W"
+    },
+    {
+     "opp": "FC Schalke 04",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Bayer 04 Leverkusen",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Borussia Mönchengladbach",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "SV 07 Elversberg",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 13,
+     "w": 7,
+     "d": 1,
+     "l": 5,
+     "gf": 36,
+     "ga": 23
+    },
+    "home": {
+     "p": 6,
+     "w": 5,
+     "d": 0,
+     "l": 1,
+     "gf": 24,
+     "ga": 5
+    },
+    "away": {
+     "p": 7,
+     "w": 2,
+     "d": 1,
+     "l": 4,
+     "gf": 12,
+     "ga": 18
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 13,
+     "w": 9,
+     "d": 3,
+     "l": 1,
+     "gf": 23,
+     "ga": 11
+    },
+    "home": {
+     "p": 7,
+     "w": 5,
+     "d": 1,
+     "l": 1,
+     "gf": 15,
+     "ga": 7
+    },
+    "away": {
+     "p": 6,
+     "w": 4,
+     "d": 2,
+     "l": 0,
+     "gf": 8,
+     "ga": 4
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-02-21",
+    "homeId": "721",
+    "awayId": "4",
+    "home": "RB Leipzig",
+    "away": "Borussia Dortmund",
+    "hg": 2,
+    "ag": 2
+   },
+   {
+    "date": "2025-10-04",
+    "homeId": "4",
+    "awayId": "721",
+    "home": "Borussia Dortmund",
+    "away": "RB Leipzig",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "date": "2025-03-15",
+    "homeId": "721",
+    "awayId": "4",
+    "home": "RB Leipzig",
+    "away": "Borussia Dortmund",
+    "hg": 2,
+    "ag": 0
+   },
+   {
+    "date": "2024-11-02",
+    "homeId": "4",
+    "awayId": "721",
+    "home": "Borussia Dortmund",
+    "away": "RB Leipzig",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "date": "2024-04-27",
+    "homeId": "721",
+    "awayId": "4",
+    "home": "RB Leipzig",
+    "away": "Borussia Dortmund",
+    "hg": 4,
+    "ag": 1
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "8484",
+    "name": "Christopher Nkunku",
+    "team": "RB Leipzig",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "178783",
+    "name": "Romulo Cruz",
+    "team": "RB Leipzig",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "169295",
+    "name": "Antonio Nusa",
+    "team": "RB Leipzig",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "56829",
+    "name": "Christoph Baumgartner",
+    "team": "RB Leipzig",
+    "pos": "Midfield",
+    "apps": 7,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "6634",
+    "name": "Ridle Baku",
+    "team": "RB Leipzig",
+    "pos": "Defence",
+    "apps": 13,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "150517",
+    "name": "Rocco Reitz",
+    "team": "RB Leipzig",
+    "pos": "Midfield",
+    "apps": 10,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "211796",
+    "name": "Tidiam Gomis",
+    "team": "RB Leipzig",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "101074",
+    "name": "Felix Kalu Nmecha",
+    "team": "Borussia Dortmund",
+    "pos": "Midfield",
+    "apps": 13,
+    "goals": 7,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "211",
+    "name": "Sehrou Guirassy",
+    "team": "Borussia Dortmund",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "125151",
+    "name": "Fábio Silva",
+    "team": "Borussia Dortmund",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.461,
+   "draw": 0.265,
+   "awayWin": 0.274,
+   "pick": "H",
+   "confidence": 0.461,
+   "reasoning": "Poisson model: expected goals RB Leipzig 1.44 vs Borussia Dortmund 1.04, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "RB Leipzig at home: 5W-0D-1L, 24 scored and 5 conceded in 6 games.",
+    "Borussia Dortmund away: 4W-2D-0L, 8 scored and 4 conceded in 6 games.",
+    "League averages this season: home teams 2.08 goals per game, away teams 1.42.",
+    "Recent league form (newest first): RB Leipzig LLDWW, Borussia Dortmund WWLWW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: RB Leipzig has 6 home games and Borussia Dortmund 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "101074",
+    "name": "Felix Kalu Nmecha",
+    "team": "Borussia Dortmund",
+    "probability": 0.272,
+    "confidence": 0.217,
+    "reasoning": "7 of Borussia Dortmund's 23 league goals this season (30%), applied to the 1.04 goals the model expects from them here.",
+    "evidence": [
+     "Felix Kalu Nmecha: 7 league goals in 13 appearances this season.",
+     "Borussia Dortmund have scored 23 league goals in 13 games; the model expects 1.04 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "8484",
+    "name": "Christopher Nkunku",
+    "team": "RB Leipzig",
+    "probability": 0.213,
+    "confidence": 0.17,
+    "reasoning": "6 of RB Leipzig's 36 league goals this season (17%), applied to the 1.44 goals the model expects from them here.",
+    "evidence": [
+     "Christopher Nkunku: 6 league goals in 12 appearances this season.",
+     "RB Leipzig have scored 36 league goals in 13 games; the model expects 1.44 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "178783",
+    "name": "Romulo Cruz",
+    "team": "RB Leipzig",
+    "probability": 0.213,
+    "confidence": 0.17,
+    "reasoning": "6 of RB Leipzig's 36 league goals this season (17%), applied to the 1.44 goals the model expects from them here.",
+    "evidence": [
+     "Romulo Cruz: 6 league goals in 11 appearances this season.",
+     "RB Leipzig have scored 36 league goals in 13 games; the model expects 1.44 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "1-1",
+    "probability": 0.126
+   },
+   "alternatives": [
+    {
+     "score": "1-0",
+     "probability": 0.121
+    },
+    {
+     "score": "2-1",
+     "probability": 0.09
+    },
+    {
+     "score": "0-1",
+     "probability": 0.087
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "1–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 1.44 (RB Leipzig) and 1.04 (Borussia Dortmund).",
+    "Top scorelines: 1-1 (12.6%), 1-0 (12.1%), 2-1 (9.0%), 0-1 (8.7%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: RB Leipzig has 6 home games and Borussia Dortmund 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-18T10:57:47.864Z",
+ "lockedAt": "2026-12-18T10:58:20.599Z",
+ "result": null
+}

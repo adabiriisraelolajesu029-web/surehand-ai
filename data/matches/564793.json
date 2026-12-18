@@ -1,0 +1,423 @@
+{
+ "fixtureId": "564793",
+ "kickoffUtc": "2026-12-19T20:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "564793",
+   "kickoffUtc": "2026-12-19T20:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PD",
+    "name": "Primera Division",
+    "country": "Spain"
+   },
+   "home": {
+    "id": "81",
+    "name": "FC Barcelona",
+    "short": "FCB"
+   },
+   "away": {
+    "id": "92",
+    "name": "Real Sociedad de Fútbol",
+    "short": "RSO"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.623456790123457,
+   "awayGoals": 1.4320987654320987
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Málaga CF",
+     "venue": "A",
+     "gf": 6,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "RC Celta de Vigo",
+     "venue": "H",
+     "gf": 4,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Club Atlético de Madrid",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "RC Deportivo La Coruña",
+     "venue": "A",
+     "gf": 5,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Villarreal CF",
+     "venue": "H",
+     "gf": 3,
+     "ga": 2,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Getafe CF",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Villarreal CF",
+     "venue": "A",
+     "gf": 1,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Real Madrid CF",
+     "venue": "H",
+     "gf": 0,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Sevilla FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Real Racing Club de Santander",
+     "venue": "A",
+     "gf": 2,
+     "ga": 3,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 17,
+     "w": 16,
+     "d": 0,
+     "l": 1,
+     "gf": 68,
+     "ga": 18
+    },
+    "home": {
+     "p": 9,
+     "w": 8,
+     "d": 0,
+     "l": 1,
+     "gf": 33,
+     "ga": 11
+    },
+    "away": {
+     "p": 8,
+     "w": 8,
+     "d": 0,
+     "l": 0,
+     "gf": 35,
+     "ga": 7
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 17,
+     "w": 8,
+     "d": 1,
+     "l": 8,
+     "gf": 28,
+     "ga": 34
+    },
+    "home": {
+     "p": 9,
+     "w": 5,
+     "d": 1,
+     "l": 3,
+     "gf": 12,
+     "ga": 15
+    },
+    "away": {
+     "p": 8,
+     "w": 3,
+     "d": 0,
+     "l": 5,
+     "gf": 16,
+     "ga": 19
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-01-18",
+    "homeId": "92",
+    "awayId": "81",
+    "home": "Real Sociedad de Fútbol",
+    "away": "FC Barcelona",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "date": "2025-09-28",
+    "homeId": "81",
+    "awayId": "92",
+    "home": "FC Barcelona",
+    "away": "Real Sociedad de Fútbol",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "date": "2025-03-02",
+    "homeId": "81",
+    "awayId": "92",
+    "home": "FC Barcelona",
+    "away": "Real Sociedad de Fútbol",
+    "hg": 4,
+    "ag": 0
+   },
+   {
+    "date": "2024-11-10",
+    "homeId": "92",
+    "awayId": "81",
+    "home": "Real Sociedad de Fútbol",
+    "away": "FC Barcelona",
+    "hg": 1,
+    "ag": 0
+   },
+   {
+    "date": "2024-05-13",
+    "homeId": "81",
+    "awayId": "92",
+    "home": "FC Barcelona",
+    "away": "Real Sociedad de Fútbol",
+    "hg": 2,
+    "ag": 0
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "37428",
+    "name": "Raphinha",
+    "team": "FC Barcelona",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 22,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "202283",
+    "name": "Lamine Yamal",
+    "team": "FC Barcelona",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 12,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "214533",
+    "name": "Fermín López",
+    "team": "FC Barcelona",
+    "pos": "Midfield",
+    "apps": 15,
+    "goals": 10,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "3236",
+    "name": "Gabriel Jesus",
+    "team": "FC Barcelona",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "82515",
+    "name": "Karim Adeyemi",
+    "team": "FC Barcelona",
+    "pos": "Offence",
+    "apps": 17,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "7848",
+    "name": "Anthony Gordon",
+    "team": "FC Barcelona",
+    "pos": "Offence",
+    "apps": 17,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "82516",
+    "name": "Luka Sučić",
+    "team": "Real Sociedad de Fútbol",
+    "pos": "Midfield",
+    "apps": 17,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "182319",
+    "name": "Orri Oskarsson",
+    "team": "Real Sociedad de Fútbol",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "180137",
+    "name": "Mikel Oyarzabal",
+    "team": "Real Sociedad de Fútbol",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "3259",
+    "name": "Gonçalo Guedes",
+    "team": "Real Sociedad de Fútbol",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.681,
+   "draw": 0.155,
+   "awayWin": 0.164,
+   "pick": "H",
+   "confidence": 0.681,
+   "reasoning": "Poisson model: expected goals FC Barcelona 3.00 vs Real Sociedad de Fútbol 1.49, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "FC Barcelona at home: 8W-0D-1L, 33 scored and 11 conceded in 9 games.",
+    "Real Sociedad de Fútbol away: 3W-0D-5L, 16 scored and 19 conceded in 8 games.",
+    "League averages this season: home teams 1.62 goals per game, away teams 1.43.",
+    "Recent league form (newest first): FC Barcelona WWWWW, Real Sociedad de Fútbol WLLLL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: FC Barcelona has 9 home games and Real Sociedad de Fútbol 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "37428",
+    "name": "Raphinha",
+    "team": "FC Barcelona",
+    "probability": 0.621,
+    "confidence": 0.4,
+    "reasoning": "22 of FC Barcelona's 68 league goals this season (32%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Raphinha: 22 league goals in 16 appearances this season.",
+     "FC Barcelona have scored 68 league goals in 17 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "202283",
+    "name": "Lamine Yamal",
+    "team": "FC Barcelona",
+    "probability": 0.411,
+    "confidence": 0.329,
+    "reasoning": "12 of FC Barcelona's 68 league goals this season (18%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Lamine Yamal: 12 league goals in 15 appearances this season.",
+     "FC Barcelona have scored 68 league goals in 17 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "214533",
+    "name": "Fermín López",
+    "team": "FC Barcelona",
+    "probability": 0.357,
+    "confidence": 0.285,
+    "reasoning": "10 of FC Barcelona's 68 league goals this season (15%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Fermín López: 10 league goals in 15 appearances this season.",
+     "FC Barcelona have scored 68 league goals in 17 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "2-1",
+    "probability": 0.076
+   },
+   "alternatives": [
+    {
+     "score": "3-1",
+     "probability": 0.076
+    },
+    {
+     "score": "4-1",
+     "probability": 0.057
+    },
+    {
+     "score": "2-2",
+     "probability": 0.056
+    }
+   ],
+   "confidence": 0.189,
+   "reasoning": "2–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 3.00 (FC Barcelona) and 1.49 (Real Sociedad de Fútbol).",
+    "Top scorelines: 2-1 (7.6%), 3-1 (7.6%), 4-1 (5.7%), 2-2 (5.6%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: FC Barcelona has 9 home games and Real Sociedad de Fútbol 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-18T10:58:56.057Z",
+ "lockedAt": "2026-12-18T10:59:14.573Z",
+ "result": null
+}

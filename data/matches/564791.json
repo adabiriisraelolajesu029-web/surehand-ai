@@ -1,0 +1,353 @@
+{
+ "fixtureId": "564791",
+ "kickoffUtc": "2026-12-19T15:15:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "564791",
+   "kickoffUtc": "2026-12-19T15:15:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PD",
+    "name": "Primera Division",
+    "country": "Spain"
+   },
+   "home": {
+    "id": "95",
+    "name": "Valencia CF",
+    "short": "VAL"
+   },
+   "away": {
+    "id": "80",
+    "name": "RCD Espanyol de Barcelona",
+    "short": "ESP"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.623456790123457,
+   "awayGoals": 1.4320987654320987
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Club Atlético de Madrid",
+     "venue": "A",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "Getafe CF",
+     "venue": "A",
+     "gf": 3,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "CA Osasuna",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Rayo Vallecano de Madrid",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Real Madrid CF",
+     "venue": "H",
+     "gf": 0,
+     "ga": 3,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "RC Celta de Vigo",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Deportivo Alavés",
+     "venue": "A",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "Getafe CF",
+     "venue": "H",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "Athletic Club",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "RC Deportivo La Coruña",
+     "venue": "H",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 16,
+     "w": 4,
+     "d": 5,
+     "l": 7,
+     "gf": 15,
+     "ga": 23
+    },
+    "home": {
+     "p": 8,
+     "w": 0,
+     "d": 3,
+     "l": 5,
+     "gf": 4,
+     "ga": 15
+    },
+    "away": {
+     "p": 8,
+     "w": 4,
+     "d": 2,
+     "l": 2,
+     "gf": 11,
+     "ga": 8
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 16,
+     "w": 4,
+     "d": 6,
+     "l": 6,
+     "gf": 17,
+     "ga": 17
+    },
+    "home": {
+     "p": 8,
+     "w": 1,
+     "d": 4,
+     "l": 3,
+     "gf": 7,
+     "ga": 8
+    },
+    "away": {
+     "p": 8,
+     "w": 3,
+     "d": 2,
+     "l": 3,
+     "gf": 10,
+     "ga": 9
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-01-24",
+    "homeId": "95",
+    "awayId": "80",
+    "home": "Valencia CF",
+    "away": "RCD Espanyol de Barcelona",
+    "hg": 3,
+    "ag": 2
+   },
+   {
+    "date": "2025-09-23",
+    "homeId": "80",
+    "awayId": "95",
+    "home": "RCD Espanyol de Barcelona",
+    "away": "Valencia CF",
+    "hg": 2,
+    "ag": 2
+   },
+   {
+    "date": "2025-04-22",
+    "homeId": "95",
+    "awayId": "80",
+    "home": "Valencia CF",
+    "away": "RCD Espanyol de Barcelona",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "date": "2024-12-18",
+    "homeId": "80",
+    "awayId": "95",
+    "home": "RCD Espanyol de Barcelona",
+    "away": "Valencia CF",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "date": "2023-05-28",
+    "homeId": "95",
+    "awayId": "80",
+    "home": "Valencia CF",
+    "away": "RCD Espanyol de Barcelona",
+    "hg": 2,
+    "ag": 2
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "7672",
+    "name": "Umar Sadiq",
+    "team": "Valencia CF",
+    "pos": "Offence",
+    "apps": 9,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "9870",
+    "name": "Arnaut Danjuma",
+    "team": "Valencia CF",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "180218",
+    "name": "Roberto Fernández",
+    "team": "RCD Espanyol de Barcelona",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 8,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.123,
+   "draw": 0.276,
+   "awayWin": 0.601,
+   "pick": "A",
+   "confidence": 0.601,
+   "reasoning": "Poisson model: expected goals Valencia CF 0.46 vs RCD Espanyol de Barcelona 1.38, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Valencia CF at home: 0W-3D-5L, 4 scored and 15 conceded in 8 games.",
+    "RCD Espanyol de Barcelona away: 3W-2D-3L, 10 scored and 9 conceded in 8 games.",
+    "League averages this season: home teams 1.62 goals per game, away teams 1.43.",
+    "Recent league form (newest first): Valencia CF DWDWL, RCD Espanyol de Barcelona DDDWD (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Valencia CF has 8 home games and RCD Espanyol de Barcelona 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "180218",
+    "name": "Roberto Fernández",
+    "team": "RCD Espanyol de Barcelona",
+    "probability": 0.478,
+    "confidence": 0.383,
+    "reasoning": "8 of RCD Espanyol de Barcelona's 17 league goals this season (47%), applied to the 1.38 goals the model expects from them here.",
+    "evidence": [
+     "Roberto Fernández: 8 league goals in 16 appearances this season.",
+     "RCD Espanyol de Barcelona have scored 17 league goals in 16 games; the model expects 1.38 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "7672",
+    "name": "Umar Sadiq",
+    "team": "Valencia CF",
+    "probability": 0.088,
+    "confidence": 0.071,
+    "reasoning": "3 of Valencia CF's 15 league goals this season (20%), applied to the 0.46 goals the model expects from them here.",
+    "evidence": [
+     "Umar Sadiq: 3 league goals in 9 appearances this season.",
+     "Valencia CF have scored 15 league goals in 16 games; the model expects 0.46 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "9870",
+    "name": "Arnaut Danjuma",
+    "team": "Valencia CF",
+    "probability": 0.088,
+    "confidence": 0.071,
+    "reasoning": "3 of Valencia CF's 15 league goals this season (20%), applied to the 0.46 goals the model expects from them here.",
+    "evidence": [
+     "Arnaut Danjuma: 3 league goals in 15 appearances this season.",
+     "Valencia CF have scored 15 league goals in 16 games; the model expects 0.46 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "0-1",
+    "probability": 0.219
+   },
+   "alternatives": [
+    {
+     "score": "0-0",
+     "probability": 0.158
+    },
+    {
+     "score": "0-2",
+     "probability": 0.151
+    },
+    {
+     "score": "1-1",
+     "probability": 0.101
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "0–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 0.46 (Valencia CF) and 1.38 (RCD Espanyol de Barcelona).",
+    "Top scorelines: 0-1 (21.9%), 0-0 (15.8%), 0-2 (15.1%), 1-1 (10.1%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Valencia CF has 8 home games and RCD Espanyol de Barcelona 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-18T10:56:27.130Z",
+ "lockedAt": "2026-12-18T10:57:02.361Z",
+ "result": null
+}

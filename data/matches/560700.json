@@ -1,0 +1,355 @@
+{
+ "fixtureId": "560700",
+ "kickoffUtc": "2026-12-19T17:30:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "560700",
+   "kickoffUtc": "2026-12-19T17:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "64",
+    "name": "Liverpool FC",
+    "short": "LIV"
+   },
+   "away": {
+    "id": "73",
+    "name": "Tottenham Hotspur FC",
+    "short": "TOT"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.5533333333333332,
+   "awayGoals": 1.24
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Leeds United FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "Chelsea FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Sunderland AFC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Everton FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Manchester United FC",
+     "venue": "H",
+     "gf": 4,
+     "ga": 0,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Hull City AFC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Arsenal FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Fulham FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Sunderland AFC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Ipswich Town FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 15,
+     "w": 7,
+     "d": 5,
+     "l": 3,
+     "gf": 21,
+     "ga": 15
+    },
+    "home": {
+     "p": 8,
+     "w": 3,
+     "d": 3,
+     "l": 2,
+     "gf": 10,
+     "ga": 7
+    },
+    "away": {
+     "p": 7,
+     "w": 4,
+     "d": 2,
+     "l": 1,
+     "gf": 11,
+     "ga": 8
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 15,
+     "w": 5,
+     "d": 5,
+     "l": 5,
+     "gf": 16,
+     "ga": 15
+    },
+    "home": {
+     "p": 8,
+     "w": 3,
+     "d": 3,
+     "l": 2,
+     "gf": 11,
+     "ga": 8
+    },
+    "away": {
+     "p": 7,
+     "w": 2,
+     "d": 2,
+     "l": 3,
+     "gf": 5,
+     "ga": 7
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-03-15",
+    "homeId": "64",
+    "awayId": "73",
+    "home": "Liverpool FC",
+    "away": "Tottenham Hotspur FC",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "date": "2025-12-20",
+    "homeId": "73",
+    "awayId": "64",
+    "home": "Tottenham Hotspur FC",
+    "away": "Liverpool FC",
+    "hg": 1,
+    "ag": 2
+   },
+   {
+    "date": "2025-04-27",
+    "homeId": "64",
+    "awayId": "73",
+    "home": "Liverpool FC",
+    "away": "Tottenham Hotspur FC",
+    "hg": 5,
+    "ag": 1
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "6486",
+    "name": "Alexander Isak",
+    "team": "Liverpool FC",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 7,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "16347",
+    "name": "Dominik Szoboszlai",
+    "team": "Liverpool FC",
+    "pos": "Midfield",
+    "apps": 13,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "273423",
+    "name": "Víctor Muñoz",
+    "team": "Liverpool FC",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "19334",
+    "name": "Florian Wirtz",
+    "team": "Liverpool FC",
+    "pos": "Midfield",
+    "apps": 15,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "3992",
+    "name": "James Maddison",
+    "team": "Tottenham Hotspur FC",
+    "pos": "Midfield",
+    "apps": 12,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.418,
+   "draw": 0.363,
+   "awayWin": 0.219,
+   "pick": "H",
+   "confidence": 0.418,
+   "reasoning": "Poisson model: expected goals Liverpool FC 0.91 vs Tottenham Hotspur FC 0.57, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Liverpool FC at home: 3W-3D-2L, 10 scored and 7 conceded in 8 games.",
+    "Tottenham Hotspur FC away: 2W-2D-3L, 5 scored and 7 conceded in 7 games.",
+    "League averages this season: home teams 1.55 goals per game, away teams 1.24.",
+    "Recent league form (newest first): Liverpool FC DLWDW, Tottenham Hotspur FC LDDWW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Liverpool FC has 8 home games and Tottenham Hotspur FC 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "6486",
+    "name": "Alexander Isak",
+    "team": "Liverpool FC",
+    "probability": 0.261,
+    "confidence": 0.209,
+    "reasoning": "7 of Liverpool FC's 21 league goals this season (33%), applied to the 0.91 goals the model expects from them here.",
+    "evidence": [
+     "Alexander Isak: 7 league goals in 14 appearances this season.",
+     "Liverpool FC have scored 21 league goals in 15 games; the model expects 0.91 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "16347",
+    "name": "Dominik Szoboszlai",
+    "team": "Liverpool FC",
+    "probability": 0.121,
+    "confidence": 0.097,
+    "reasoning": "3 of Liverpool FC's 21 league goals this season (14%), applied to the 0.91 goals the model expects from them here.",
+    "evidence": [
+     "Dominik Szoboszlai: 3 league goals in 13 appearances this season.",
+     "Liverpool FC have scored 21 league goals in 15 games; the model expects 0.91 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "273423",
+    "name": "Víctor Muñoz",
+    "team": "Liverpool FC",
+    "probability": 0.121,
+    "confidence": 0.097,
+    "reasoning": "3 of Liverpool FC's 21 league goals this season (14%), applied to the 0.91 goals the model expects from them here.",
+    "evidence": [
+     "Víctor Muñoz: 3 league goals in 14 appearances this season.",
+     "Liverpool FC have scored 21 league goals in 15 games; the model expects 0.91 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "0-0",
+    "probability": 0.229
+   },
+   "alternatives": [
+    {
+     "score": "1-0",
+     "probability": 0.208
+    },
+    {
+     "score": "0-1",
+     "probability": 0.13
+    },
+    {
+     "score": "1-1",
+     "probability": 0.118
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "0–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 0.91 (Liverpool FC) and 0.57 (Tottenham Hotspur FC).",
+    "Top scorelines: 0-0 (22.9%), 1-0 (20.8%), 0-1 (13.0%), 1-1 (11.8%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Liverpool FC has 8 home games and Tottenham Hotspur FC 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-18T10:57:31.576Z",
+ "lockedAt": "2026-12-18T10:57:47.864Z",
+ "result": null
+}

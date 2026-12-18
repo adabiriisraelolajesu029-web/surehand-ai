@@ -1,0 +1,383 @@
+{
+ "fixtureId": "558481",
+ "kickoffUtc": "2026-12-19T19:45:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "558481",
+   "kickoffUtc": "2026-12-19T19:45:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "SA",
+    "name": "Serie A",
+    "country": "Italy"
+   },
+   "home": {
+    "id": "100",
+    "name": "AS Roma",
+    "short": "ROM"
+   },
+   "away": {
+    "id": "109",
+    "name": "Juventus FC",
+    "short": "JUV"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.6866666666666668,
+   "awayGoals": 1.38
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "SS Lazio",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Bologna FC 1909",
+     "venue": "A",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "AC Monza",
+     "venue": "H",
+     "gf": 4,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Parma Calcio 1913",
+     "venue": "A",
+     "gf": 5,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "US Sassuolo Calcio",
+     "venue": "H",
+     "gf": 3,
+     "ga": 0,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "AC Monza",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Udinese Calcio",
+     "venue": "H",
+     "gf": 4,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Como 1907",
+     "venue": "A",
+     "gf": 0,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Venezia FC",
+     "venue": "H",
+     "gf": 4,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "ACF Fiorentina",
+     "venue": "A",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 15,
+     "w": 10,
+     "d": 3,
+     "l": 2,
+     "gf": 41,
+     "ga": 14
+    },
+    "home": {
+     "p": 7,
+     "w": 6,
+     "d": 1,
+     "l": 0,
+     "gf": 21,
+     "ga": 5
+    },
+    "away": {
+     "p": 8,
+     "w": 4,
+     "d": 2,
+     "l": 2,
+     "gf": 20,
+     "ga": 9
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 15,
+     "w": 7,
+     "d": 3,
+     "l": 5,
+     "gf": 24,
+     "ga": 17
+    },
+    "home": {
+     "p": 8,
+     "w": 5,
+     "d": 1,
+     "l": 2,
+     "gf": 16,
+     "ga": 6
+    },
+    "away": {
+     "p": 7,
+     "w": 2,
+     "d": 2,
+     "l": 3,
+     "gf": 8,
+     "ga": 11
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-03-01",
+    "homeId": "100",
+    "awayId": "109",
+    "home": "AS Roma",
+    "away": "Juventus FC",
+    "hg": 3,
+    "ag": 3
+   },
+   {
+    "date": "2025-12-20",
+    "homeId": "109",
+    "awayId": "100",
+    "home": "Juventus FC",
+    "away": "AS Roma",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "date": "2025-04-06",
+    "homeId": "100",
+    "awayId": "109",
+    "home": "AS Roma",
+    "away": "Juventus FC",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "date": "2024-09-01",
+    "homeId": "109",
+    "awayId": "100",
+    "home": "Juventus FC",
+    "away": "AS Roma",
+    "hg": 0,
+    "ag": 0
+   },
+   {
+    "date": "2024-05-05",
+    "homeId": "100",
+    "awayId": "109",
+    "home": "AS Roma",
+    "away": "Juventus FC",
+    "hg": 1,
+    "ag": 1
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "7457",
+    "name": "Donyell Malen",
+    "team": "AS Roma",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 14,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "171121",
+    "name": "Matias Soule",
+    "team": "AS Roma",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "261273",
+    "name": "Rodrigo Mora",
+    "team": "AS Roma",
+    "pos": "Midfield",
+    "apps": 15,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "192382",
+    "name": "Niccolo Pisilli",
+    "team": "AS Roma",
+    "pos": "Midfield",
+    "apps": 15,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "133547",
+    "name": "Nick Woltemade",
+    "team": "Juventus FC",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "1106",
+    "name": "Bremer",
+    "team": "Juventus FC",
+    "pos": "Defence",
+    "apps": 15,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.781,
+   "draw": 0.142,
+   "awayWin": 0.077,
+   "pick": "H",
+   "confidence": 0.781,
+   "reasoning": "Poisson model: expected goals AS Roma 2.59 vs Juventus FC 0.69, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "AS Roma at home: 6W-1D-0L, 21 scored and 5 conceded in 7 games.",
+    "Juventus FC away: 2W-2D-3L, 8 scored and 11 conceded in 7 games.",
+    "League averages this season: home teams 1.69 goals per game, away teams 1.38.",
+    "Recent league form (newest first): AS Roma LLWWW, Juventus FC LWLWD (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: AS Roma has 7 home games and Juventus FC 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "7457",
+    "name": "Donyell Malen",
+    "team": "AS Roma",
+    "probability": 0.587,
+    "confidence": 0.4,
+    "reasoning": "14 of AS Roma's 41 league goals this season (34%), applied to the 2.59 goals the model expects from them here.",
+    "evidence": [
+     "Donyell Malen: 14 league goals in 14 appearances this season.",
+     "AS Roma have scored 41 league goals in 15 games; the model expects 2.59 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "171121",
+    "name": "Matias Soule",
+    "team": "AS Roma",
+    "probability": 0.271,
+    "confidence": 0.216,
+    "reasoning": "5 of AS Roma's 41 league goals this season (12%), applied to the 2.59 goals the model expects from them here.",
+    "evidence": [
+     "Matias Soule: 5 league goals in 15 appearances this season.",
+     "AS Roma have scored 41 league goals in 15 games; the model expects 2.59 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "261273",
+    "name": "Rodrigo Mora",
+    "team": "AS Roma",
+    "probability": 0.271,
+    "confidence": 0.216,
+    "reasoning": "5 of AS Roma's 41 league goals this season (12%), applied to the 2.59 goals the model expects from them here.",
+    "evidence": [
+     "Rodrigo Mora: 5 league goals in 15 appearances this season.",
+     "AS Roma have scored 41 league goals in 15 games; the model expects 2.59 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "2-0",
+    "probability": 0.127
+   },
+   "alternatives": [
+    {
+     "score": "3-0",
+     "probability": 0.109
+    },
+    {
+     "score": "1-0",
+     "probability": 0.098
+    },
+    {
+     "score": "2-1",
+     "probability": 0.087
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "2–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 2.59 (AS Roma) and 0.69 (Juventus FC).",
+    "Top scorelines: 2-0 (12.7%), 3-0 (10.9%), 1-0 (9.8%), 2-1 (8.7%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: AS Roma has 7 home games and Juventus FC 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-18T10:58:37.334Z",
+ "lockedAt": "2026-12-18T10:58:56.056Z",
+ "result": null
+}
