@@ -1,0 +1,347 @@
+{
+ "fixtureId": "564797",
+ "kickoffUtc": "2026-12-19T13:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "564797",
+   "kickoffUtc": "2026-12-19T13:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PD",
+    "name": "Primera Division",
+    "country": "Spain"
+   },
+   "home": {
+    "id": "559",
+    "name": "Sevilla FC",
+    "short": "SEV"
+   },
+   "away": {
+    "id": "5335",
+    "name": "Real Racing Club de Santander",
+    "short": "SAN"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.623456790123457,
+   "awayGoals": 1.4320987654320987
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Elche CF",
+     "venue": "A",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "Málaga CF",
+     "venue": "H",
+     "gf": 6,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Real Sociedad de Fútbol",
+     "venue": "A",
+     "gf": 4,
+     "ga": 2,
+     "res": "W"
+    },
+    {
+     "opp": "Real Betis Balompié",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Deportivo Alavés",
+     "venue": "H",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Real Betis Balompié",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "RC Deportivo La Coruña",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Levante UD",
+     "venue": "A",
+     "gf": 3,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Real Sociedad de Fútbol",
+     "venue": "H",
+     "gf": 3,
+     "ga": 2,
+     "res": "W"
+    },
+    {
+     "opp": "Málaga CF",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 16,
+     "w": 7,
+     "d": 5,
+     "l": 4,
+     "gf": 28,
+     "ga": 23
+    },
+    "home": {
+     "p": 8,
+     "w": 4,
+     "d": 2,
+     "l": 2,
+     "gf": 14,
+     "ga": 9
+    },
+    "away": {
+     "p": 8,
+     "w": 3,
+     "d": 3,
+     "l": 2,
+     "gf": 14,
+     "ga": 14
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 16,
+     "w": 6,
+     "d": 3,
+     "l": 7,
+     "gf": 25,
+     "ga": 36
+    },
+    "home": {
+     "p": 8,
+     "w": 4,
+     "d": 2,
+     "l": 2,
+     "gf": 15,
+     "ga": 15
+    },
+    "away": {
+     "p": 8,
+     "w": 2,
+     "d": 1,
+     "l": 5,
+     "gf": 10,
+     "ga": 21
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": []
+ },
+ "players": {
+  "home": [
+   {
+    "id": "213043",
+    "name": "Isaac",
+    "team": "Sevilla FC",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "81299",
+    "name": "Youssouf Fofana",
+    "team": "Sevilla FC",
+    "pos": "Midfield",
+    "apps": 13,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "127657",
+    "name": "Félix Correia",
+    "team": "Sevilla FC",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "31913",
+    "name": "Ruben Vargas",
+    "team": "Sevilla FC",
+    "pos": "Offence",
+    "apps": 10,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "265516",
+    "name": "Yassir Zabiri",
+    "team": "Real Racing Club de Santander",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 13,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "274546",
+    "name": "Pablo García",
+    "team": "Real Racing Club de Santander",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "25",
+    "name": "Canales",
+    "team": "Real Racing Club de Santander",
+    "pos": "Midfield",
+    "apps": 16,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.726,
+   "draw": 0.151,
+   "awayWin": 0.123,
+   "pick": "H",
+   "confidence": 0.726,
+   "reasoning": "Poisson model: expected goals Sevilla FC 2.80 vs Real Racing Club de Santander 1.11, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Sevilla FC at home: 4W-2D-2L, 14 scored and 9 conceded in 8 games.",
+    "Real Racing Club de Santander away: 2W-1D-5L, 10 scored and 21 conceded in 8 games.",
+    "League averages this season: home teams 1.62 goals per game, away teams 1.43.",
+    "Recent league form (newest first): Sevilla FC DWWDD, Real Racing Club de Santander DLWWW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Sevilla FC has 8 home games and Real Racing Club de Santander 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "265516",
+    "name": "Yassir Zabiri",
+    "team": "Real Racing Club de Santander",
+    "probability": 0.425,
+    "confidence": 0.34,
+    "reasoning": "13 of Real Racing Club de Santander's 25 league goals this season (50%), applied to the 1.11 goals the model expects from them here.",
+    "evidence": [
+     "Yassir Zabiri: 13 league goals in 16 appearances this season.",
+     "Real Racing Club de Santander have scored 25 league goals in 16 games; the model expects 1.11 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "213043",
+    "name": "Isaac",
+    "team": "Sevilla FC",
+    "probability": 0.394,
+    "confidence": 0.315,
+    "reasoning": "5 of Sevilla FC's 28 league goals this season (18%), applied to the 2.80 goals the model expects from them here.",
+    "evidence": [
+     "Isaac: 5 league goals in 15 appearances this season.",
+     "Sevilla FC have scored 28 league goals in 16 games; the model expects 2.80 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "81299",
+    "name": "Youssouf Fofana",
+    "team": "Sevilla FC",
+    "probability": 0.259,
+    "confidence": 0.208,
+    "reasoning": "3 of Sevilla FC's 28 league goals this season (11%), applied to the 2.80 goals the model expects from them here.",
+    "evidence": [
+     "Youssouf Fofana: 3 league goals in 13 appearances this season.",
+     "Sevilla FC have scored 28 league goals in 16 games; the model expects 2.80 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "2-1",
+    "probability": 0.087
+   },
+   "alternatives": [
+    {
+     "score": "3-1",
+     "probability": 0.082
+    },
+    {
+     "score": "2-0",
+     "probability": 0.079
+    },
+    {
+     "score": "3-0",
+     "probability": 0.074
+    }
+   ],
+   "confidence": 0.218,
+   "reasoning": "2–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 2.80 (Sevilla FC) and 1.11 (Real Racing Club de Santander).",
+    "Top scorelines: 2-1 (8.7%), 3-1 (8.2%), 2-0 (7.9%), 3-0 (7.4%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Sevilla FC has 8 home games and Real Racing Club de Santander 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-18T02:32:17.132Z",
+ "lockedAt": "2026-12-18T02:32:46.010Z",
+ "result": null
+}

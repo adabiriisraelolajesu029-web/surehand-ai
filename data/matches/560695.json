@@ -1,0 +1,384 @@
+{
+ "fixtureId": "560695",
+ "kickoffUtc": "2026-12-19T12:30:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "560695",
+   "kickoffUtc": "2026-12-19T12:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "402",
+    "name": "Brentford FC",
+    "short": "BRE"
+   },
+   "away": {
+    "id": "67",
+    "name": "Newcastle United FC",
+    "short": "NEW"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.5533333333333332,
+   "awayGoals": 1.24
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Fulham FC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Manchester City FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Arsenal FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Manchester United FC",
+     "venue": "A",
+     "gf": 4,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Everton FC",
+     "venue": "H",
+     "gf": 4,
+     "ga": 0,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Ipswich Town FC",
+     "venue": "A",
+     "gf": 3,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Sunderland AFC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "Manchester United FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Brighton & Hove Albion FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Arsenal FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 15,
+     "w": 6,
+     "d": 7,
+     "l": 2,
+     "gf": 28,
+     "ga": 13
+    },
+    "home": {
+     "p": 8,
+     "w": 4,
+     "d": 3,
+     "l": 1,
+     "gf": 16,
+     "ga": 5
+    },
+    "away": {
+     "p": 7,
+     "w": 2,
+     "d": 4,
+     "l": 1,
+     "gf": 12,
+     "ga": 8
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 15,
+     "w": 6,
+     "d": 4,
+     "l": 5,
+     "gf": 21,
+     "ga": 20
+    },
+    "home": {
+     "p": 8,
+     "w": 2,
+     "d": 3,
+     "l": 3,
+     "gf": 10,
+     "ga": 11
+    },
+    "away": {
+     "p": 7,
+     "w": 4,
+     "d": 1,
+     "l": 2,
+     "gf": 11,
+     "ga": 9
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-02-07",
+    "homeId": "67",
+    "awayId": "402",
+    "home": "Newcastle United FC",
+    "away": "Brentford FC",
+    "hg": 2,
+    "ag": 3
+   },
+   {
+    "date": "2025-11-09",
+    "homeId": "402",
+    "awayId": "67",
+    "home": "Brentford FC",
+    "away": "Newcastle United FC",
+    "hg": 3,
+    "ag": 1
+   },
+   {
+    "date": "2025-04-02",
+    "homeId": "67",
+    "awayId": "402",
+    "home": "Newcastle United FC",
+    "away": "Brentford FC",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "date": "2024-12-07",
+    "homeId": "402",
+    "awayId": "67",
+    "home": "Brentford FC",
+    "away": "Newcastle United FC",
+    "hg": 4,
+    "ag": 2
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "101910",
+    "name": "Keane Lewis-Potter",
+    "team": "Brentford FC",
+    "pos": "Defence",
+    "apps": 15,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "123286",
+    "name": "Kevin Schade",
+    "team": "Brentford FC",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "10000",
+    "name": "Vitaly Janelt",
+    "team": "Brentford FC",
+    "pos": "Midfield",
+    "apps": 14,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "138230",
+    "name": "Thiago",
+    "team": "Brentford FC",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "8076",
+    "name": "Harvey Barnes",
+    "team": "Newcastle United FC",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "166376",
+    "name": "Anthony Elanga",
+    "team": "Newcastle United FC",
+    "pos": "Offence",
+    "apps": 10,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "7798",
+    "name": "Joe Willock",
+    "team": "Newcastle United FC",
+    "pos": "Midfield",
+    "apps": 14,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.607,
+   "draw": 0.23,
+   "awayWin": 0.163,
+   "pick": "H",
+   "confidence": 0.607,
+   "reasoning": "Poisson model: expected goals Brentford FC 1.77 vs Newcastle United FC 0.79, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Brentford FC at home: 4W-3D-1L, 16 scored and 5 conceded in 8 games.",
+    "Newcastle United FC away: 4W-1D-2L, 11 scored and 9 conceded in 7 games.",
+    "League averages this season: home teams 1.55 goals per game, away teams 1.24.",
+    "Recent league form (newest first): Brentford FC WDDWW, Newcastle United FC WLWWD (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Brentford FC has 8 home games and Newcastle United FC 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "101910",
+    "name": "Keane Lewis-Potter",
+    "team": "Brentford FC",
+    "probability": 0.271,
+    "confidence": 0.217,
+    "reasoning": "5 of Brentford FC's 28 league goals this season (18%), applied to the 1.77 goals the model expects from them here.",
+    "evidence": [
+     "Keane Lewis-Potter: 5 league goals in 15 appearances this season.",
+     "Brentford FC have scored 28 league goals in 15 games; the model expects 1.77 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "123286",
+    "name": "Kevin Schade",
+    "team": "Brentford FC",
+    "probability": 0.223,
+    "confidence": 0.179,
+    "reasoning": "4 of Brentford FC's 28 league goals this season (14%), applied to the 1.77 goals the model expects from them here.",
+    "evidence": [
+     "Kevin Schade: 4 league goals in 15 appearances this season.",
+     "Brentford FC have scored 28 league goals in 15 games; the model expects 1.77 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "8076",
+    "name": "Harvey Barnes",
+    "team": "Newcastle United FC",
+    "probability": 0.202,
+    "confidence": 0.161,
+    "reasoning": "6 of Newcastle United FC's 21 league goals this season (29%), applied to the 0.79 goals the model expects from them here.",
+    "evidence": [
+     "Harvey Barnes: 6 league goals in 15 appearances this season.",
+     "Newcastle United FC have scored 21 league goals in 15 games; the model expects 0.79 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "1-0",
+    "probability": 0.137
+   },
+   "alternatives": [
+    {
+     "score": "2-0",
+     "probability": 0.121
+    },
+    {
+     "score": "1-1",
+     "probability": 0.108
+    },
+    {
+     "score": "2-1",
+     "probability": 0.096
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "1–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 1.77 (Brentford FC) and 0.79 (Newcastle United FC).",
+    "Top scorelines: 1-0 (13.7%), 2-0 (12.1%), 1-1 (10.8%), 2-1 (9.6%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Brentford FC has 8 home games and Newcastle United FC 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-18T02:31:44.387Z",
+ "lockedAt": "2026-12-18T02:32:17.132Z",
+ "result": null
+}
