@@ -2,7 +2,7 @@
  {
   "id": "560695",
   "kickoffUtc": "2026-12-19T12:30:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "PL",
    "name": "Premier League",
@@ -22,7 +22,7 @@
  {
   "id": "564797",
   "kickoffUtc": "2026-12-19T13:00:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "PD",
    "name": "Primera Division",
@@ -42,7 +42,7 @@
  {
   "id": "558480",
   "kickoffUtc": "2026-12-19T14:00:00.000Z",
-  "status": "scheduled",
+  "status": "live",
   "league": {
    "id": "SA",
    "name": "Serie A",
@@ -60,29 +60,9 @@
   }
  },
  {
-  "id": "565896",
-  "kickoffUtc": "2026-12-19T14:30:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "BL1",
-   "name": "Bundesliga",
-   "country": "Germany"
-  },
-  "home": {
-   "id": "3",
-   "name": "Bayer 04 Leverkusen",
-   "short": "B04"
-  },
-  "away": {
-   "id": "19",
-   "name": "Eintracht Frankfurt",
-   "short": "SGE"
-  }
- },
- {
   "id": "565899",
   "kickoffUtc": "2026-12-19T14:30:00.000Z",
-  "status": "scheduled",
+  "status": "live",
   "league": {
    "id": "BL1",
    "name": "Bundesliga",
@@ -100,9 +80,29 @@
   }
  },
  {
+  "id": "565896",
+  "kickoffUtc": "2026-12-19T14:30:00.000Z",
+  "status": "live",
+  "league": {
+   "id": "BL1",
+   "name": "Bundesliga",
+   "country": "Germany"
+  },
+  "home": {
+   "id": "3",
+   "name": "Bayer 04 Leverkusen",
+   "short": "B04"
+  },
+  "away": {
+   "id": "19",
+   "name": "Eintracht Frankfurt",
+   "short": "SGE"
+  }
+ },
+ {
   "id": "565901",
   "kickoffUtc": "2026-12-19T14:30:00.000Z",
-  "status": "scheduled",
+  "status": "live",
   "league": {
    "id": "BL1",
    "name": "Bundesliga",
@@ -122,7 +122,7 @@
  {
   "id": "565895",
   "kickoffUtc": "2026-12-19T14:30:00.000Z",
-  "status": "scheduled",
+  "status": "live",
   "league": {
    "id": "BL1",
    "name": "Bundesliga",
@@ -142,7 +142,7 @@
  {
   "id": "560698",
   "kickoffUtc": "2026-12-19T15:00:00.000Z",
-  "status": "scheduled",
+  "status": "live",
   "league": {
    "id": "PL",
    "name": "Premier League",
@@ -160,29 +160,9 @@
   }
  },
  {
-  "id": "560692",
-  "kickoffUtc": "2026-12-19T15:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "PL",
-   "name": "Premier League",
-   "country": "England"
-  },
-  "home": {
-   "id": "341",
-   "name": "Leeds United FC",
-   "short": "LEE"
-  },
-  "away": {
-   "id": "63",
-   "name": "Fulham FC",
-   "short": "FUL"
-  }
- },
- {
   "id": "560696",
   "kickoffUtc": "2026-12-19T15:00:00.000Z",
-  "status": "scheduled",
+  "status": "live",
   "league": {
    "id": "PL",
    "name": "Premier League",
@@ -200,9 +180,29 @@
   }
  },
  {
+  "id": "560692",
+  "kickoffUtc": "2026-12-19T15:00:00.000Z",
+  "status": "live",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "341",
+   "name": "Leeds United FC",
+   "short": "LEE"
+  },
+  "away": {
+   "id": "63",
+   "name": "Fulham FC",
+   "short": "FUL"
+  }
+ },
+ {
   "id": "564791",
   "kickoffUtc": "2026-12-19T15:15:00.000Z",
-  "status": "scheduled",
+  "status": "live",
   "league": {
    "id": "PD",
    "name": "Primera Division",
@@ -260,26 +260,6 @@
   }
  },
  {
-  "id": "565898",
-  "kickoffUtc": "2026-12-19T17:30:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "BL1",
-   "name": "Bundesliga",
-   "country": "Germany"
-  },
-  "home": {
-   "id": "721",
-   "name": "RB Leipzig",
-   "short": "RBL"
-  },
-  "away": {
-   "id": "4",
-   "name": "Borussia Dortmund",
-   "short": "BVB"
-  }
- },
- {
   "id": "560700",
   "kickoffUtc": "2026-12-19T17:30:00.000Z",
   "status": "scheduled",
@@ -297,6 +277,26 @@
    "id": "73",
    "name": "Tottenham Hotspur FC",
    "short": "TOT"
+  }
+ },
+ {
+  "id": "565898",
+  "kickoffUtc": "2026-12-19T17:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "BL1",
+   "name": "Bundesliga",
+   "country": "Germany"
+  },
+  "home": {
+   "id": "721",
+   "name": "RB Leipzig",
+   "short": "RBL"
+  },
+  "away": {
+   "id": "4",
+   "name": "Borussia Dortmund",
+   "short": "BVB"
   }
  },
  {

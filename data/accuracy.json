@@ -1,22 +1,44 @@
 {
- "settled": 365,
+ "settled": 367,
  "outcome": {
-  "n": 365,
-  "hit": 177,
-  "rate": 0.4849315068493151
+  "n": 367,
+  "hit": 178,
+  "rate": 0.48501362397820164
  },
  "correctScore": {
-  "n": 365,
+  "n": 367,
   "hit": 29,
-  "rate": 0.07945205479452055
+  "rate": 0.07901907356948229
  },
  "goalscorer": {
   "n": 6,
   "hit": 4,
   "rate": 0.6666666666666666
  },
- "updatedAt": "2026-12-19T10:31:29.394Z",
+ "updatedAt": "2026-12-19T15:45:05.881Z",
  "tracked": [
+  {
+   "match": "Sevilla FC v Real Racing Club de Santander",
+   "lockedAt": "2026-12-18T02:32:46.010Z",
+   "pick": "H",
+   "score": "2-1",
+   "actual": {
+    "home": 4,
+    "away": 0
+   },
+   "scorers": []
+  },
+  {
+   "match": "Brentford FC v Newcastle United FC",
+   "lockedAt": "2026-12-18T02:32:17.132Z",
+   "pick": "H",
+   "score": "1-0",
+   "actual": {
+    "home": 1,
+    "away": 4
+   },
+   "scorers": []
+  },
   {
    "match": "US Lecce v FC Internazionale Milano",
    "lockedAt": "2026-12-17T11:27:08.614Z",
@@ -1118,28 +1140,6 @@
    "actual": {
     "home": 3,
     "away": 1
-   },
-   "scorers": []
-  },
-  {
-   "match": "Eintracht Frankfurt v SV Werder Bremen",
-   "lockedAt": "2026-12-04T05:48:35.795Z",
-   "pick": "H",
-   "score": "1-1",
-   "actual": {
-    "home": 2,
-    "away": 1
-   },
-   "scorers": []
-  },
-  {
-   "match": "Frosinone Calcio v FC Internazionale Milano",
-   "lockedAt": "2026-12-04T05:47:58.484Z",
-   "pick": "H",
-   "score": "2-1",
-   "actual": {
-    "home": 4,
-    "away": 4
    },
    "scorers": []
   }
