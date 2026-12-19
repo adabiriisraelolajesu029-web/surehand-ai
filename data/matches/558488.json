@@ -1,0 +1,298 @@
+{
+ "fixtureId": "558488",
+ "kickoffUtc": "2026-12-20T14:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "558488",
+   "kickoffUtc": "2026-12-20T14:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "SA",
+    "name": "Serie A",
+    "country": "Italy"
+   },
+   "home": {
+    "id": "454",
+    "name": "Venezia FC",
+    "short": "VEN"
+   },
+   "away": {
+    "id": "5911",
+    "name": "AC Monza",
+    "short": "MON"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.6842105263157894,
+   "awayGoals": 1.4342105263157894
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Cagliari Calcio",
+     "venue": "A",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "US Sassuolo Calcio",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Bologna FC 1909",
+     "venue": "H",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "Juventus FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Udinese Calcio",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Juventus FC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Como 1907",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "AS Roma",
+     "venue": "A",
+     "gf": 0,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "ACF Fiorentina",
+     "venue": "H",
+     "gf": 3,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Atalanta BC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 15,
+     "w": 3,
+     "d": 2,
+     "l": 10,
+     "gf": 10,
+     "ga": 26
+    },
+    "home": {
+     "p": 8,
+     "w": 3,
+     "d": 1,
+     "l": 4,
+     "gf": 7,
+     "ga": 12
+    },
+    "away": {
+     "p": 7,
+     "w": 0,
+     "d": 1,
+     "l": 6,
+     "gf": 3,
+     "ga": 14
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 15,
+     "w": 5,
+     "d": 1,
+     "l": 9,
+     "gf": 24,
+     "ga": 30
+    },
+    "home": {
+     "p": 7,
+     "w": 4,
+     "d": 0,
+     "l": 3,
+     "gf": 14,
+     "ga": 9
+    },
+    "away": {
+     "p": 8,
+     "w": 1,
+     "d": 1,
+     "l": 6,
+     "gf": 10,
+     "ga": 21
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2025-04-12",
+    "homeId": "454",
+    "awayId": "5911",
+    "home": "Venezia FC",
+    "away": "AC Monza",
+    "hg": 1,
+    "ag": 0
+   },
+   {
+    "date": "2024-10-27",
+    "homeId": "5911",
+    "awayId": "454",
+    "home": "AC Monza",
+    "away": "Venezia FC",
+    "hg": 2,
+    "ag": 2
+   }
+  ]
+ },
+ "players": {
+  "home": [],
+  "away": [
+   {
+    "id": "252836",
+    "name": "Gustavo Varela",
+    "team": "AC Monza",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 12,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "265567",
+    "name": "Jay Robinson",
+    "team": "AC Monza",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.321,
+   "draw": 0.261,
+   "awayWin": 0.418,
+   "pick": "A",
+   "confidence": 0.418,
+   "reasoning": "Poisson model: expected goals Venezia FC 1.21 vs AC Monza 1.41, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Venezia FC at home: 3W-1D-4L, 7 scored and 12 conceded in 8 games.",
+    "AC Monza away: 1W-1D-6L, 10 scored and 21 conceded in 8 games.",
+    "League averages this season: home teams 1.68 goals per game, away teams 1.43.",
+    "Recent league form (newest first): Venezia FC DWDLW, AC Monza WWLWL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Venezia FC has 8 home games and AC Monza 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "252836",
+    "name": "Gustavo Varela",
+    "team": "AC Monza",
+    "probability": 0.507,
+    "confidence": 0.4,
+    "reasoning": "12 of AC Monza's 24 league goals this season (50%), applied to the 1.41 goals the model expects from them here.",
+    "evidence": [
+     "Gustavo Varela: 12 league goals in 14 appearances this season.",
+     "AC Monza have scored 24 league goals in 15 games; the model expects 1.41 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "265567",
+    "name": "Jay Robinson",
+    "team": "AC Monza",
+    "probability": 0.162,
+    "confidence": 0.13,
+    "reasoning": "3 of AC Monza's 24 league goals this season (13%), applied to the 1.41 goals the model expects from them here.",
+    "evidence": [
+     "Jay Robinson: 3 league goals in 15 appearances this season.",
+     "AC Monza have scored 24 league goals in 15 games; the model expects 1.41 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "1-1",
+    "probability": 0.124
+   },
+   "alternatives": [
+    {
+     "score": "0-1",
+     "probability": 0.103
+    },
+    {
+     "score": "1-0",
+     "probability": 0.088
+    },
+    {
+     "score": "1-2",
+     "probability": 0.088
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "1–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 1.21 (Venezia FC) and 1.41 (AC Monza).",
+    "Top scorelines: 1-1 (12.4%), 0-1 (10.3%), 1-0 (8.8%), 1-2 (8.8%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Venezia FC has 8 home games and AC Monza 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-19T02:25:50.432Z",
+ "lockedAt": "2026-12-19T02:26:08.991Z",
+ "result": null
+}

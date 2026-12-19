@@ -1,0 +1,383 @@
+{
+ "fixtureId": "558484",
+ "kickoffUtc": "2026-12-20T11:30:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "558484",
+   "kickoffUtc": "2026-12-20T11:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "SA",
+    "name": "Serie A",
+    "country": "Italy"
+   },
+   "home": {
+    "id": "99",
+    "name": "ACF Fiorentina",
+    "short": "FIO"
+   },
+   "away": {
+    "id": "103",
+    "name": "Bologna FC 1909",
+    "short": "BOL"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.6842105263157894,
+   "awayGoals": 1.4342105263157894
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Parma Calcio 1913",
+     "venue": "A",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "Cagliari Calcio",
+     "venue": "H",
+     "gf": 3,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Udinese Calcio",
+     "venue": "A",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "AC Monza",
+     "venue": "A",
+     "gf": 0,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Juventus FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Como 1907",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "AS Roma",
+     "venue": "H",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Venezia FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "Udinese Calcio",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Parma Calcio 1913",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 15,
+     "w": 3,
+     "d": 3,
+     "l": 9,
+     "gf": 20,
+     "ga": 31
+    },
+    "home": {
+     "p": 7,
+     "w": 1,
+     "d": 3,
+     "l": 3,
+     "gf": 10,
+     "ga": 14
+    },
+    "away": {
+     "p": 8,
+     "w": 2,
+     "d": 0,
+     "l": 6,
+     "gf": 10,
+     "ga": 17
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 15,
+     "w": 6,
+     "d": 4,
+     "l": 5,
+     "gf": 19,
+     "ga": 17
+    },
+    "home": {
+     "p": 7,
+     "w": 2,
+     "d": 3,
+     "l": 2,
+     "gf": 8,
+     "ga": 9
+    },
+    "away": {
+     "p": 8,
+     "w": 4,
+     "d": 1,
+     "l": 3,
+     "gf": 11,
+     "ga": 8
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-01-18",
+    "homeId": "103",
+    "awayId": "99",
+    "home": "Bologna FC 1909",
+    "away": "ACF Fiorentina",
+    "hg": 1,
+    "ag": 2
+   },
+   {
+    "date": "2025-10-26",
+    "homeId": "99",
+    "awayId": "103",
+    "home": "ACF Fiorentina",
+    "away": "Bologna FC 1909",
+    "hg": 2,
+    "ag": 2
+   },
+   {
+    "date": "2025-05-18",
+    "homeId": "99",
+    "awayId": "103",
+    "home": "ACF Fiorentina",
+    "away": "Bologna FC 1909",
+    "hg": 3,
+    "ag": 2
+   },
+   {
+    "date": "2024-12-15",
+    "homeId": "103",
+    "awayId": "99",
+    "home": "Bologna FC 1909",
+    "away": "ACF Fiorentina",
+    "hg": 1,
+    "ag": 0
+   },
+   {
+    "date": "2024-02-14",
+    "homeId": "103",
+    "awayId": "99",
+    "home": "Bologna FC 1909",
+    "away": "ACF Fiorentina",
+    "hg": 2,
+    "ag": 0
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "157538",
+    "name": "Mateo Pellegrino",
+    "team": "ACF Fiorentina",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "250304",
+    "name": "Franco Mastantuono",
+    "team": "ACF Fiorentina",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "246508",
+    "name": "Alieu Njie",
+    "team": "ACF Fiorentina",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "2040",
+    "name": "Federico Bernardeschi",
+    "team": "Bologna FC 1909",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "99013",
+    "name": "Tommaso Pobega",
+    "team": "Bologna FC 1909",
+    "pos": "Midfield",
+    "apps": 15,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "217678",
+    "name": "Samuel Mbangula",
+    "team": "Bologna FC 1909",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.19,
+   "draw": 0.231,
+   "awayWin": 0.58,
+   "pick": "A",
+   "confidence": 0.58,
+   "reasoning": "Poisson model: expected goals ACF Fiorentina 0.91 vs Bologna FC 1909 1.79, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "ACF Fiorentina at home: 1W-3D-3L, 10 scored and 14 conceded in 7 games.",
+    "Bologna FC 1909 away: 4W-1D-3L, 11 scored and 8 conceded in 8 games.",
+    "League averages this season: home teams 1.68 goals per game, away teams 1.43.",
+    "Recent league form (newest first): ACF Fiorentina LWLLD, Bologna FC 1909 LWDDW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: ACF Fiorentina has 7 home games and Bologna FC 1909 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "2040",
+    "name": "Federico Bernardeschi",
+    "team": "Bologna FC 1909",
+    "probability": 0.246,
+    "confidence": 0.197,
+    "reasoning": "3 of Bologna FC 1909's 19 league goals this season (16%), applied to the 1.79 goals the model expects from them here.",
+    "evidence": [
+     "Federico Bernardeschi: 3 league goals in 15 appearances this season.",
+     "Bologna FC 1909 have scored 19 league goals in 15 games; the model expects 1.79 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "99013",
+    "name": "Tommaso Pobega",
+    "team": "Bologna FC 1909",
+    "probability": 0.246,
+    "confidence": 0.197,
+    "reasoning": "3 of Bologna FC 1909's 19 league goals this season (16%), applied to the 1.79 goals the model expects from them here.",
+    "evidence": [
+     "Tommaso Pobega: 3 league goals in 15 appearances this season.",
+     "Bologna FC 1909 have scored 19 league goals in 15 games; the model expects 1.79 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "217678",
+    "name": "Samuel Mbangula",
+    "team": "Bologna FC 1909",
+    "probability": 0.246,
+    "confidence": 0.197,
+    "reasoning": "3 of Bologna FC 1909's 19 league goals this season (16%), applied to the 1.79 goals the model expects from them here.",
+    "evidence": [
+     "Samuel Mbangula: 3 league goals in 12 appearances this season.",
+     "Bologna FC 1909 have scored 19 league goals in 15 games; the model expects 1.79 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "0-1",
+    "probability": 0.12
+   },
+   "alternatives": [
+    {
+     "score": "1-1",
+     "probability": 0.11
+    },
+    {
+     "score": "0-2",
+     "probability": 0.107
+    },
+    {
+     "score": "1-2",
+     "probability": 0.098
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "0–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 0.91 (ACF Fiorentina) and 1.79 (Bologna FC 1909).",
+    "Top scorelines: 0-1 (12.0%), 1-1 (11.0%), 0-2 (10.7%), 1-2 (9.8%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: ACF Fiorentina has 7 home games and Bologna FC 1909 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-19T02:23:40.937Z",
+ "lockedAt": "2026-12-19T02:24:15.166Z",
+ "result": null
+}

@@ -1,0 +1,386 @@
+{
+ "fixtureId": "560693",
+ "kickoffUtc": "2026-12-20T14:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "560693",
+   "kickoffUtc": "2026-12-20T14:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "397",
+    "name": "Brighton & Hove Albion FC",
+    "short": "BHA"
+   },
+   "away": {
+    "id": "349",
+    "name": "Ipswich Town FC",
+    "short": "IPS"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.5533333333333332,
+   "awayGoals": 1.24
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Everton FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Nottingham Forest FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "AFC Bournemouth",
+     "venue": "A",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "Newcastle United FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "Hull City AFC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Newcastle United FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Leeds United FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Coventry City FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Aston Villa FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "Tottenham Hotspur FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 15,
+     "w": 8,
+     "d": 3,
+     "l": 4,
+     "gf": 28,
+     "ga": 11
+    },
+    "home": {
+     "p": 7,
+     "w": 5,
+     "d": 1,
+     "l": 1,
+     "gf": 17,
+     "ga": 3
+    },
+    "away": {
+     "p": 8,
+     "w": 3,
+     "d": 2,
+     "l": 3,
+     "gf": 11,
+     "ga": 8
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 15,
+     "w": 3,
+     "d": 3,
+     "l": 9,
+     "gf": 18,
+     "ga": 31
+    },
+    "home": {
+     "p": 7,
+     "w": 2,
+     "d": 2,
+     "l": 3,
+     "gf": 8,
+     "ga": 12
+    },
+    "away": {
+     "p": 8,
+     "w": 1,
+     "d": 1,
+     "l": 6,
+     "gf": 10,
+     "ga": 19
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2025-01-16",
+    "homeId": "349",
+    "awayId": "397",
+    "home": "Ipswich Town FC",
+    "away": "Brighton & Hove Albion FC",
+    "hg": 0,
+    "ag": 2
+   },
+   {
+    "date": "2024-09-14",
+    "homeId": "397",
+    "awayId": "349",
+    "home": "Brighton & Hove Albion FC",
+    "away": "Ipswich Town FC",
+    "hg": 0,
+    "ag": 0
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "8273",
+    "name": "Pascal Groß",
+    "team": "Brighton & Hove Albion FC",
+    "pos": "Midfield",
+    "apps": 15,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "264300",
+    "name": "Charalampos Kostoulas",
+    "team": "Brighton & Hove Albion FC",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "190851",
+    "name": "Jack Hinshelwood",
+    "team": "Brighton & Hove Albion FC",
+    "pos": "Midfield",
+    "apps": 10,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "145613",
+    "name": "Yasin Ayari",
+    "team": "Brighton & Hove Albion FC",
+    "pos": "Midfield",
+    "apps": 14,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "142075",
+    "name": "Maxim De Cuyper",
+    "team": "Brighton & Hove Albion FC",
+    "pos": "Midfield",
+    "apps": 15,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "246670",
+    "name": "Malick Yalcouyé",
+    "team": "Brighton & Hove Albion FC",
+    "pos": "Midfield",
+    "apps": 10,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "176628",
+    "name": "Emersonn",
+    "team": "Ipswich Town FC",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "99120",
+    "name": "Leif Davis",
+    "team": "Ipswich Town FC",
+    "pos": "Defence",
+    "apps": 15,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "4158",
+    "name": "Jack Clarke",
+    "team": "Ipswich Town FC",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.869,
+   "draw": 0.095,
+   "awayWin": 0.036,
+   "pick": "H",
+   "confidence": 0.8,
+   "reasoning": "Poisson model: expected goals Brighton & Hove Albion FC 3.00 vs Ipswich Town FC 0.49, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Brighton & Hove Albion FC at home: 5W-1D-1L, 17 scored and 3 conceded in 7 games.",
+    "Ipswich Town FC away: 1W-1D-6L, 10 scored and 19 conceded in 8 games.",
+    "League averages this season: home teams 1.55 goals per game, away teams 1.24.",
+    "Recent league form (newest first): Brighton & Hove Albion FC WDDLL, Ipswich Town FC LLLDL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Brighton & Hove Albion FC has 7 home games and Ipswich Town FC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "8273",
+    "name": "Pascal Groß",
+    "team": "Brighton & Hove Albion FC",
+    "probability": 0.415,
+    "confidence": 0.332,
+    "reasoning": "5 of Brighton & Hove Albion FC's 28 league goals this season (18%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Pascal Groß: 5 league goals in 15 appearances this season.",
+     "Brighton & Hove Albion FC have scored 28 league goals in 15 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "264300",
+    "name": "Charalampos Kostoulas",
+    "team": "Brighton & Hove Albion FC",
+    "probability": 0.349,
+    "confidence": 0.279,
+    "reasoning": "4 of Brighton & Hove Albion FC's 28 league goals this season (14%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Charalampos Kostoulas: 4 league goals in 15 appearances this season.",
+     "Brighton & Hove Albion FC have scored 28 league goals in 15 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "190851",
+    "name": "Jack Hinshelwood",
+    "team": "Brighton & Hove Albion FC",
+    "probability": 0.275,
+    "confidence": 0.22,
+    "reasoning": "3 of Brighton & Hove Albion FC's 28 league goals this season (11%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Jack Hinshelwood: 3 league goals in 10 appearances this season.",
+     "Brighton & Hove Albion FC have scored 28 league goals in 15 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "2-0",
+    "probability": 0.138
+   },
+   "alternatives": [
+    {
+     "score": "3-0",
+     "probability": 0.138
+    },
+    {
+     "score": "4-0",
+     "probability": 0.104
+    },
+    {
+     "score": "1-0",
+     "probability": 0.092
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "2–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 3.00 (Brighton & Hove Albion FC) and 0.49 (Ipswich Town FC).",
+    "Top scorelines: 2-0 (13.8%), 3-0 (13.8%), 4-0 (10.4%), 1-0 (9.2%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Brighton & Hove Albion FC has 7 home games and Ipswich Town FC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-19T02:25:01.036Z",
+ "lockedAt": "2026-12-19T02:25:34.701Z",
+ "result": null
+}

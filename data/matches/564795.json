@@ -1,0 +1,317 @@
+{
+ "fixtureId": "564795",
+ "kickoffUtc": "2026-12-20T13:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "564795",
+   "kickoffUtc": "2026-12-20T13:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PD",
+    "name": "Primera Division",
+    "country": "Spain"
+   },
+   "home": {
+    "id": "87",
+    "name": "Rayo Vallecano de Madrid",
+    "short": "RAY"
+   },
+   "away": {
+    "id": "84",
+    "name": "Málaga CF",
+    "short": "MAL"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.623456790123457,
+   "awayGoals": 1.4320987654320987
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Villarreal CF",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Athletic Club",
+     "venue": "H",
+     "gf": 0,
+     "ga": 5,
+     "res": "L"
+    },
+    {
+     "opp": "Levante UD",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Real Betis Balompié",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Valencia CF",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "FC Barcelona",
+     "venue": "H",
+     "gf": 0,
+     "ga": 6,
+     "res": "L"
+    },
+    {
+     "opp": "Sevilla FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 6,
+     "res": "L"
+    },
+    {
+     "opp": "Athletic Club",
+     "venue": "H",
+     "gf": 3,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "CA Osasuna",
+     "venue": "A",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "Real Racing Club de Santander",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 16,
+     "w": 5,
+     "d": 3,
+     "l": 8,
+     "gf": 18,
+     "ga": 30
+    },
+    "home": {
+     "p": 8,
+     "w": 4,
+     "d": 1,
+     "l": 3,
+     "gf": 11,
+     "ga": 14
+    },
+    "away": {
+     "p": 8,
+     "w": 1,
+     "d": 2,
+     "l": 5,
+     "gf": 7,
+     "ga": 16
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 16,
+     "w": 0,
+     "d": 5,
+     "l": 11,
+     "gf": 13,
+     "ga": 40
+    },
+    "home": {
+     "p": 8,
+     "w": 0,
+     "d": 3,
+     "l": 5,
+     "gf": 9,
+     "ga": 22
+    },
+    "away": {
+     "p": 8,
+     "w": 0,
+     "d": 2,
+     "l": 6,
+     "gf": 4,
+     "ga": 18
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": []
+ },
+ "players": {
+  "home": [
+   {
+    "id": "115175",
+    "name": "Sergio Camello",
+    "team": "Rayo Vallecano de Madrid",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 7,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "32312",
+    "name": "Álvaro García",
+    "team": "Rayo Vallecano de Madrid",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "133276",
+    "name": "Jorge de Frutos",
+    "team": "Rayo Vallecano de Madrid",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "221308",
+    "name": "Adrián",
+    "team": "Málaga CF",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 7,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.661,
+   "draw": 0.208,
+   "awayWin": 0.131,
+   "pick": "H",
+   "confidence": 0.661,
+   "reasoning": "Poisson model: expected goals Rayo Vallecano de Madrid 1.93 vs Málaga CF 0.72, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Rayo Vallecano de Madrid at home: 4W-1D-3L, 11 scored and 14 conceded in 8 games.",
+    "Málaga CF away: 0W-2D-6L, 4 scored and 18 conceded in 8 games.",
+    "League averages this season: home teams 1.62 goals per game, away teams 1.43.",
+    "Recent league form (newest first): Rayo Vallecano de Madrid LLWWL, Málaga CF LLLLL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Rayo Vallecano de Madrid has 8 home games and Málaga CF 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "115175",
+    "name": "Sergio Camello",
+    "team": "Rayo Vallecano de Madrid",
+    "probability": 0.528,
+    "confidence": 0.4,
+    "reasoning": "7 of Rayo Vallecano de Madrid's 18 league goals this season (39%), applied to the 1.93 goals the model expects from them here.",
+    "evidence": [
+     "Sergio Camello: 7 league goals in 15 appearances this season.",
+     "Rayo Vallecano de Madrid have scored 18 league goals in 16 games; the model expects 1.93 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "32312",
+    "name": "Álvaro García",
+    "team": "Rayo Vallecano de Madrid",
+    "probability": 0.349,
+    "confidence": 0.279,
+    "reasoning": "4 of Rayo Vallecano de Madrid's 18 league goals this season (22%), applied to the 1.93 goals the model expects from them here.",
+    "evidence": [
+     "Álvaro García: 4 league goals in 15 appearances this season.",
+     "Rayo Vallecano de Madrid have scored 18 league goals in 16 games; the model expects 1.93 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "133276",
+    "name": "Jorge de Frutos",
+    "team": "Rayo Vallecano de Madrid",
+    "probability": 0.349,
+    "confidence": 0.279,
+    "reasoning": "4 of Rayo Vallecano de Madrid's 18 league goals this season (22%), applied to the 1.93 goals the model expects from them here.",
+    "evidence": [
+     "Jorge de Frutos: 4 league goals in 14 appearances this season.",
+     "Rayo Vallecano de Madrid have scored 18 league goals in 16 games; the model expects 1.93 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "1-0",
+    "probability": 0.136
+   },
+   "alternatives": [
+    {
+     "score": "2-0",
+     "probability": 0.132
+    },
+    {
+     "score": "1-1",
+     "probability": 0.098
+    },
+    {
+     "score": "2-1",
+     "probability": 0.095
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "1–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 1.93 (Rayo Vallecano de Madrid) and 0.72 (Málaga CF).",
+    "Top scorelines: 1-0 (13.6%), 2-0 (13.2%), 1-1 (9.8%), 2-1 (9.5%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Rayo Vallecano de Madrid has 8 home games and Málaga CF 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-19T02:24:15.166Z",
+ "lockedAt": "2026-12-19T02:24:45.027Z",
+ "result": null
+}

@@ -1,22 +1,81 @@
 {
- "settled": 362,
+ "settled": 365,
  "outcome": {
-  "n": 362,
-  "hit": 174,
-  "rate": 0.48066298342541436
+  "n": 365,
+  "hit": 177,
+  "rate": 0.4849315068493151
  },
  "correctScore": {
-  "n": 362,
-  "hit": 28,
-  "rate": 0.07734806629834254
+  "n": 365,
+  "hit": 29,
+  "rate": 0.07945205479452055
  },
  "goalscorer": {
-  "n": 0,
-  "hit": 0,
-  "rate": null
+  "n": 6,
+  "hit": 4,
+  "rate": 0.6666666666666666
  },
- "updatedAt": "2026-12-18T16:40:33.069Z",
+ "updatedAt": "2026-12-19T02:27:11.053Z",
  "tracked": [
+  {
+   "match": "US Lecce v FC Internazionale Milano",
+   "lockedAt": "2026-12-17T11:27:08.614Z",
+   "pick": "A",
+   "score": "1-2",
+   "actual": {
+    "home": 1,
+    "away": 5
+   },
+   "scorers": [
+    {
+     "name": "Marcus Thuram-Ulien",
+     "hit": true
+    },
+    {
+     "name": "Francesco Esposito",
+     "hit": true
+    },
+    {
+     "name": "Lautaro Martínez",
+     "hit": false
+    }
+   ]
+  },
+  {
+   "match": "FC Bayern München v SV Werder Bremen",
+   "lockedAt": "2026-12-17T11:26:51.383Z",
+   "pick": "H",
+   "score": "2-0",
+   "actual": {
+    "home": 2,
+    "away": 0
+   },
+   "scorers": []
+  },
+  {
+   "match": "Frosinone Calcio v SS Lazio",
+   "lockedAt": "2026-12-17T11:26:19.413Z",
+   "pick": "A",
+   "score": "1-2",
+   "actual": {
+    "home": 2,
+    "away": 6
+   },
+   "scorers": [
+    {
+     "name": "Tijjani Noslin",
+     "hit": false
+    },
+    {
+     "name": "Davide Frattesi",
+     "hit": true
+    },
+    {
+     "name": "Gustav Isaksen",
+     "hit": true
+    }
+   ]
+  },
   {
    "match": "Hull City AFC v Tottenham Hotspur FC",
    "lockedAt": "2026-12-13T10:07:10.886Z",
@@ -1081,39 +1140,6 @@
    "actual": {
     "home": 4,
     "away": 4
-   },
-   "scorers": []
-  },
-  {
-   "match": "Lille OSC v AJ Auxerre",
-   "lockedAt": "2026-12-04T05:47:40.714Z",
-   "pick": "H",
-   "score": "2-0",
-   "actual": {
-    "home": 1,
-    "away": 1
-   },
-   "scorers": []
-  },
-  {
-   "match": "Rayo Vallecano de Madrid v Levante UD",
-   "lockedAt": "2026-12-04T05:47:08.853Z",
-   "pick": "H",
-   "score": "1-0",
-   "actual": {
-    "home": 2,
-    "away": 1
-   },
-   "scorers": []
-  },
-  {
-   "match": "Manchester United FC v Coventry City FC",
-   "lockedAt": "2026-12-04T05:46:13.117Z",
-   "pick": "H",
-   "score": "2-1",
-   "actual": {
-    "home": 3,
-    "away": 1
    },
    "scorers": []
   }
