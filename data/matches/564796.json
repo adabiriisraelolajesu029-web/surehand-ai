@@ -1,0 +1,357 @@
+{
+ "fixtureId": "564796",
+ "kickoffUtc": "2026-12-20T20:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "564796",
+   "kickoffUtc": "2026-12-20T20:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PD",
+    "name": "Primera Division",
+    "country": "Spain"
+   },
+   "home": {
+    "id": "560",
+    "name": "RC Deportivo La Coruña",
+    "short": "DEP"
+   },
+   "away": {
+    "id": "86",
+    "name": "Real Madrid CF",
+    "short": "RMA"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.623456790123457,
+   "awayGoals": 1.4320987654320987
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Athletic Club",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Real Racing Club de Santander",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "FC Barcelona",
+     "venue": "H",
+     "gf": 1,
+     "ga": 5,
+     "res": "L"
+    },
+    {
+     "opp": "Deportivo Alavés",
+     "venue": "A",
+     "gf": 1,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "RCD Espanyol de Barcelona",
+     "venue": "A",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    }
+   ],
+   "away": [
+    {
+     "opp": "CA Osasuna",
+     "venue": "H",
+     "gf": 5,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Athletic Club",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Real Sociedad de Fútbol",
+     "venue": "A",
+     "gf": 4,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Deportivo Alavés",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "RC Celta de Vigo",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 16,
+     "w": 4,
+     "d": 7,
+     "l": 5,
+     "gf": 20,
+     "ga": 24
+    },
+    "home": {
+     "p": 8,
+     "w": 2,
+     "d": 4,
+     "l": 2,
+     "gf": 10,
+     "ga": 12
+    },
+    "away": {
+     "p": 8,
+     "w": 2,
+     "d": 3,
+     "l": 3,
+     "gf": 10,
+     "ga": 12
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 17,
+     "w": 13,
+     "d": 1,
+     "l": 3,
+     "gf": 44,
+     "ga": 14
+    },
+    "home": {
+     "p": 8,
+     "w": 7,
+     "d": 0,
+     "l": 1,
+     "gf": 25,
+     "ga": 6
+    },
+    "away": {
+     "p": 9,
+     "w": 6,
+     "d": 1,
+     "l": 2,
+     "gf": 19,
+     "ga": 8
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": []
+ },
+ "players": {
+  "home": [
+   {
+    "id": "7801",
+    "name": "Pierre-Emerick Aubameyang",
+    "team": "RC Deportivo La Coruña",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 7,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "288836",
+    "name": "Nsongo Tonfack",
+    "team": "RC Deportivo La Coruña",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "3374",
+    "name": "Kylian Mbappé",
+    "team": "Real Madrid CF",
+    "pos": "Offence",
+    "apps": 17,
+    "goals": 15,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "125010",
+    "name": "Jude Bellingham",
+    "team": "Real Madrid CF",
+    "pos": "Midfield",
+    "apps": 16,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "169162",
+    "name": "Arda Guler",
+    "team": "Real Madrid CF",
+    "pos": "Midfield",
+    "apps": 17,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "247061",
+    "name": "Carlos Espí",
+    "team": "Real Madrid CF",
+    "pos": "Offence",
+    "apps": 17,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "1556",
+    "name": "Vinicius Junior",
+    "team": "Real Madrid CF",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "277484",
+    "name": "Yan Diomandé",
+    "team": "Real Madrid CF",
+    "pos": "Offence",
+    "apps": 17,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.099,
+   "draw": 0.172,
+   "awayWin": 0.73,
+   "pick": "A",
+   "confidence": 0.73,
+   "reasoning": "Poisson model: expected goals RC Deportivo La Coruña 0.70 vs Real Madrid CF 2.26, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "RC Deportivo La Coruña at home: 2W-4D-2L, 10 scored and 12 conceded in 8 games.",
+    "Real Madrid CF away: 6W-1D-2L, 19 scored and 8 conceded in 9 games.",
+    "League averages this season: home teams 1.62 goals per game, away teams 1.43.",
+    "Recent league form (newest first): RC Deportivo La Coruña DWLLD, Real Madrid CF WDWLW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: RC Deportivo La Coruña has 8 home games and Real Madrid CF 9 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "3374",
+    "name": "Kylian Mbappé",
+    "team": "Real Madrid CF",
+    "probability": 0.538,
+    "confidence": 0.4,
+    "reasoning": "15 of Real Madrid CF's 44 league goals this season (34%), applied to the 2.26 goals the model expects from them here.",
+    "evidence": [
+     "Kylian Mbappé: 15 league goals in 17 appearances this season.",
+     "Real Madrid CF have scored 44 league goals in 17 games; the model expects 2.26 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "125010",
+    "name": "Jude Bellingham",
+    "team": "Real Madrid CF",
+    "probability": 0.227,
+    "confidence": 0.182,
+    "reasoning": "5 of Real Madrid CF's 44 league goals this season (11%), applied to the 2.26 goals the model expects from them here.",
+    "evidence": [
+     "Jude Bellingham: 5 league goals in 16 appearances this season.",
+     "Real Madrid CF have scored 44 league goals in 17 games; the model expects 2.26 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "169162",
+    "name": "Arda Guler",
+    "team": "Real Madrid CF",
+    "probability": 0.227,
+    "confidence": 0.182,
+    "reasoning": "5 of Real Madrid CF's 44 league goals this season (11%), applied to the 2.26 goals the model expects from them here.",
+    "evidence": [
+     "Arda Guler: 5 league goals in 17 appearances this season.",
+     "Real Madrid CF have scored 44 league goals in 17 games; the model expects 2.26 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "0-2",
+    "probability": 0.133
+   },
+   "alternatives": [
+    {
+     "score": "0-1",
+     "probability": 0.117
+    },
+    {
+     "score": "0-3",
+     "probability": 0.1
+    },
+    {
+     "score": "1-2",
+     "probability": 0.092
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "0–2 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 0.70 (RC Deportivo La Coruña) and 2.26 (Real Madrid CF).",
+    "Top scorelines: 0-2 (13.3%), 0-1 (11.7%), 0-3 (10.0%), 1-2 (9.2%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: RC Deportivo La Coruña has 8 home games and Real Madrid CF 9 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-19T10:30:44.887Z",
+ "lockedAt": "2026-12-19T10:31:03.547Z",
+ "result": null
+}

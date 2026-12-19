@@ -1,0 +1,325 @@
+{
+ "fixtureId": "565893",
+ "kickoffUtc": "2026-12-20T18:30:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "565893",
+   "kickoffUtc": "2026-12-20T18:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "BL1",
+    "name": "Bundesliga",
+    "country": "Germany"
+   },
+   "home": {
+    "id": "6",
+    "name": "FC Schalke 04",
+    "short": "S04"
+   },
+   "away": {
+    "id": "18",
+    "name": "Borussia Mönchengladbach",
+    "short": "BMG"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 2.0762711864406778,
+   "awayGoals": 1.4067796610169492
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Hamburger SV",
+     "venue": "A",
+     "gf": 3,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Borussia Dortmund",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "SC Paderborn 07",
+     "venue": "A",
+     "gf": 1,
+     "ga": 8,
+     "res": "L"
+    },
+    {
+     "opp": "VfB Stuttgart",
+     "venue": "H",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "TSG 1899 Hoffenheim",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Eintracht Frankfurt",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "Bayer 04 Leverkusen",
+     "venue": "A",
+     "gf": 1,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "SV Werder Bremen",
+     "venue": "A",
+     "gf": 3,
+     "ga": 3,
+     "res": "D"
+    },
+    {
+     "opp": "Borussia Dortmund",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "Hamburger SV",
+     "venue": "A",
+     "gf": 1,
+     "ga": 3,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 13,
+     "w": 2,
+     "d": 4,
+     "l": 7,
+     "gf": 9,
+     "ga": 21
+    },
+    "home": {
+     "p": 6,
+     "w": 0,
+     "d": 3,
+     "l": 3,
+     "gf": 0,
+     "ga": 4
+    },
+    "away": {
+     "p": 7,
+     "w": 2,
+     "d": 1,
+     "l": 4,
+     "gf": 9,
+     "ga": 17
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 13,
+     "w": 1,
+     "d": 3,
+     "l": 9,
+     "gf": 18,
+     "ga": 34
+    },
+    "home": {
+     "p": 6,
+     "w": 0,
+     "d": 2,
+     "l": 4,
+     "gf": 9,
+     "ga": 13
+    },
+    "away": {
+     "p": 7,
+     "w": 1,
+     "d": 1,
+     "l": 5,
+     "gf": 9,
+     "ga": 21
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2023-02-04",
+    "homeId": "18",
+    "awayId": "6",
+    "home": "Borussia Mönchengladbach",
+    "away": "FC Schalke 04",
+    "hg": 0,
+    "ag": 0
+   },
+   {
+    "date": "2022-08-13",
+    "homeId": "6",
+    "awayId": "18",
+    "home": "FC Schalke 04",
+    "away": "Borussia Mönchengladbach",
+    "hg": 2,
+    "ag": 2
+   },
+   {
+    "date": "2021-03-20",
+    "homeId": "6",
+    "awayId": "18",
+    "home": "FC Schalke 04",
+    "away": "Borussia Mönchengladbach",
+    "hg": 0,
+    "ag": 3
+   },
+   {
+    "date": "2020-11-28",
+    "homeId": "18",
+    "awayId": "6",
+    "home": "Borussia Mönchengladbach",
+    "away": "FC Schalke 04",
+    "hg": 4,
+    "ag": 1
+   },
+   {
+    "date": "2020-01-17",
+    "homeId": "6",
+    "awayId": "18",
+    "home": "FC Schalke 04",
+    "away": "Borussia Mönchengladbach",
+    "hg": 2,
+    "ag": 0
+   }
+  ]
+ },
+ "players": {
+  "home": [],
+  "away": [
+   {
+    "id": "82442",
+    "name": "Joseph Scally",
+    "team": "Borussia Mönchengladbach",
+    "pos": "Defence",
+    "apps": 13,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "282450",
+    "name": "Wael Mohya",
+    "team": "Borussia Mönchengladbach",
+    "pos": "Midfield",
+    "apps": 13,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.205,
+   "draw": 0.394,
+   "awayWin": 0.401,
+   "pick": "A",
+   "confidence": 0.401,
+   "reasoning": "Poisson model: expected goals FC Schalke 04 0.48 vs Borussia Mönchengladbach 0.80, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "FC Schalke 04 at home: 0W-3D-3L, 0 scored and 4 conceded in 6 games.",
+    "Borussia Mönchengladbach away: 1W-1D-5L, 9 scored and 21 conceded in 7 games.",
+    "League averages this season: home teams 2.08 goals per game, away teams 1.41.",
+    "Recent league form (newest first): FC Schalke 04 WLLDL, Borussia Mönchengladbach DLDLL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: FC Schalke 04 has 6 home games and Borussia Mönchengladbach 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "82442",
+    "name": "Joseph Scally",
+    "team": "Borussia Mönchengladbach",
+    "probability": 0.163,
+    "confidence": 0.131,
+    "reasoning": "4 of Borussia Mönchengladbach's 18 league goals this season (22%), applied to the 0.80 goals the model expects from them here.",
+    "evidence": [
+     "Joseph Scally: 4 league goals in 13 appearances this season.",
+     "Borussia Mönchengladbach have scored 18 league goals in 13 games; the model expects 0.80 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "282450",
+    "name": "Wael Mohya",
+    "team": "Borussia Mönchengladbach",
+    "probability": 0.163,
+    "confidence": 0.131,
+    "reasoning": "4 of Borussia Mönchengladbach's 18 league goals this season (22%), applied to the 0.80 goals the model expects from them here.",
+    "evidence": [
+     "Wael Mohya: 4 league goals in 13 appearances this season.",
+     "Borussia Mönchengladbach have scored 18 league goals in 13 games; the model expects 0.80 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "0-0",
+    "probability": 0.276
+   },
+   "alternatives": [
+    {
+     "score": "0-1",
+     "probability": 0.222
+    },
+    {
+     "score": "1-0",
+     "probability": 0.134
+    },
+    {
+     "score": "1-1",
+     "probability": 0.107
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "0–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 0.48 (FC Schalke 04) and 0.80 (Borussia Mönchengladbach).",
+    "Top scorelines: 0-0 (27.6%), 0-1 (22.2%), 1-0 (13.4%), 1-1 (10.7%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: FC Schalke 04 has 6 home games and Borussia Mönchengladbach 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-19T10:30:07.779Z",
+ "lockedAt": "2026-12-19T10:30:26.293Z",
+ "result": null
+}

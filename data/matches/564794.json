@@ -1,0 +1,393 @@
+{
+ "fixtureId": "564794",
+ "kickoffUtc": "2026-12-20T15:15:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "564794",
+   "kickoffUtc": "2026-12-20T15:15:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PD",
+    "name": "Primera Division",
+    "country": "Spain"
+   },
+   "home": {
+    "id": "558",
+    "name": "RC Celta de Vigo",
+    "short": "CEL"
+   },
+   "away": {
+    "id": "78",
+    "name": "Club Atlético de Madrid",
+    "short": "ATL"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.623456790123457,
+   "awayGoals": 1.4320987654320987
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "RCD Espanyol de Barcelona",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "FC Barcelona",
+     "venue": "A",
+     "gf": 1,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Villarreal CF",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Real Madrid CF",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Levante UD",
+     "venue": "H",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Valencia CF",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "Real Betis Balompié",
+     "venue": "H",
+     "gf": 5,
+     "ga": 6,
+     "res": "L"
+    },
+    {
+     "opp": "FC Barcelona",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Elche CF",
+     "venue": "A",
+     "gf": 3,
+     "ga": 2,
+     "res": "W"
+    },
+    {
+     "opp": "Getafe CF",
+     "venue": "A",
+     "gf": 3,
+     "ga": 0,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 16,
+     "w": 2,
+     "d": 8,
+     "l": 6,
+     "gf": 14,
+     "ga": 19
+    },
+    "home": {
+     "p": 8,
+     "w": 2,
+     "d": 3,
+     "l": 3,
+     "gf": 10,
+     "ga": 8
+    },
+    "away": {
+     "p": 8,
+     "w": 0,
+     "d": 5,
+     "l": 3,
+     "gf": 4,
+     "ga": 11
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 17,
+     "w": 11,
+     "d": 2,
+     "l": 4,
+     "gf": 37,
+     "ga": 22
+    },
+    "home": {
+     "p": 8,
+     "w": 4,
+     "d": 2,
+     "l": 2,
+     "gf": 19,
+     "ga": 13
+    },
+    "away": {
+     "p": 9,
+     "w": 7,
+     "d": 0,
+     "l": 2,
+     "gf": 18,
+     "ga": 9
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-05-09",
+    "homeId": "78",
+    "awayId": "558",
+    "home": "Club Atlético de Madrid",
+    "away": "RC Celta de Vigo",
+    "hg": 0,
+    "ag": 1
+   },
+   {
+    "date": "2025-10-05",
+    "homeId": "558",
+    "awayId": "78",
+    "home": "RC Celta de Vigo",
+    "away": "Club Atlético de Madrid",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "date": "2025-02-15",
+    "homeId": "78",
+    "awayId": "558",
+    "home": "Club Atlético de Madrid",
+    "away": "RC Celta de Vigo",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "date": "2024-09-26",
+    "homeId": "558",
+    "awayId": "78",
+    "home": "RC Celta de Vigo",
+    "away": "Club Atlético de Madrid",
+    "hg": 0,
+    "ag": 1
+   },
+   {
+    "date": "2024-05-12",
+    "homeId": "78",
+    "awayId": "558",
+    "home": "Club Atlético de Madrid",
+    "away": "RC Celta de Vigo",
+    "hg": 1,
+    "ag": 0
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "83406",
+    "name": "Ferran Jutglà",
+    "team": "RC Celta de Vigo",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "188859",
+    "name": "Pablo Duran",
+    "team": "RC Celta de Vigo",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "16739",
+    "name": "Alejandro Grimaldo",
+    "team": "Club Atlético de Madrid",
+    "pos": "Defence",
+    "apps": 17,
+    "goals": 8,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "213278",
+    "name": "Álex Baena",
+    "team": "Club Atlético de Madrid",
+    "pos": "Midfield",
+    "apps": 16,
+    "goals": 7,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "171964",
+    "name": "Giuliano Simeone",
+    "team": "Club Atlético de Madrid",
+    "pos": "Offence",
+    "apps": 17,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "8924",
+    "name": "Jonathan David",
+    "team": "Club Atlético de Madrid",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "213217",
+    "name": "Kang-in Lee",
+    "team": "Club Atlético de Madrid",
+    "pos": "Midfield",
+    "apps": 17,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.202,
+   "draw": 0.267,
+   "awayWin": 0.531,
+   "pick": "A",
+   "confidence": 0.531,
+   "reasoning": "Poisson model: expected goals RC Celta de Vigo 0.79 vs Club Atlético de Madrid 1.46, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "RC Celta de Vigo at home: 2W-3D-3L, 10 scored and 8 conceded in 8 games.",
+    "Club Atlético de Madrid away: 7W-0D-2L, 18 scored and 9 conceded in 9 games.",
+    "League averages this season: home teams 1.62 goals per game, away teams 1.43.",
+    "Recent league form (newest first): RC Celta de Vigo DLLLD, Club Atlético de Madrid DLLWW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: RC Celta de Vigo has 8 home games and Club Atlético de Madrid 9 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "16739",
+    "name": "Alejandro Grimaldo",
+    "team": "Club Atlético de Madrid",
+    "probability": 0.27,
+    "confidence": 0.216,
+    "reasoning": "8 of Club Atlético de Madrid's 37 league goals this season (22%), applied to the 1.46 goals the model expects from them here.",
+    "evidence": [
+     "Alejandro Grimaldo: 8 league goals in 17 appearances this season.",
+     "Club Atlético de Madrid have scored 37 league goals in 17 games; the model expects 1.46 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "213278",
+    "name": "Álex Baena",
+    "team": "Club Atlético de Madrid",
+    "probability": 0.241,
+    "confidence": 0.193,
+    "reasoning": "7 of Club Atlético de Madrid's 37 league goals this season (19%), applied to the 1.46 goals the model expects from them here.",
+    "evidence": [
+     "Álex Baena: 7 league goals in 16 appearances this season.",
+     "Club Atlético de Madrid have scored 37 league goals in 17 games; the model expects 1.46 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "171964",
+    "name": "Giuliano Simeone",
+    "team": "Club Atlético de Madrid",
+    "probability": 0.179,
+    "confidence": 0.143,
+    "reasoning": "5 of Club Atlético de Madrid's 37 league goals this season (14%), applied to the 1.46 goals the model expects from them here.",
+    "evidence": [
+     "Giuliano Simeone: 5 league goals in 17 appearances this season.",
+     "Club Atlético de Madrid have scored 37 league goals in 17 games; the model expects 1.46 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "0-1",
+    "probability": 0.155
+   },
+   "alternatives": [
+    {
+     "score": "1-1",
+     "probability": 0.121
+    },
+    {
+     "score": "0-2",
+     "probability": 0.113
+    },
+    {
+     "score": "0-0",
+     "probability": 0.106
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "0–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 0.79 (RC Celta de Vigo) and 1.46 (Club Atlético de Madrid).",
+    "Top scorelines: 0-1 (15.5%), 1-1 (12.1%), 0-2 (11.3%), 0-0 (10.6%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: RC Celta de Vigo has 8 home games and Club Atlético de Madrid 9 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-19T10:27:40.983Z",
+ "lockedAt": "2026-12-19T10:28:12.774Z",
+ "result": null
+}

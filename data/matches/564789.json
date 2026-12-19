@@ -1,0 +1,354 @@
+{
+ "fixtureId": "564789",
+ "kickoffUtc": "2026-12-20T17:30:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "564789",
+   "kickoffUtc": "2026-12-20T17:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PD",
+    "name": "Primera Division",
+    "country": "Spain"
+   },
+   "home": {
+    "id": "82",
+    "name": "Getafe CF",
+    "short": "GET"
+   },
+   "away": {
+    "id": "88",
+    "name": "Levante UD",
+    "short": "LEV"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.623456790123457,
+   "awayGoals": 1.4320987654320987
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Real Sociedad de Fútbol",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Valencia CF",
+     "venue": "H",
+     "gf": 0,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "RCD Espanyol de Barcelona",
+     "venue": "A",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "Club Atlético de Madrid",
+     "venue": "H",
+     "gf": 0,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Villarreal CF",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Deportivo Alavés",
+     "venue": "H",
+     "gf": 3,
+     "ga": 3,
+     "res": "D"
+    },
+    {
+     "opp": "Rayo Vallecano de Madrid",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Real Racing Club de Santander",
+     "venue": "H",
+     "gf": 1,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Elche CF",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "RC Celta de Vigo",
+     "venue": "A",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 16,
+     "w": 3,
+     "d": 4,
+     "l": 9,
+     "gf": 8,
+     "ga": 26
+    },
+    "home": {
+     "p": 8,
+     "w": 3,
+     "d": 3,
+     "l": 2,
+     "gf": 8,
+     "ga": 10
+    },
+    "away": {
+     "p": 8,
+     "w": 0,
+     "d": 1,
+     "l": 7,
+     "gf": 0,
+     "ga": 16
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 16,
+     "w": 2,
+     "d": 7,
+     "l": 7,
+     "gf": 22,
+     "ga": 30
+    },
+    "home": {
+     "p": 8,
+     "w": 2,
+     "d": 3,
+     "l": 3,
+     "gf": 18,
+     "ga": 19
+    },
+    "away": {
+     "p": 8,
+     "w": 0,
+     "d": 4,
+     "l": 4,
+     "gf": 4,
+     "ga": 11
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-04-13",
+    "homeId": "88",
+    "awayId": "82",
+    "home": "Levante UD",
+    "away": "Getafe CF",
+    "hg": 1,
+    "ag": 0
+   },
+   {
+    "date": "2025-09-27",
+    "homeId": "82",
+    "awayId": "88",
+    "home": "Getafe CF",
+    "away": "Levante UD",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "date": "2022-02-04",
+    "homeId": "82",
+    "awayId": "88",
+    "home": "Getafe CF",
+    "away": "Levante UD",
+    "hg": 3,
+    "ag": 0
+   },
+   {
+    "date": "2021-10-16",
+    "homeId": "88",
+    "awayId": "82",
+    "home": "Levante UD",
+    "away": "Getafe CF",
+    "hg": 0,
+    "ag": 0
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "152458",
+    "name": "Martin Satriano",
+    "team": "Getafe CF",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "180282",
+    "name": "Brugui",
+    "team": "Levante UD",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "156746",
+    "name": "Iván Romero",
+    "team": "Levante UD",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "212769",
+    "name": "Petar Ratkov",
+    "team": "Levante UD",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.35,
+   "draw": 0.361,
+   "awayWin": 0.288,
+   "pick": "D",
+   "confidence": 0.361,
+   "reasoning": "Poisson model: expected goals Getafe CF 0.82 vs Levante UD 0.71, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Getafe CF at home: 3W-3D-2L, 8 scored and 10 conceded in 8 games.",
+    "Levante UD away: 0W-4D-4L, 4 scored and 11 conceded in 8 games.",
+    "League averages this season: home teams 1.62 goals per game, away teams 1.43.",
+    "Recent league form (newest first): Getafe CF LLDLL, Levante UD DLLDD (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Getafe CF has 8 home games and Levante UD 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "152458",
+    "name": "Martin Satriano",
+    "team": "Getafe CF",
+    "probability": 0.265,
+    "confidence": 0.212,
+    "reasoning": "3 of Getafe CF's 8 league goals this season (38%), applied to the 0.82 goals the model expects from them here.",
+    "evidence": [
+     "Martin Satriano: 3 league goals in 16 appearances this season.",
+     "Getafe CF have scored 8 league goals in 16 games; the model expects 0.82 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "180282",
+    "name": "Brugui",
+    "team": "Levante UD",
+    "probability": 0.15,
+    "confidence": 0.12,
+    "reasoning": "5 of Levante UD's 22 league goals this season (23%), applied to the 0.71 goals the model expects from them here.",
+    "evidence": [
+     "Brugui: 5 league goals in 15 appearances this season.",
+     "Levante UD have scored 22 league goals in 16 games; the model expects 0.71 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "156746",
+    "name": "Iván Romero",
+    "team": "Levante UD",
+    "probability": 0.122,
+    "confidence": 0.097,
+    "reasoning": "4 of Levante UD's 22 league goals this season (18%), applied to the 0.71 goals the model expects from them here.",
+    "evidence": [
+     "Iván Romero: 4 league goals in 16 appearances this season.",
+     "Levante UD have scored 22 league goals in 16 games; the model expects 0.71 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "0-0",
+    "probability": 0.215
+   },
+   "alternatives": [
+    {
+     "score": "1-0",
+     "probability": 0.177
+    },
+    {
+     "score": "0-1",
+     "probability": 0.154
+    },
+    {
+     "score": "1-1",
+     "probability": 0.126
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "0–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 0.82 (Getafe CF) and 0.71 (Levante UD).",
+    "Top scorelines: 0-0 (21.5%), 1-0 (17.7%), 0-1 (15.4%), 1-1 (12.6%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Getafe CF has 8 home games and Levante UD 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-19T10:29:49.059Z",
+ "lockedAt": "2026-12-19T10:30:07.779Z",
+ "result": null
+}

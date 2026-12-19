@@ -1,0 +1,393 @@
+{
+ "fixtureId": "558483",
+ "kickoffUtc": "2026-12-20T19:45:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "558483",
+   "kickoffUtc": "2026-12-20T19:45:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "SA",
+    "name": "Serie A",
+    "country": "Italy"
+   },
+   "home": {
+    "id": "102",
+    "name": "Atalanta BC",
+    "short": "ATA"
+   },
+   "away": {
+    "id": "113",
+    "name": "SSC Napoli",
+    "short": "NAP"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.6842105263157894,
+   "awayGoals": 1.4342105263157894
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Genoa CFC",
+     "venue": "H",
+     "gf": 3,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "SS Lazio",
+     "venue": "A",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "US Lecce",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "FC Internazionale Milano",
+     "venue": "H",
+     "gf": 4,
+     "ga": 4,
+     "res": "D"
+    },
+    {
+     "opp": "AC Monza",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "AC Milan",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "US Lecce",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "US Sassuolo Calcio",
+     "venue": "A",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "Torino FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "SS Lazio",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 15,
+     "w": 6,
+     "d": 4,
+     "l": 5,
+     "gf": 28,
+     "ga": 27
+    },
+    "home": {
+     "p": 8,
+     "w": 4,
+     "d": 2,
+     "l": 2,
+     "gf": 18,
+     "ga": 15
+    },
+    "away": {
+     "p": 7,
+     "w": 2,
+     "d": 2,
+     "l": 3,
+     "gf": 10,
+     "ga": 12
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 15,
+     "w": 5,
+     "d": 5,
+     "l": 5,
+     "gf": 20,
+     "ga": 16
+    },
+    "home": {
+     "p": 8,
+     "w": 3,
+     "d": 3,
+     "l": 2,
+     "gf": 11,
+     "ga": 8
+    },
+    "away": {
+     "p": 7,
+     "w": 2,
+     "d": 2,
+     "l": 3,
+     "gf": 9,
+     "ga": 8
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-02-22",
+    "homeId": "102",
+    "awayId": "113",
+    "home": "Atalanta BC",
+    "away": "SSC Napoli",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "date": "2025-11-22",
+    "homeId": "113",
+    "awayId": "102",
+    "home": "SSC Napoli",
+    "away": "Atalanta BC",
+    "hg": 3,
+    "ag": 1
+   },
+   {
+    "date": "2025-01-18",
+    "homeId": "102",
+    "awayId": "113",
+    "home": "Atalanta BC",
+    "away": "SSC Napoli",
+    "hg": 2,
+    "ag": 3
+   },
+   {
+    "date": "2024-11-03",
+    "homeId": "113",
+    "awayId": "102",
+    "home": "SSC Napoli",
+    "away": "Atalanta BC",
+    "hg": 0,
+    "ag": 3
+   },
+   {
+    "date": "2024-03-30",
+    "homeId": "113",
+    "awayId": "102",
+    "home": "SSC Napoli",
+    "away": "Atalanta BC",
+    "hg": 0,
+    "ag": 3
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "120679",
+    "name": "Nikola Krstović",
+    "team": "Atalanta BC",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 10,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "30629",
+    "name": "Eljif Elmas",
+    "team": "Atalanta BC",
+    "pos": "Midfield",
+    "apps": 14,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "1747",
+    "name": "Franck Kessié",
+    "team": "Atalanta BC",
+    "pos": "Midfield",
+    "apps": 9,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "129947",
+    "name": "Charles De Ketelaere",
+    "team": "Atalanta BC",
+    "pos": "Midfield",
+    "apps": 15,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "3654",
+    "name": "Kevin De Bruyne",
+    "team": "SSC Napoli",
+    "pos": "Midfield",
+    "apps": 13,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "7905",
+    "name": "Scott McTominay",
+    "team": "SSC Napoli",
+    "pos": "Midfield",
+    "apps": 12,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "152770",
+    "name": "Rasmus Højlund",
+    "team": "SSC Napoli",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.356,
+   "draw": 0.24,
+   "awayWin": 0.404,
+   "pick": "A",
+   "confidence": 0.404,
+   "reasoning": "Poisson model: expected goals Atalanta BC 1.48 vs SSC Napoli 1.59, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Atalanta BC at home: 4W-2D-2L, 18 scored and 15 conceded in 8 games.",
+    "SSC Napoli away: 2W-2D-3L, 9 scored and 8 conceded in 7 games.",
+    "League averages this season: home teams 1.68 goals per game, away teams 1.43.",
+    "Recent league form (newest first): Atalanta BC WDWDW, SSC Napoli DLDWD (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Atalanta BC has 8 home games and SSC Napoli 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "120679",
+    "name": "Nikola Krstović",
+    "team": "Atalanta BC",
+    "probability": 0.41,
+    "confidence": 0.328,
+    "reasoning": "10 of Atalanta BC's 28 league goals this season (36%), applied to the 1.48 goals the model expects from them here.",
+    "evidence": [
+     "Nikola Krstović: 10 league goals in 15 appearances this season.",
+     "Atalanta BC have scored 28 league goals in 15 games; the model expects 1.48 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "3654",
+    "name": "Kevin De Bruyne",
+    "team": "SSC Napoli",
+    "probability": 0.272,
+    "confidence": 0.218,
+    "reasoning": "4 of SSC Napoli's 20 league goals this season (20%), applied to the 1.59 goals the model expects from them here.",
+    "evidence": [
+     "Kevin De Bruyne: 4 league goals in 13 appearances this season.",
+     "SSC Napoli have scored 20 league goals in 15 games; the model expects 1.59 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "7905",
+    "name": "Scott McTominay",
+    "team": "SSC Napoli",
+    "probability": 0.272,
+    "confidence": 0.218,
+    "reasoning": "4 of SSC Napoli's 20 league goals this season (20%), applied to the 1.59 goals the model expects from them here.",
+    "evidence": [
+     "Scott McTominay: 4 league goals in 12 appearances this season.",
+     "SSC Napoli have scored 20 league goals in 15 games; the model expects 1.59 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "1-1",
+    "probability": 0.109
+   },
+   "alternatives": [
+    {
+     "score": "1-2",
+     "probability": 0.087
+    },
+    {
+     "score": "2-1",
+     "probability": 0.081
+    },
+    {
+     "score": "0-1",
+     "probability": 0.074
+    }
+   ],
+   "confidence": 0.273,
+   "reasoning": "1–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 1.48 (Atalanta BC) and 1.59 (SSC Napoli).",
+    "Top scorelines: 1-1 (10.9%), 1-2 (8.7%), 2-1 (8.1%), 0-1 (7.4%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Atalanta BC has 8 home games and SSC Napoli 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-19T10:30:26.293Z",
+ "lockedAt": "2026-12-19T10:30:44.886Z",
+ "result": null
+}

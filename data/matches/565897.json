@@ -1,0 +1,384 @@
+{
+ "fixtureId": "565897",
+ "kickoffUtc": "2026-12-20T14:30:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "565897",
+   "kickoffUtc": "2026-12-20T14:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "BL1",
+    "name": "Bundesliga",
+    "country": "Germany"
+   },
+   "home": {
+    "id": "17",
+    "name": "SC Freiburg",
+    "short": "SCF"
+   },
+   "away": {
+    "id": "10",
+    "name": "VfB Stuttgart",
+    "short": "VFB"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 2.0762711864406778,
+   "awayGoals": 1.4067796610169492
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "1. FSV Mainz 05",
+     "venue": "A",
+     "gf": 4,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "TSG 1899 Hoffenheim",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "RB Leipzig",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "SV 07 Elversberg",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "1. FC Union Berlin",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "1. FC Union Berlin",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "SV 07 Elversberg",
+     "venue": "A",
+     "gf": 2,
+     "ga": 5,
+     "res": "L"
+    },
+    {
+     "opp": "Eintracht Frankfurt",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "FC Schalke 04",
+     "venue": "A",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "SV Werder Bremen",
+     "venue": "H",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 13,
+     "w": 8,
+     "d": 3,
+     "l": 2,
+     "gf": 28,
+     "ga": 14
+    },
+    "home": {
+     "p": 7,
+     "w": 4,
+     "d": 2,
+     "l": 1,
+     "gf": 17,
+     "ga": 8
+    },
+    "away": {
+     "p": 6,
+     "w": 4,
+     "d": 1,
+     "l": 1,
+     "gf": 11,
+     "ga": 6
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 13,
+     "w": 5,
+     "d": 2,
+     "l": 6,
+     "gf": 21,
+     "ga": 23
+    },
+    "home": {
+     "p": 6,
+     "w": 3,
+     "d": 1,
+     "l": 2,
+     "gf": 11,
+     "ga": 8
+    },
+    "away": {
+     "p": 7,
+     "w": 2,
+     "d": 1,
+     "l": 4,
+     "gf": 10,
+     "ga": 15
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-02-01",
+    "homeId": "10",
+    "awayId": "17",
+    "home": "VfB Stuttgart",
+    "away": "SC Freiburg",
+    "hg": 1,
+    "ag": 0
+   },
+   {
+    "date": "2025-09-13",
+    "homeId": "17",
+    "awayId": "10",
+    "home": "SC Freiburg",
+    "away": "VfB Stuttgart",
+    "hg": 3,
+    "ag": 1
+   },
+   {
+    "date": "2025-01-18",
+    "homeId": "10",
+    "awayId": "17",
+    "home": "VfB Stuttgart",
+    "away": "SC Freiburg",
+    "hg": 4,
+    "ag": 0
+   },
+   {
+    "date": "2024-08-24",
+    "homeId": "17",
+    "awayId": "10",
+    "home": "SC Freiburg",
+    "away": "VfB Stuttgart",
+    "hg": 3,
+    "ag": 1
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "156629",
+    "name": "Igor Matanovic",
+    "team": "SC Freiburg",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 8,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "145293",
+    "name": "Yuito Suzuki",
+    "team": "SC Freiburg",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "9452",
+    "name": "Maximilian Eggestein",
+    "team": "SC Freiburg",
+    "pos": "Midfield",
+    "apps": 13,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "33242",
+    "name": "Ermedin Demirovic",
+    "team": "VfB Stuttgart",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "189873",
+    "name": "Bilal El Khannouss",
+    "team": "VfB Stuttgart",
+    "pos": "Midfield",
+    "apps": 13,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "6523",
+    "name": "Josha Vagnoman",
+    "team": "VfB Stuttgart",
+    "pos": "Defence",
+    "apps": 10,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "6836",
+    "name": "Grischa Prömel",
+    "team": "VfB Stuttgart",
+    "pos": "Midfield",
+    "apps": 13,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.702,
+   "draw": 0.166,
+   "awayWin": 0.132,
+   "pick": "H",
+   "confidence": 0.702,
+   "reasoning": "Poisson model: expected goals SC Freiburg 2.54 vs VfB Stuttgart 1.03, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "SC Freiburg at home: 4W-2D-1L, 17 scored and 8 conceded in 7 games.",
+    "VfB Stuttgart away: 2W-1D-4L, 10 scored and 15 conceded in 7 games.",
+    "League averages this season: home teams 2.08 goals per game, away teams 1.41.",
+    "Recent league form (newest first): SC Freiburg WDDWW, VfB Stuttgart WLDDW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: SC Freiburg has 7 home games and VfB Stuttgart 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "156629",
+    "name": "Igor Matanovic",
+    "team": "SC Freiburg",
+    "probability": 0.517,
+    "confidence": 0.4,
+    "reasoning": "8 of SC Freiburg's 28 league goals this season (29%), applied to the 2.54 goals the model expects from them here.",
+    "evidence": [
+     "Igor Matanovic: 8 league goals in 13 appearances this season.",
+     "SC Freiburg have scored 28 league goals in 13 games; the model expects 2.54 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "145293",
+    "name": "Yuito Suzuki",
+    "team": "SC Freiburg",
+    "probability": 0.42,
+    "confidence": 0.336,
+    "reasoning": "6 of SC Freiburg's 28 league goals this season (21%), applied to the 2.54 goals the model expects from them here.",
+    "evidence": [
+     "Yuito Suzuki: 6 league goals in 12 appearances this season.",
+     "SC Freiburg have scored 28 league goals in 13 games; the model expects 2.54 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "9452",
+    "name": "Maximilian Eggestein",
+    "team": "SC Freiburg",
+    "probability": 0.305,
+    "confidence": 0.244,
+    "reasoning": "4 of SC Freiburg's 28 league goals this season (14%), applied to the 2.54 goals the model expects from them here.",
+    "evidence": [
+     "Maximilian Eggestein: 4 league goals in 13 appearances this season.",
+     "SC Freiburg have scored 28 league goals in 13 games; the model expects 2.54 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "2-1",
+    "probability": 0.094
+   },
+   "alternatives": [
+    {
+     "score": "2-0",
+     "probability": 0.091
+    },
+    {
+     "score": "3-1",
+     "probability": 0.079
+    },
+    {
+     "score": "3-0",
+     "probability": 0.077
+    }
+   ],
+   "confidence": 0.234,
+   "reasoning": "2–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 2.54 (SC Freiburg) and 1.03 (VfB Stuttgart).",
+    "Top scorelines: 2-1 (9.4%), 2-0 (9.1%), 3-1 (7.9%), 3-0 (7.7%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: SC Freiburg has 7 home games and VfB Stuttgart 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-19T10:27:08.744Z",
+ "lockedAt": "2026-12-19T10:27:40.983Z",
+ "result": null
+}
