@@ -1,0 +1,403 @@
+{
+ "fixtureId": "560701",
+ "kickoffUtc": "2026-12-21T20:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "560701",
+   "kickoffUtc": "2026-12-21T20:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "61",
+    "name": "Chelsea FC",
+    "short": "CHE"
+   },
+   "away": {
+    "id": "58",
+    "name": "Aston Villa FC",
+    "short": "AVL"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.5612903225806452,
+   "awayGoals": 1.2451612903225806
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Manchester City FC",
+     "venue": "A",
+     "gf": 3,
+     "ga": 3,
+     "res": "D"
+    },
+    {
+     "opp": "Liverpool FC",
+     "venue": "H",
+     "gf": 3,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Crystal Palace FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Nottingham Forest FC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Leeds United FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 4,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Coventry City FC",
+     "venue": "A",
+     "gf": 6,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Crystal Palace FC",
+     "venue": "H",
+     "gf": 3,
+     "ga": 3,
+     "res": "D"
+    },
+    {
+     "opp": "Everton FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Ipswich Town FC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "Sunderland AFC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 15,
+     "w": 7,
+     "d": 2,
+     "l": 6,
+     "gf": 30,
+     "ga": 27
+    },
+    "home": {
+     "p": 8,
+     "w": 5,
+     "d": 1,
+     "l": 2,
+     "gf": 19,
+     "ga": 13
+    },
+    "away": {
+     "p": 7,
+     "w": 2,
+     "d": 1,
+     "l": 4,
+     "gf": 11,
+     "ga": 14
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 15,
+     "w": 5,
+     "d": 7,
+     "l": 3,
+     "gf": 27,
+     "ga": 23
+    },
+    "home": {
+     "p": 8,
+     "w": 2,
+     "d": 4,
+     "l": 2,
+     "gf": 11,
+     "ga": 11
+    },
+    "away": {
+     "p": 7,
+     "w": 3,
+     "d": 3,
+     "l": 1,
+     "gf": 16,
+     "ga": 12
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-03-04",
+    "homeId": "58",
+    "awayId": "61",
+    "home": "Aston Villa FC",
+    "away": "Chelsea FC",
+    "hg": 1,
+    "ag": 4
+   },
+   {
+    "date": "2025-12-27",
+    "homeId": "61",
+    "awayId": "58",
+    "home": "Chelsea FC",
+    "away": "Aston Villa FC",
+    "hg": 1,
+    "ag": 2
+   },
+   {
+    "date": "2025-02-22",
+    "homeId": "58",
+    "awayId": "61",
+    "home": "Aston Villa FC",
+    "away": "Chelsea FC",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "date": "2024-12-01",
+    "homeId": "61",
+    "awayId": "58",
+    "home": "Chelsea FC",
+    "away": "Aston Villa FC",
+    "hg": 3,
+    "ag": 0
+   },
+   {
+    "date": "2024-04-27",
+    "homeId": "58",
+    "awayId": "61",
+    "home": "Aston Villa FC",
+    "away": "Chelsea FC",
+    "hg": 2,
+    "ag": 2
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "82140",
+    "name": "Morgan Rogers",
+    "team": "Chelsea FC",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "103125",
+    "name": "João Pedro",
+    "team": "Chelsea FC",
+    "pos": "Offence",
+    "apps": 6,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "144892",
+    "name": "Cole Palmer",
+    "team": "Chelsea FC",
+    "pos": "Midfield",
+    "apps": 15,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "150599",
+    "name": "Emanuel Emegha",
+    "team": "Chelsea FC",
+    "pos": "Offence",
+    "apps": 7,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "2074",
+    "name": "Pedro Neto",
+    "team": "Chelsea FC",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "152515",
+    "name": "Nicolas Jackson",
+    "team": "Aston Villa FC",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 9,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "260718",
+    "name": "Alysson",
+    "team": "Aston Villa FC",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "212309",
+    "name": "Johan Manzambi",
+    "team": "Aston Villa FC",
+    "pos": "Midfield",
+    "apps": 12,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.394,
+   "draw": 0.18,
+   "awayWin": 0.426,
+   "pick": "A",
+   "confidence": 0.426,
+   "reasoning": "Poisson model: expected goals Chelsea FC 2.55 vs Aston Villa FC 2.64, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Chelsea FC at home: 5W-1D-2L, 19 scored and 13 conceded in 8 games.",
+    "Aston Villa FC away: 3W-3D-1L, 16 scored and 12 conceded in 7 games.",
+    "League averages this season: home teams 1.56 goals per game, away teams 1.25.",
+    "Recent league form (newest first): Chelsea FC DWWLL, Aston Villa FC WDWDD (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Chelsea FC has 8 home games and Aston Villa FC 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "152515",
+    "name": "Nicolas Jackson",
+    "team": "Aston Villa FC",
+    "probability": 0.585,
+    "confidence": 0.4,
+    "reasoning": "9 of Aston Villa FC's 27 league goals this season (33%), applied to the 2.64 goals the model expects from them here.",
+    "evidence": [
+     "Nicolas Jackson: 9 league goals in 14 appearances this season.",
+     "Aston Villa FC have scored 27 league goals in 15 games; the model expects 2.64 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "260718",
+    "name": "Alysson",
+    "team": "Aston Villa FC",
+    "probability": 0.444,
+    "confidence": 0.355,
+    "reasoning": "6 of Aston Villa FC's 27 league goals this season (22%), applied to the 2.64 goals the model expects from them here.",
+    "evidence": [
+     "Alysson: 6 league goals in 14 appearances this season.",
+     "Aston Villa FC have scored 27 league goals in 15 games; the model expects 2.64 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "82140",
+    "name": "Morgan Rogers",
+    "team": "Chelsea FC",
+    "probability": 0.399,
+    "confidence": 0.319,
+    "reasoning": "6 of Chelsea FC's 30 league goals this season (20%), applied to the 2.55 goals the model expects from them here.",
+    "evidence": [
+     "Morgan Rogers: 6 league goals in 15 appearances this season.",
+     "Chelsea FC have scored 30 league goals in 15 games; the model expects 2.55 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "2-2",
+    "probability": 0.063
+   },
+   "alternatives": [
+    {
+     "score": "2-3",
+     "probability": 0.056
+    },
+    {
+     "score": "3-2",
+     "probability": 0.054
+    },
+    {
+     "score": "1-2",
+     "probability": 0.05
+    }
+   ],
+   "confidence": 0.158,
+   "reasoning": "2–2 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 2.55 (Chelsea FC) and 2.64 (Aston Villa FC).",
+    "Top scorelines: 2-2 (6.3%), 2-3 (5.6%), 3-2 (5.4%), 1-2 (5.0%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Chelsea FC has 8 home games and Aston Villa FC 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-20T10:33:24.830Z",
+ "lockedAt": "2026-12-20T10:33:59.006Z",
+ "result": null
+}
