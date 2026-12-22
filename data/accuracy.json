@@ -1,22 +1,44 @@
 {
- "settled": 399,
+ "settled": 401,
  "outcome": {
-  "n": 399,
-  "hit": 200,
-  "rate": 0.5012531328320802
+  "n": 401,
+  "hit": 202,
+  "rate": 0.5037406483790524
  },
  "correctScore": {
-  "n": 399,
+  "n": 401,
   "hit": 31,
-  "rate": 0.07769423558897243
+  "rate": 0.0773067331670823
  },
  "goalscorer": {
   "n": 6,
   "hit": 4,
   "rate": 0.6666666666666666
  },
- "updatedAt": "2026-12-21T20:08:06.261Z",
+ "updatedAt": "2026-12-22T04:00:08.068Z",
  "tracked": [
+  {
+   "match": "Chelsea FC v Aston Villa FC",
+   "lockedAt": "2026-12-20T10:33:59.006Z",
+   "pick": "A",
+   "score": "2-2",
+   "actual": {
+    "home": 0,
+    "away": 2
+   },
+   "scorers": []
+  },
+  {
+   "match": "Athletic Club v Real Betis Balompié",
+   "lockedAt": "2026-12-20T10:34:30.701Z",
+   "pick": "H",
+   "score": "1-1",
+   "actual": {
+    "home": 2,
+    "away": 1
+   },
+   "scorers": []
+  },
   {
    "match": "RC Deportivo La Coruña v Real Madrid CF",
    "lockedAt": "2026-12-19T10:31:03.547Z",
@@ -1118,28 +1140,6 @@
    "actual": {
     "home": 3,
     "away": 5
-   },
-   "scorers": []
-  },
-  {
-   "match": "SSC Napoli v Club Brugge KV",
-   "lockedAt": "2026-12-07T16:39:31.250Z",
-   "pick": "A",
-   "score": "1-2",
-   "actual": {
-    "home": 2,
-    "away": 1
-   },
-   "scorers": []
-  },
-  {
-   "match": "AS Roma v Sporting Clube de Portugal",
-   "lockedAt": "2026-12-07T16:38:35.243Z",
-   "pick": "A",
-   "score": "1-1",
-   "actual": {
-    "home": 0,
-    "away": 0
    },
    "scorers": []
   }
