@@ -1,0 +1,62 @@
+[
+ {
+  "id": "560716",
+  "kickoffUtc": "2026-12-29T19:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "322",
+   "name": "Hull City AFC",
+   "short": "HUL"
+  },
+  "away": {
+   "id": "341",
+   "name": "Leeds United FC",
+   "short": "LEE"
+  }
+ },
+ {
+  "id": "560719",
+  "kickoffUtc": "2026-12-29T19:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "73",
+   "name": "Tottenham Hotspur FC",
+   "short": "TOT"
+  },
+  "away": {
+   "id": "397",
+   "name": "Brighton & Hove Albion FC",
+   "short": "BHA"
+  }
+ },
+ {
+  "id": "560720",
+  "kickoffUtc": "2026-12-29T20:15:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "62",
+   "name": "Everton FC",
+   "short": "EVE"
+  },
+  "away": {
+   "id": "65",
+   "name": "Manchester City FC",
+   "short": "MCI"
+  }
+ }
+]
