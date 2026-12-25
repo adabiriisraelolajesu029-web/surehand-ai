@@ -1,0 +1,373 @@
+{
+ "fixtureId": "560702",
+ "kickoffUtc": "2026-12-26T12:30:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "560702",
+   "kickoffUtc": "2026-12-26T12:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "58",
+    "name": "Aston Villa FC",
+    "short": "AVL"
+   },
+   "away": {
+    "id": "341",
+    "name": "Leeds United FC",
+    "short": "LEE"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.58125,
+   "awayGoals": 1.25
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Chelsea FC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Coventry City FC",
+     "venue": "A",
+     "gf": 6,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Crystal Palace FC",
+     "venue": "H",
+     "gf": 3,
+     "ga": 3,
+     "res": "D"
+    },
+    {
+     "opp": "Everton FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Ipswich Town FC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Fulham FC",
+     "venue": "H",
+     "gf": 3,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Liverpool FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "Ipswich Town FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Manchester City FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Coventry City FC",
+     "venue": "H",
+     "gf": 3,
+     "ga": 0,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 16,
+     "w": 6,
+     "d": 7,
+     "l": 3,
+     "gf": 29,
+     "ga": 23
+    },
+    "home": {
+     "p": 8,
+     "w": 2,
+     "d": 4,
+     "l": 2,
+     "gf": 11,
+     "ga": 11
+    },
+    "away": {
+     "p": 8,
+     "w": 4,
+     "d": 3,
+     "l": 1,
+     "gf": 18,
+     "ga": 12
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 16,
+     "w": 7,
+     "d": 6,
+     "l": 3,
+     "gf": 22,
+     "ga": 12
+    },
+    "home": {
+     "p": 8,
+     "w": 5,
+     "d": 3,
+     "l": 0,
+     "gf": 15,
+     "ga": 4
+    },
+    "away": {
+     "p": 8,
+     "w": 2,
+     "d": 3,
+     "l": 3,
+     "gf": 7,
+     "ga": 8
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-02-21",
+    "homeId": "58",
+    "awayId": "341",
+    "home": "Aston Villa FC",
+    "away": "Leeds United FC",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "date": "2025-11-23",
+    "homeId": "341",
+    "awayId": "58",
+    "home": "Leeds United FC",
+    "away": "Aston Villa FC",
+    "hg": 1,
+    "ag": 2
+   },
+   {
+    "date": "2023-01-13",
+    "homeId": "58",
+    "awayId": "341",
+    "home": "Aston Villa FC",
+    "away": "Leeds United FC",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "date": "2022-10-02",
+    "homeId": "341",
+    "awayId": "58",
+    "home": "Leeds United FC",
+    "away": "Aston Villa FC",
+    "hg": 0,
+    "ag": 0
+   },
+   {
+    "date": "2022-03-10",
+    "homeId": "341",
+    "awayId": "58",
+    "home": "Leeds United FC",
+    "away": "Aston Villa FC",
+    "hg": 0,
+    "ag": 3
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "152515",
+    "name": "Nicolas Jackson",
+    "team": "Aston Villa FC",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 9,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "260718",
+    "name": "Alysson",
+    "team": "Aston Villa FC",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 8,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "212309",
+    "name": "Johan Manzambi",
+    "team": "Aston Villa FC",
+    "pos": "Midfield",
+    "apps": 13,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "7839",
+    "name": "Dominic Calvert-Lewin",
+    "team": "Leeds United FC",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 9,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "16058",
+    "name": "Noah Okafor",
+    "team": "Leeds United FC",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.319,
+   "draw": 0.307,
+   "awayWin": 0.374,
+   "pick": "A",
+   "confidence": 0.374,
+   "reasoning": "Poisson model: expected goals Aston Villa FC 0.95 vs Leeds United FC 1.06, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Aston Villa FC at home: 2W-4D-2L, 11 scored and 11 conceded in 8 games.",
+    "Leeds United FC away: 2W-3D-3L, 7 scored and 8 conceded in 8 games.",
+    "League averages this season: home teams 1.58 goals per game, away teams 1.25.",
+    "Recent league form (newest first): Aston Villa FC WWDWD, Leeds United FC WDWLW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Aston Villa FC has 8 home games and Leeds United FC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "7839",
+    "name": "Dominic Calvert-Lewin",
+    "team": "Leeds United FC",
+    "probability": 0.352,
+    "confidence": 0.281,
+    "reasoning": "9 of Leeds United FC's 22 league goals this season (41%), applied to the 1.06 goals the model expects from them here.",
+    "evidence": [
+     "Dominic Calvert-Lewin: 9 league goals in 16 appearances this season.",
+     "Leeds United FC have scored 22 league goals in 16 games; the model expects 1.06 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "152515",
+    "name": "Nicolas Jackson",
+    "team": "Aston Villa FC",
+    "probability": 0.256,
+    "confidence": 0.205,
+    "reasoning": "9 of Aston Villa FC's 29 league goals this season (31%), applied to the 0.95 goals the model expects from them here.",
+    "evidence": [
+     "Nicolas Jackson: 9 league goals in 15 appearances this season.",
+     "Aston Villa FC have scored 29 league goals in 16 games; the model expects 0.95 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "260718",
+    "name": "Alysson",
+    "team": "Aston Villa FC",
+    "probability": 0.231,
+    "confidence": 0.185,
+    "reasoning": "8 of Aston Villa FC's 29 league goals this season (28%), applied to the 0.95 goals the model expects from them here.",
+    "evidence": [
+     "Alysson: 8 league goals in 15 appearances this season.",
+     "Aston Villa FC have scored 29 league goals in 16 games; the model expects 0.95 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "0-1",
+    "probability": 0.142
+   },
+   "alternatives": [
+    {
+     "score": "1-1",
+     "probability": 0.135
+    },
+    {
+     "score": "0-0",
+     "probability": 0.134
+    },
+    {
+     "score": "1-0",
+     "probability": 0.127
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "0–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 0.95 (Aston Villa FC) and 1.06 (Leeds United FC).",
+    "Top scorelines: 0-1 (14.2%), 1-1 (13.5%), 0-0 (13.4%), 1-0 (12.7%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Aston Villa FC has 8 home games and Leeds United FC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-25T03:14:59.288Z",
+ "lockedAt": "2026-12-25T03:15:32.784Z",
+ "result": null
+}

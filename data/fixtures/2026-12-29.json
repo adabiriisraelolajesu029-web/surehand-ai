@@ -1,25 +1,5 @@
 [
  {
-  "id": "560716",
-  "kickoffUtc": "2026-12-29T19:30:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "PL",
-   "name": "Premier League",
-   "country": "England"
-  },
-  "home": {
-   "id": "322",
-   "name": "Hull City AFC",
-   "short": "HUL"
-  },
-  "away": {
-   "id": "341",
-   "name": "Leeds United FC",
-   "short": "LEE"
-  }
- },
- {
   "id": "560719",
   "kickoffUtc": "2026-12-29T19:30:00.000Z",
   "status": "scheduled",
@@ -37,6 +17,26 @@
    "id": "397",
    "name": "Brighton & Hove Albion FC",
    "short": "BHA"
+  }
+ },
+ {
+  "id": "560716",
+  "kickoffUtc": "2026-12-29T19:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "322",
+   "name": "Hull City AFC",
+   "short": "HUL"
+  },
+  "away": {
+   "id": "341",
+   "name": "Leeds United FC",
+   "short": "LEE"
   }
  },
  {

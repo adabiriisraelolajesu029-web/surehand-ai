@@ -1,0 +1,376 @@
+{
+ "fixtureId": "560711",
+ "kickoffUtc": "2026-12-26T15:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "560711",
+   "kickoffUtc": "2026-12-26T15:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "349",
+    "name": "Ipswich Town FC",
+    "short": "IPS"
+   },
+   "away": {
+    "id": "402",
+    "name": "Brentford FC",
+    "short": "BRE"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.58125,
+   "awayGoals": 1.25
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Brighton & Hove Albion FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Newcastle United FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Leeds United FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Coventry City FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Aston Villa FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Newcastle United FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Fulham FC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Manchester City FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Arsenal FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Manchester United FC",
+     "venue": "A",
+     "gf": 4,
+     "ga": 0,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 16,
+     "w": 3,
+     "d": 3,
+     "l": 10,
+     "gf": 18,
+     "ga": 35
+    },
+    "home": {
+     "p": 7,
+     "w": 2,
+     "d": 2,
+     "l": 3,
+     "gf": 8,
+     "ga": 12
+    },
+    "away": {
+     "p": 9,
+     "w": 1,
+     "d": 1,
+     "l": 7,
+     "gf": 10,
+     "ga": 23
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 16,
+     "w": 6,
+     "d": 7,
+     "l": 3,
+     "gf": 29,
+     "ga": 17
+    },
+    "home": {
+     "p": 9,
+     "w": 4,
+     "d": 3,
+     "l": 2,
+     "gf": 17,
+     "ga": 9
+    },
+    "away": {
+     "p": 7,
+     "w": 2,
+     "d": 4,
+     "l": 1,
+     "gf": 12,
+     "ga": 8
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2025-05-10",
+    "homeId": "349",
+    "awayId": "402",
+    "home": "Ipswich Town FC",
+    "away": "Brentford FC",
+    "hg": 0,
+    "ag": 1
+   },
+   {
+    "date": "2024-10-26",
+    "homeId": "402",
+    "awayId": "349",
+    "home": "Brentford FC",
+    "away": "Ipswich Town FC",
+    "hg": 4,
+    "ag": 3
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "176628",
+    "name": "Emersonn",
+    "team": "Ipswich Town FC",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "99120",
+    "name": "Leif Davis",
+    "team": "Ipswich Town FC",
+    "pos": "Defence",
+    "apps": 16,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "4158",
+    "name": "Jack Clarke",
+    "team": "Ipswich Town FC",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "101910",
+    "name": "Keane Lewis-Potter",
+    "team": "Brentford FC",
+    "pos": "Defence",
+    "apps": 16,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "123286",
+    "name": "Kevin Schade",
+    "team": "Brentford FC",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "10000",
+    "name": "Vitaly Janelt",
+    "team": "Brentford FC",
+    "pos": "Midfield",
+    "apps": 15,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "138230",
+    "name": "Thiago",
+    "team": "Brentford FC",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "177305",
+    "name": "Dango Ouattara",
+    "team": "Brentford FC",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.118,
+   "draw": 0.17,
+   "awayWin": 0.713,
+   "pick": "A",
+   "confidence": 0.713,
+   "reasoning": "Poisson model: expected goals Ipswich Town FC 0.87 vs Brentford FC 2.40, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Ipswich Town FC at home: 2W-2D-3L, 8 scored and 12 conceded in 7 games.",
+    "Brentford FC away: 2W-4D-1L, 12 scored and 8 conceded in 7 games.",
+    "League averages this season: home teams 1.58 goals per game, away teams 1.25.",
+    "Recent league form (newest first): Ipswich Town FC LLLLD, Brentford FC LWDDW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Ipswich Town FC has 7 home games and Brentford FC 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "101910",
+    "name": "Keane Lewis-Potter",
+    "team": "Brentford FC",
+    "probability": 0.339,
+    "confidence": 0.271,
+    "reasoning": "5 of Brentford FC's 29 league goals this season (17%), applied to the 2.40 goals the model expects from them here.",
+    "evidence": [
+     "Keane Lewis-Potter: 5 league goals in 16 appearances this season.",
+     "Brentford FC have scored 29 league goals in 16 games; the model expects 2.40 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "123286",
+    "name": "Kevin Schade",
+    "team": "Brentford FC",
+    "probability": 0.282,
+    "confidence": 0.225,
+    "reasoning": "4 of Brentford FC's 29 league goals this season (14%), applied to the 2.40 goals the model expects from them here.",
+    "evidence": [
+     "Kevin Schade: 4 league goals in 16 appearances this season.",
+     "Brentford FC have scored 29 league goals in 16 games; the model expects 2.40 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "10000",
+    "name": "Vitaly Janelt",
+    "team": "Brentford FC",
+    "probability": 0.22,
+    "confidence": 0.176,
+    "reasoning": "3 of Brentford FC's 29 league goals this season (10%), applied to the 2.40 goals the model expects from them here.",
+    "evidence": [
+     "Vitaly Janelt: 3 league goals in 15 appearances this season.",
+     "Brentford FC have scored 29 league goals in 16 games; the model expects 2.40 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "0-2",
+    "probability": 0.11
+   },
+   "alternatives": [
+    {
+     "score": "1-2",
+     "probability": 0.095
+    },
+    {
+     "score": "0-1",
+     "probability": 0.091
+    },
+    {
+     "score": "0-3",
+     "probability": 0.088
+    }
+   ],
+   "confidence": 0.274,
+   "reasoning": "0–2 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 0.87 (Ipswich Town FC) and 2.40 (Brentford FC).",
+    "Top scorelines: 0-2 (11.0%), 1-2 (9.5%), 0-1 (9.1%), 0-3 (8.8%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Ipswich Town FC has 7 home games and Brentford FC 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-25T03:15:48.169Z",
+ "lockedAt": "2026-12-25T03:16:06.832Z",
+ "result": null
+}

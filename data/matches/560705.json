@@ -1,0 +1,346 @@
+{
+ "fixtureId": "560705",
+ "kickoffUtc": "2026-12-26T15:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "560705",
+   "kickoffUtc": "2026-12-26T15:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "62",
+    "name": "Everton FC",
+    "short": "EVE"
+   },
+   "away": {
+    "id": "71",
+    "name": "Sunderland AFC",
+    "short": "SUN"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.58125,
+   "awayGoals": 1.25
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Nottingham Forest FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Brighton & Hove Albion FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Fulham FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "Aston Villa FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Liverpool FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Crystal Palace FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "Nottingham Forest FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "Newcastle United FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Liverpool FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Tottenham Hotspur FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 16,
+     "w": 4,
+     "d": 6,
+     "l": 6,
+     "gf": 18,
+     "ga": 23
+    },
+    "home": {
+     "p": 7,
+     "w": 3,
+     "d": 3,
+     "l": 1,
+     "gf": 11,
+     "ga": 8
+    },
+    "away": {
+     "p": 9,
+     "w": 1,
+     "d": 3,
+     "l": 5,
+     "gf": 7,
+     "ga": 15
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 16,
+     "w": 3,
+     "d": 5,
+     "l": 8,
+     "gf": 14,
+     "ga": 25
+    },
+    "home": {
+     "p": 8,
+     "w": 2,
+     "d": 3,
+     "l": 3,
+     "gf": 6,
+     "ga": 10
+    },
+    "away": {
+     "p": 8,
+     "w": 1,
+     "d": 2,
+     "l": 5,
+     "gf": 8,
+     "ga": 15
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-05-17",
+    "homeId": "62",
+    "awayId": "71",
+    "home": "Everton FC",
+    "away": "Sunderland AFC",
+    "hg": 1,
+    "ag": 3
+   },
+   {
+    "date": "2025-11-03",
+    "homeId": "71",
+    "awayId": "62",
+    "home": "Sunderland AFC",
+    "away": "Everton FC",
+    "hg": 1,
+    "ag": 1
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "171995",
+    "name": "Thierno Barry",
+    "team": "Everton FC",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 7,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "140194",
+    "name": "Kiernan Dewsbury Hall",
+    "team": "Everton FC",
+    "pos": "Midfield",
+    "apps": 16,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "83599",
+    "name": "Wilson Isidor",
+    "team": "Sunderland AFC",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "99664",
+    "name": "Enzo Le Fée",
+    "team": "Sunderland AFC",
+    "pos": "Midfield",
+    "apps": 12,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "97535",
+    "name": "Brian Brobbey",
+    "team": "Sunderland AFC",
+    "pos": "Offence",
+    "apps": 9,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.565,
+   "draw": 0.241,
+   "awayWin": 0.194,
+   "pick": "H",
+   "confidence": 0.565,
+   "reasoning": "Poisson model: expected goals Everton FC 1.69 vs Sunderland AFC 0.88, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Everton FC at home: 3W-3D-1L, 11 scored and 8 conceded in 7 games.",
+    "Sunderland AFC away: 1W-2D-5L, 8 scored and 15 conceded in 8 games.",
+    "League averages this season: home teams 1.58 goals per game, away teams 1.25.",
+    "Recent league form (newest first): Everton FC LLDLD, Sunderland AFC DDWLL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Everton FC has 7 home games and Sunderland AFC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "171995",
+    "name": "Thierno Barry",
+    "team": "Everton FC",
+    "probability": 0.481,
+    "confidence": 0.385,
+    "reasoning": "7 of Everton FC's 18 league goals this season (39%), applied to the 1.69 goals the model expects from them here.",
+    "evidence": [
+     "Thierno Barry: 7 league goals in 16 appearances this season.",
+     "Everton FC have scored 18 league goals in 16 games; the model expects 1.69 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "140194",
+    "name": "Kiernan Dewsbury Hall",
+    "team": "Everton FC",
+    "probability": 0.313,
+    "confidence": 0.25,
+    "reasoning": "4 of Everton FC's 18 league goals this season (22%), applied to the 1.69 goals the model expects from them here.",
+    "evidence": [
+     "Kiernan Dewsbury Hall: 4 league goals in 16 appearances this season.",
+     "Everton FC have scored 18 league goals in 16 games; the model expects 1.69 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "83599",
+    "name": "Wilson Isidor",
+    "team": "Sunderland AFC",
+    "probability": 0.172,
+    "confidence": 0.137,
+    "reasoning": "3 of Sunderland AFC's 14 league goals this season (21%), applied to the 0.88 goals the model expects from them here.",
+    "evidence": [
+     "Wilson Isidor: 3 league goals in 13 appearances this season.",
+     "Sunderland AFC have scored 14 league goals in 16 games; the model expects 0.88 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "1-0",
+    "probability": 0.13
+   },
+   "alternatives": [
+    {
+     "score": "1-1",
+     "probability": 0.114
+    },
+    {
+     "score": "2-0",
+     "probability": 0.109
+    },
+    {
+     "score": "2-1",
+     "probability": 0.096
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "1–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 1.69 (Everton FC) and 0.88 (Sunderland AFC).",
+    "Top scorelines: 1-0 (13.0%), 1-1 (11.4%), 2-0 (10.9%), 2-1 (9.6%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Everton FC has 7 home games and Sunderland AFC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-25T03:16:25.389Z",
+ "lockedAt": "2026-12-25T03:16:44.086Z",
+ "result": null
+}
