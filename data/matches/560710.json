@@ -1,0 +1,347 @@
+{
+ "fixtureId": "560710",
+ "kickoffUtc": "2026-12-26T17:30:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "560710",
+   "kickoffUtc": "2026-12-26T17:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "322",
+    "name": "Hull City AFC",
+    "short": "HUL"
+   },
+   "away": {
+    "id": "64",
+    "name": "Liverpool FC",
+    "short": "LIV"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.58125,
+   "awayGoals": 1.25
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Manchester City FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Tottenham Hotspur FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "AFC Bournemouth",
+     "venue": "A",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Nottingham Forest FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Crystal Palace FC",
+     "venue": "A",
+     "gf": 3,
+     "ga": 2,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Tottenham Hotspur FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Leeds United FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "Chelsea FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Sunderland AFC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Everton FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 16,
+     "w": 6,
+     "d": 6,
+     "l": 4,
+     "gf": 22,
+     "ga": 16
+    },
+    "home": {
+     "p": 8,
+     "w": 3,
+     "d": 5,
+     "l": 0,
+     "gf": 12,
+     "ga": 6
+    },
+    "away": {
+     "p": 8,
+     "w": 3,
+     "d": 1,
+     "l": 4,
+     "gf": 10,
+     "ga": 10
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 16,
+     "w": 8,
+     "d": 5,
+     "l": 3,
+     "gf": 23,
+     "ga": 16
+    },
+    "home": {
+     "p": 9,
+     "w": 4,
+     "d": 3,
+     "l": 2,
+     "gf": 12,
+     "ga": 8
+    },
+    "away": {
+     "p": 7,
+     "w": 4,
+     "d": 2,
+     "l": 1,
+     "gf": 11,
+     "ga": 8
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": []
+ },
+ "players": {
+  "home": [
+   {
+    "id": "4359",
+    "name": "Oliver McBurnie",
+    "team": "Hull City AFC",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 7,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "213072",
+    "name": "Mohamed Belloumi",
+    "team": "Hull City AFC",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "6486",
+    "name": "Alexander Isak",
+    "team": "Liverpool FC",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 7,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "7459",
+    "name": "Cody Gakpo",
+    "team": "Liverpool FC",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "16347",
+    "name": "Dominik Szoboszlai",
+    "team": "Liverpool FC",
+    "pos": "Midfield",
+    "apps": 14,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "273423",
+    "name": "Víctor Muñoz",
+    "team": "Liverpool FC",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "19334",
+    "name": "Florian Wirtz",
+    "team": "Liverpool FC",
+    "pos": "Midfield",
+    "apps": 16,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.387,
+   "draw": 0.306,
+   "awayWin": 0.307,
+   "pick": "H",
+   "confidence": 0.387,
+   "reasoning": "Poisson model: expected goals Hull City AFC 1.08 vs Liverpool FC 0.93, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Hull City AFC at home: 3W-5D-0L, 12 scored and 6 conceded in 8 games.",
+    "Liverpool FC away: 4W-2D-1L, 11 scored and 8 conceded in 7 games.",
+    "League averages this season: home teams 1.58 goals per game, away teams 1.25.",
+    "Recent league form (newest first): Hull City AFC LWWDW, Liverpool FC WDLWD (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Hull City AFC has 8 home games and Liverpool FC 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "4359",
+    "name": "Oliver McBurnie",
+    "team": "Hull City AFC",
+    "probability": 0.292,
+    "confidence": 0.233,
+    "reasoning": "7 of Hull City AFC's 22 league goals this season (32%), applied to the 1.08 goals the model expects from them here.",
+    "evidence": [
+     "Oliver McBurnie: 7 league goals in 14 appearances this season.",
+     "Hull City AFC have scored 22 league goals in 16 games; the model expects 1.08 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "6486",
+    "name": "Alexander Isak",
+    "team": "Liverpool FC",
+    "probability": 0.246,
+    "confidence": 0.197,
+    "reasoning": "7 of Liverpool FC's 23 league goals this season (30%), applied to the 0.93 goals the model expects from them here.",
+    "evidence": [
+     "Alexander Isak: 7 league goals in 15 appearances this season.",
+     "Liverpool FC have scored 23 league goals in 16 games; the model expects 0.93 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "213072",
+    "name": "Mohamed Belloumi",
+    "team": "Hull City AFC",
+    "probability": 0.179,
+    "confidence": 0.143,
+    "reasoning": "4 of Hull City AFC's 22 league goals this season (18%), applied to the 1.08 goals the model expects from them here.",
+    "evidence": [
+     "Mohamed Belloumi: 4 league goals in 15 appearances this season.",
+     "Hull City AFC have scored 22 league goals in 16 games; the model expects 1.08 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "1-0",
+    "probability": 0.145
+   },
+   "alternatives": [
+    {
+     "score": "1-1",
+     "probability": 0.135
+    },
+    {
+     "score": "0-0",
+     "probability": 0.134
+    },
+    {
+     "score": "0-1",
+     "probability": 0.124
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "1–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 1.08 (Hull City AFC) and 0.93 (Liverpool FC).",
+    "Top scorelines: 1-0 (14.5%), 1-1 (13.5%), 0-0 (13.4%), 0-1 (12.4%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Hull City AFC has 8 home games and Liverpool FC 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-25T11:54:52.647Z",
+ "lockedAt": "2026-12-25T11:55:24.547Z",
+ "result": null
+}
