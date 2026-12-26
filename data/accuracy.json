@@ -1,22 +1,33 @@
 {
- "settled": 401,
+ "settled": 402,
  "outcome": {
-  "n": 401,
+  "n": 402,
   "hit": 202,
-  "rate": 0.5037406483790524
+  "rate": 0.5024875621890548
  },
  "correctScore": {
-  "n": 401,
+  "n": 402,
   "hit": 31,
-  "rate": 0.0773067331670823
+  "rate": 0.07711442786069651
  },
  "goalscorer": {
   "n": 6,
   "hit": 4,
   "rate": 0.6666666666666666
  },
- "updatedAt": "2026-12-26T11:26:08.661Z",
+ "updatedAt": "2026-12-26T16:48:26.327Z",
  "tracked": [
+  {
+   "match": "Aston Villa FC v Leeds United FC",
+   "lockedAt": "2026-12-25T03:15:32.784Z",
+   "pick": "A",
+   "score": "0-1",
+   "actual": {
+    "home": 2,
+    "away": 0
+   },
+   "scorers": []
+  },
   {
    "match": "Chelsea FC v Aston Villa FC",
    "lockedAt": "2026-12-20T10:33:59.006Z",
@@ -1129,17 +1140,6 @@
    "actual": {
     "home": 1,
     "away": 1
-   },
-   "scorers": []
-  },
-  {
-   "match": "FC Bayern München v SK Slavia Praha",
-   "lockedAt": "2026-12-07T16:38:16.714Z",
-   "pick": "H",
-   "score": "2-0",
-   "actual": {
-    "home": 3,
-    "away": 5
    },
    "scorers": []
   }

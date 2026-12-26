@@ -2,7 +2,7 @@
  {
   "id": "560702",
   "kickoffUtc": "2026-12-26T12:30:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "PL",
    "name": "Premier League",
@@ -22,7 +22,7 @@
  {
   "id": "560711",
   "kickoffUtc": "2026-12-26T15:00:00.000Z",
-  "status": "scheduled",
+  "status": "live",
   "league": {
    "id": "PL",
    "name": "Premier League",
@@ -42,7 +42,7 @@
  {
   "id": "560709",
   "kickoffUtc": "2026-12-26T15:00:00.000Z",
-  "status": "scheduled",
+  "status": "live",
   "league": {
    "id": "PL",
    "name": "Premier League",
@@ -62,7 +62,7 @@
  {
   "id": "560705",
   "kickoffUtc": "2026-12-26T15:00:00.000Z",
-  "status": "scheduled",
+  "status": "live",
   "league": {
    "id": "PL",
    "name": "Premier League",
@@ -82,7 +82,7 @@
  {
   "id": "560708",
   "kickoffUtc": "2026-12-26T15:00:00.000Z",
-  "status": "scheduled",
+  "status": "live",
   "league": {
    "id": "PL",
    "name": "Premier League",
