@@ -1,6 +1,264 @@
 [
  {
   "fixture": {
+   "id": "560703",
+   "kickoffUtc": "2026-12-27T16:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "66",
+    "name": "Manchester United FC",
+    "short": "MUN"
+   },
+   "away": {
+    "id": "351",
+    "name": "Nottingham Forest FC",
+    "short": "NOT"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.383,
+    "draw": 0.218,
+    "awayWin": 0.399,
+    "pick": "A",
+    "confidence": 0.399,
+    "reasoning": "Poisson model: expected goals Manchester United FC 1.80 vs Nottingham Forest FC 1.83, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "Manchester United FC at home: 2W-2D-3L, 13 scored and 16 conceded in 7 games.",
+     "Nottingham Forest FC away: 1W-4D-3L, 9 scored and 14 conceded in 8 games.",
+     "League averages this season: home teams 1.58 goals per game, away teams 1.25.",
+     "Recent league form (newest first): Manchester United FC LLWLL, Nottingham Forest FC WDDDW (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Manchester United FC has 7 home games and Nottingham Forest FC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "3257",
+     "name": "Bruno Fernandes",
+     "team": "Manchester United FC",
+     "probability": 0.45,
+     "confidence": 0.36,
+     "reasoning": "7 of Manchester United FC's 21 league goals this season (33%), applied to the 1.80 goals the model expects from them here.",
+     "evidence": [
+      "Bruno Fernandes: 7 league goals in 16 appearances this season.",
+      "Manchester United FC have scored 21 league goals in 16 games; the model expects 1.80 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "151095",
+     "name": "Liam Delap",
+     "team": "Nottingham Forest FC",
+     "probability": 0.417,
+     "confidence": 0.333,
+     "reasoning": "5 of Nottingham Forest FC's 17 league goals this season (29%), applied to the 1.83 goals the model expects from them here.",
+     "evidence": [
+      "Liam Delap: 5 league goals in 14 appearances this season.",
+      "Nottingham Forest FC have scored 17 league goals in 16 games; the model expects 1.83 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "77641",
+     "name": "Dan Ndoye",
+     "team": "Nottingham Forest FC",
+     "probability": 0.35,
+     "confidence": 0.28,
+     "reasoning": "4 of Nottingham Forest FC's 17 league goals this season (24%), applied to the 1.83 goals the model expects from them here.",
+     "evidence": [
+      "Dan Ndoye: 4 league goals in 16 appearances this season.",
+      "Nottingham Forest FC have scored 17 league goals in 16 games; the model expects 1.83 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "1-1",
+     "probability": 0.087
+    },
+    "alternatives": [
+     {
+      "score": "1-2",
+      "probability": 0.08
+     },
+     {
+      "score": "2-1",
+      "probability": 0.078
+     },
+     {
+      "score": "2-2",
+      "probability": 0.072
+     }
+    ],
+    "confidence": 0.218,
+    "reasoning": "1–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 1.80 (Manchester United FC) and 1.83 (Nottingham Forest FC).",
+     "Top scorelines: 1-1 (8.7%), 1-2 (8.0%), 2-1 (7.8%), 2-2 (7.2%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Manchester United FC has 7 home games and Nottingham Forest FC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-26T11:25:26.778Z"
+ },
+ {
+  "fixture": {
+   "id": "560704",
+   "kickoffUtc": "2026-12-27T19:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "354",
+    "name": "Crystal Palace FC",
+    "short": "CRY"
+   },
+   "away": {
+    "id": "57",
+    "name": "Arsenal FC",
+    "short": "ARS"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.128,
+    "draw": 0.177,
+    "awayWin": 0.695,
+    "pick": "A",
+    "confidence": 0.695,
+    "reasoning": "Poisson model: expected goals Crystal Palace FC 0.90 vs Arsenal FC 2.34, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "Crystal Palace FC at home: 2W-0D-5L, 11 scored and 17 conceded in 7 games.",
+     "Arsenal FC away: 4W-3D-1L, 9 scored and 7 conceded in 8 games.",
+     "League averages this season: home teams 1.58 goals per game, away teams 1.25.",
+     "Recent league form (newest first): Crystal Palace FC DWDLL, Arsenal FC WWDDD (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Crystal Palace FC has 7 home games and Arsenal FC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "171",
+     "name": "Kai Havertz",
+     "team": "Arsenal FC",
+     "probability": 0.394,
+     "confidence": 0.315,
+     "reasoning": "6 of Arsenal FC's 28 league goals this season (21%), applied to the 2.34 goals the model expects from them here.",
+     "evidence": [
+      "Kai Havertz: 6 league goals in 16 appearances this season.",
+      "Arsenal FC have scored 28 league goals in 16 games; the model expects 2.34 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "7427",
+     "name": "Martin Ødegaard",
+     "team": "Arsenal FC",
+     "probability": 0.341,
+     "confidence": 0.273,
+     "reasoning": "5 of Arsenal FC's 28 league goals this season (18%), applied to the 2.34 goals the model expects from them here.",
+     "evidence": [
+      "Martin Ødegaard: 5 league goals in 16 appearances this season.",
+      "Arsenal FC have scored 28 league goals in 16 games; the model expects 2.34 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "99813",
+     "name": "Bukayo Saka",
+     "team": "Arsenal FC",
+     "probability": 0.221,
+     "confidence": 0.177,
+     "reasoning": "3 of Arsenal FC's 28 league goals this season (11%), applied to the 2.34 goals the model expects from them here.",
+     "evidence": [
+      "Bukayo Saka: 3 league goals in 7 appearances this season.",
+      "Arsenal FC have scored 28 league goals in 16 games; the model expects 2.34 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "0-2",
+     "probability": 0.108
+    },
+    "alternatives": [
+     {
+      "score": "1-2",
+      "probability": 0.097
+     },
+     {
+      "score": "0-1",
+      "probability": 0.092
+     },
+     {
+      "score": "0-3",
+      "probability": 0.084
+     }
+    ],
+    "confidence": 0.269,
+    "reasoning": "0–2 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 0.90 (Crystal Palace FC) and 2.34 (Arsenal FC).",
+     "Top scorelines: 0-2 (10.8%), 1-2 (9.7%), 0-1 (9.2%), 0-3 (8.4%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Crystal Palace FC has 7 home games and Arsenal FC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-26T11:25:42.648Z"
+ },
+ {
+  "fixture": {
    "id": "560706",
    "kickoffUtc": "2026-12-27T14:00:00.000Z",
    "status": "scheduled",

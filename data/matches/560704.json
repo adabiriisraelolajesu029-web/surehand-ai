@@ -1,0 +1,384 @@
+{
+ "fixtureId": "560704",
+ "kickoffUtc": "2026-12-27T19:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "560704",
+   "kickoffUtc": "2026-12-27T19:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "354",
+    "name": "Crystal Palace FC",
+    "short": "CRY"
+   },
+   "away": {
+    "id": "57",
+    "name": "Arsenal FC",
+    "short": "ARS"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.58125,
+   "awayGoals": 1.25
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Sunderland AFC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "Manchester United FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Aston Villa FC",
+     "venue": "A",
+     "gf": 3,
+     "ga": 3,
+     "res": "D"
+    },
+    {
+     "opp": "Chelsea FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Hull City AFC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 3,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Manchester United FC",
+     "venue": "H",
+     "gf": 3,
+     "ga": 2,
+     "res": "W"
+    },
+    {
+     "opp": "AFC Bournemouth",
+     "venue": "H",
+     "gf": 4,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Tottenham Hotspur FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Brentford FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Manchester City FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 16,
+     "w": 3,
+     "d": 3,
+     "l": 10,
+     "gf": 22,
+     "ga": 38
+    },
+    "home": {
+     "p": 7,
+     "w": 2,
+     "d": 0,
+     "l": 5,
+     "gf": 11,
+     "ga": 17
+    },
+    "away": {
+     "p": 9,
+     "w": 1,
+     "d": 3,
+     "l": 5,
+     "gf": 11,
+     "ga": 21
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 16,
+     "w": 11,
+     "d": 4,
+     "l": 1,
+     "gf": 28,
+     "ga": 14
+    },
+    "home": {
+     "p": 8,
+     "w": 7,
+     "d": 1,
+     "l": 0,
+     "gf": 19,
+     "ga": 7
+    },
+    "away": {
+     "p": 8,
+     "w": 4,
+     "d": 3,
+     "l": 1,
+     "gf": 9,
+     "ga": 7
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-05-24",
+    "homeId": "354",
+    "awayId": "57",
+    "home": "Crystal Palace FC",
+    "away": "Arsenal FC",
+    "hg": 1,
+    "ag": 2
+   },
+   {
+    "date": "2025-10-26",
+    "homeId": "57",
+    "awayId": "354",
+    "home": "Arsenal FC",
+    "away": "Crystal Palace FC",
+    "hg": 1,
+    "ag": 0
+   },
+   {
+    "date": "2025-04-23",
+    "homeId": "57",
+    "awayId": "354",
+    "home": "Arsenal FC",
+    "away": "Crystal Palace FC",
+    "hg": 2,
+    "ag": 2
+   },
+   {
+    "date": "2024-12-21",
+    "homeId": "354",
+    "awayId": "57",
+    "home": "Crystal Palace FC",
+    "away": "Arsenal FC",
+    "hg": 1,
+    "ag": 5
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "641",
+    "name": "Jean-Philippe Mateta",
+    "team": "Crystal Palace FC",
+    "pos": "Offence",
+    "apps": 8,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "213269",
+    "name": "Jørgen Strand Larsen",
+    "team": "Crystal Palace FC",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "152505",
+    "name": "Yeremi Pino",
+    "team": "Crystal Palace FC",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "171",
+    "name": "Kai Havertz",
+    "team": "Arsenal FC",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "7427",
+    "name": "Martin Ødegaard",
+    "team": "Arsenal FC",
+    "pos": "Midfield",
+    "apps": 16,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "99813",
+    "name": "Bukayo Saka",
+    "team": "Arsenal FC",
+    "pos": "Offence",
+    "apps": 7,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "1684",
+    "name": "Bruno Guimarães",
+    "team": "Arsenal FC",
+    "pos": "Midfield",
+    "apps": 15,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.128,
+   "draw": 0.177,
+   "awayWin": 0.695,
+   "pick": "A",
+   "confidence": 0.695,
+   "reasoning": "Poisson model: expected goals Crystal Palace FC 0.90 vs Arsenal FC 2.34, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Crystal Palace FC at home: 2W-0D-5L, 11 scored and 17 conceded in 7 games.",
+    "Arsenal FC away: 4W-3D-1L, 9 scored and 7 conceded in 8 games.",
+    "League averages this season: home teams 1.58 goals per game, away teams 1.25.",
+    "Recent league form (newest first): Crystal Palace FC DWDLL, Arsenal FC WWDDD (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Crystal Palace FC has 7 home games and Arsenal FC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "171",
+    "name": "Kai Havertz",
+    "team": "Arsenal FC",
+    "probability": 0.394,
+    "confidence": 0.315,
+    "reasoning": "6 of Arsenal FC's 28 league goals this season (21%), applied to the 2.34 goals the model expects from them here.",
+    "evidence": [
+     "Kai Havertz: 6 league goals in 16 appearances this season.",
+     "Arsenal FC have scored 28 league goals in 16 games; the model expects 2.34 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "7427",
+    "name": "Martin Ødegaard",
+    "team": "Arsenal FC",
+    "probability": 0.341,
+    "confidence": 0.273,
+    "reasoning": "5 of Arsenal FC's 28 league goals this season (18%), applied to the 2.34 goals the model expects from them here.",
+    "evidence": [
+     "Martin Ødegaard: 5 league goals in 16 appearances this season.",
+     "Arsenal FC have scored 28 league goals in 16 games; the model expects 2.34 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "99813",
+    "name": "Bukayo Saka",
+    "team": "Arsenal FC",
+    "probability": 0.221,
+    "confidence": 0.177,
+    "reasoning": "3 of Arsenal FC's 28 league goals this season (11%), applied to the 2.34 goals the model expects from them here.",
+    "evidence": [
+     "Bukayo Saka: 3 league goals in 7 appearances this season.",
+     "Arsenal FC have scored 28 league goals in 16 games; the model expects 2.34 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "0-2",
+    "probability": 0.108
+   },
+   "alternatives": [
+    {
+     "score": "1-2",
+     "probability": 0.097
+    },
+    {
+     "score": "0-1",
+     "probability": 0.092
+    },
+    {
+     "score": "0-3",
+     "probability": 0.084
+    }
+   ],
+   "confidence": 0.269,
+   "reasoning": "0–2 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 0.90 (Crystal Palace FC) and 2.34 (Arsenal FC).",
+    "Top scorelines: 0-2 (10.8%), 1-2 (9.7%), 0-1 (9.2%), 0-3 (8.4%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Crystal Palace FC has 7 home games and Arsenal FC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-26T11:25:26.778Z",
+ "lockedAt": "2026-12-26T11:25:42.648Z",
+ "result": null
+}
