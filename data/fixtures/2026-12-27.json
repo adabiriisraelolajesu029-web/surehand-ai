@@ -2,7 +2,7 @@
  {
   "id": "560706",
   "kickoffUtc": "2026-12-27T14:00:00.000Z",
-  "status": "scheduled",
+  "status": "finished",
   "league": {
    "id": "PL",
    "name": "Premier League",
@@ -22,7 +22,7 @@
  {
   "id": "560703",
   "kickoffUtc": "2026-12-27T16:30:00.000Z",
-  "status": "scheduled",
+  "status": "live",
   "league": {
    "id": "PL",
    "name": "Premier League",

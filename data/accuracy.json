@@ -1,22 +1,33 @@
 {
- "settled": 408,
+ "settled": 409,
  "outcome": {
-  "n": 408,
-  "hit": 205,
-  "rate": 0.5024509803921569
+  "n": 409,
+  "hit": 206,
+  "rate": 0.5036674816625917
  },
  "correctScore": {
-  "n": 408,
+  "n": 409,
   "hit": 31,
-  "rate": 0.07598039215686274
+  "rate": 0.07579462102689487
  },
  "goalscorer": {
   "n": 6,
   "hit": 4,
   "rate": 0.6666666666666666
  },
- "updatedAt": "2026-12-27T11:34:36.852Z",
+ "updatedAt": "2026-12-27T17:18:45.993Z",
  "tracked": [
+  {
+   "match": "Coventry City FC v Chelsea FC",
+   "lockedAt": "2026-12-26T03:11:39.685Z",
+   "pick": "A",
+   "score": "1-2",
+   "actual": {
+    "home": 1,
+    "away": 3
+   },
+   "scorers": []
+  },
   {
    "match": "Newcastle United FC v Manchester City FC",
    "lockedAt": "2026-12-25T11:55:41.286Z",
@@ -1129,17 +1140,6 @@
    "actual": {
     "home": 4,
     "away": 0
-   },
-   "scorers": []
-  },
-  {
-   "match": "LASK Linz v Fenerbahçe SK",
-   "lockedAt": "2026-12-08T08:24:06.251Z",
-   "pick": "H",
-   "score": "2-1",
-   "actual": {
-    "home": 2,
-    "away": 2
    },
    "scorers": []
   }
