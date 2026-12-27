@@ -1,0 +1,22 @@
+[
+ {
+  "id": "560724",
+  "kickoffUtc": "2027-01-01T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "341",
+   "name": "Leeds United FC",
+   "short": "LEE"
+  },
+  "away": {
+   "id": "62",
+   "name": "Everton FC",
+   "short": "EVE"
+  }
+ }
+]

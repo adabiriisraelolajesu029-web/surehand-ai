@@ -1,5 +1,25 @@
 [
  {
+  "id": "560712",
+  "kickoffUtc": "2026-12-30T19:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "63",
+   "name": "Fulham FC",
+   "short": "FUL"
+  },
+  "away": {
+   "id": "57",
+   "name": "Arsenal FC",
+   "short": "ARS"
+  }
+ },
+ {
   "id": "560721",
   "kickoffUtc": "2026-12-30T19:30:00.000Z",
   "status": "scheduled",
@@ -37,26 +57,6 @@
    "id": "71",
    "name": "Sunderland AFC",
    "short": "SUN"
-  }
- },
- {
-  "id": "560712",
-  "kickoffUtc": "2026-12-30T19:30:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "PL",
-   "name": "Premier League",
-   "country": "England"
-  },
-  "home": {
-   "id": "63",
-   "name": "Fulham FC",
-   "short": "FUL"
-  },
-  "away": {
-   "id": "57",
-   "name": "Arsenal FC",
-   "short": "ARS"
   }
  },
  {
