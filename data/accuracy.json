@@ -1,22 +1,44 @@
 {
- "settled": 409,
+ "settled": 411,
  "outcome": {
-  "n": 409,
+  "n": 411,
   "hit": 206,
-  "rate": 0.5036674816625917
+  "rate": 0.5012165450121655
  },
  "correctScore": {
-  "n": 409,
+  "n": 411,
   "hit": 31,
-  "rate": 0.07579462102689487
+  "rate": 0.07542579075425791
  },
  "goalscorer": {
   "n": 6,
   "hit": 4,
   "rate": 0.6666666666666666
  },
- "updatedAt": "2026-12-28T03:00:09.135Z",
+ "updatedAt": "2026-12-28T13:53:41.327Z",
  "tracked": [
+  {
+   "match": "Crystal Palace FC v Arsenal FC",
+   "lockedAt": "2026-12-26T11:25:42.648Z",
+   "pick": "A",
+   "score": "0-2",
+   "actual": {
+    "home": 1,
+    "away": 1
+   },
+   "scorers": []
+  },
+  {
+   "match": "Manchester United FC v Nottingham Forest FC",
+   "lockedAt": "2026-12-26T11:25:26.778Z",
+   "pick": "A",
+   "score": "1-1",
+   "actual": {
+    "home": 2,
+    "away": 0
+   },
+   "scorers": []
+  },
   {
    "match": "Coventry City FC v Chelsea FC",
    "lockedAt": "2026-12-26T03:11:39.685Z",
@@ -1118,28 +1140,6 @@
    "actual": {
     "home": 1,
     "away": 1
-   },
-   "scorers": []
-  },
-  {
-   "match": "Liverpool FC v FC Porto",
-   "lockedAt": "2026-12-08T08:24:43.460Z",
-   "pick": "H",
-   "score": "2-1",
-   "actual": {
-    "home": 1,
-    "away": 2
-   },
-   "scorers": []
-  },
-  {
-   "match": "Racing Club de Lens v FK Bodø/Glimt",
-   "lockedAt": "2026-12-08T08:22:51.800Z",
-   "pick": "A",
-   "score": "1-2",
-   "actual": {
-    "home": 4,
-    "away": 0
    },
    "scorers": []
   }

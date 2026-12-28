@@ -1,0 +1,389 @@
+[
+ {
+  "fixture": {
+   "id": "560716",
+   "kickoffUtc": "2026-12-29T19:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "322",
+    "name": "Hull City AFC",
+    "short": "HUL"
+   },
+   "away": {
+    "id": "341",
+    "name": "Leeds United FC",
+    "short": "LEE"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.445,
+    "draw": 0.345,
+    "awayWin": 0.21,
+    "pick": "H",
+    "confidence": 0.445,
+    "reasoning": "Poisson model: expected goals Hull City AFC 0.99 vs Leeds United FC 0.58, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "Hull City AFC at home: 3W-6D-0L, 13 scored and 7 conceded in 9 games.",
+     "Leeds United FC away: 2W-3D-4L, 7 scored and 10 conceded in 9 games.",
+     "League averages this season: home teams 1.54 goals per game, away teams 1.25.",
+     "Recent league form (newest first): Hull City AFC DLWWD, Leeds United FC LWDWL (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Hull City AFC has 9 home games and Leeds United FC 9 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "4359",
+     "name": "Oliver McBurnie",
+     "team": "Hull City AFC",
+     "probability": 0.261,
+     "confidence": 0.209,
+     "reasoning": "7 of Hull City AFC's 23 league goals this season (30%), applied to the 0.99 goals the model expects from them here.",
+     "evidence": [
+      "Oliver McBurnie: 7 league goals in 14 appearances this season.",
+      "Hull City AFC have scored 23 league goals in 17 games; the model expects 0.99 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "7839",
+     "name": "Dominic Calvert-Lewin",
+     "team": "Leeds United FC",
+     "probability": 0.212,
+     "confidence": 0.17,
+     "reasoning": "9 of Leeds United FC's 22 league goals this season (41%), applied to the 0.58 goals the model expects from them here.",
+     "evidence": [
+      "Dominic Calvert-Lewin: 9 league goals in 17 appearances this season.",
+      "Leeds United FC have scored 22 league goals in 17 games; the model expects 0.58 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "213072",
+     "name": "Mohamed Belloumi",
+     "team": "Hull City AFC",
+     "probability": 0.159,
+     "confidence": 0.127,
+     "reasoning": "4 of Hull City AFC's 23 league goals this season (17%), applied to the 0.99 goals the model expects from them here.",
+     "evidence": [
+      "Mohamed Belloumi: 4 league goals in 16 appearances this season.",
+      "Hull City AFC have scored 23 league goals in 17 games; the model expects 0.99 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "0-0",
+     "probability": 0.207
+    },
+    "alternatives": [
+     {
+      "score": "1-0",
+      "probability": 0.206
+     },
+     {
+      "score": "0-1",
+      "probability": 0.12
+     },
+     {
+      "score": "1-1",
+      "probability": 0.12
+     }
+    ],
+    "confidence": 0.3,
+    "reasoning": "0–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 0.99 (Hull City AFC) and 0.58 (Leeds United FC).",
+     "Top scorelines: 0-0 (20.7%), 1-0 (20.6%), 0-1 (12.0%), 1-1 (12.0%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Hull City AFC has 9 home games and Leeds United FC 9 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-28T13:52:45.526Z"
+ },
+ {
+  "fixture": {
+   "id": "560719",
+   "kickoffUtc": "2026-12-29T19:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "73",
+    "name": "Tottenham Hotspur FC",
+    "short": "TOT"
+   },
+   "away": {
+    "id": "397",
+    "name": "Brighton & Hove Albion FC",
+    "short": "BHA"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.209,
+    "draw": 0.299,
+    "awayWin": 0.492,
+    "pick": "A",
+    "confidence": 0.492,
+    "reasoning": "Poisson model: expected goals Tottenham Hotspur FC 0.69 vs Brighton & Hove Albion FC 1.24, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "Tottenham Hotspur FC at home: 4W-3D-2L, 12 scored and 8 conceded in 9 games.",
+     "Brighton & Hove Albion FC away: 4W-2D-3L, 15 scored and 8 conceded in 9 games.",
+     "League averages this season: home teams 1.54 goals per game, away teams 1.25.",
+     "Recent league form (newest first): Tottenham Hotspur FC WLLDD, Brighton & Hove Albion FC WWWDD (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Tottenham Hotspur FC has 9 home games and Brighton & Hove Albion FC 9 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "8273",
+     "name": "Pascal Groß",
+     "team": "Brighton & Hove Albion FC",
+     "probability": 0.186,
+     "confidence": 0.149,
+     "reasoning": "6 of Brighton & Hove Albion FC's 36 league goals this season (17%), applied to the 1.24 goals the model expects from them here.",
+     "evidence": [
+      "Pascal Groß: 6 league goals in 17 appearances this season.",
+      "Brighton & Hove Albion FC have scored 36 league goals in 17 games; the model expects 1.24 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "3992",
+     "name": "James Maddison",
+     "team": "Tottenham Hotspur FC",
+     "probability": 0.176,
+     "confidence": 0.14,
+     "reasoning": "5 of Tottenham Hotspur FC's 18 league goals this season (28%), applied to the 0.69 goals the model expects from them here.",
+     "evidence": [
+      "James Maddison: 5 league goals in 14 appearances this season.",
+      "Tottenham Hotspur FC have scored 18 league goals in 17 games; the model expects 0.69 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "190851",
+     "name": "Jack Hinshelwood",
+     "team": "Brighton & Hove Albion FC",
+     "probability": 0.158,
+     "confidence": 0.126,
+     "reasoning": "5 of Brighton & Hove Albion FC's 36 league goals this season (14%), applied to the 1.24 goals the model expects from them here.",
+     "evidence": [
+      "Jack Hinshelwood: 5 league goals in 12 appearances this season.",
+      "Brighton & Hove Albion FC have scored 36 league goals in 17 games; the model expects 1.24 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "0-1",
+     "probability": 0.179
+    },
+    "alternatives": [
+     {
+      "score": "0-0",
+      "probability": 0.145
+     },
+     {
+      "score": "1-1",
+      "probability": 0.125
+     },
+     {
+      "score": "0-2",
+      "probability": 0.111
+     }
+    ],
+    "confidence": 0.3,
+    "reasoning": "0–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 0.69 (Tottenham Hotspur FC) and 1.24 (Brighton & Hove Albion FC).",
+     "Top scorelines: 0-1 (17.9%), 0-0 (14.5%), 1-1 (12.5%), 0-2 (11.1%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Tottenham Hotspur FC has 9 home games and Brighton & Hove Albion FC 9 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-28T13:52:29.650Z"
+ },
+ {
+  "fixture": {
+   "id": "560720",
+   "kickoffUtc": "2026-12-29T20:15:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "62",
+    "name": "Everton FC",
+    "short": "EVE"
+   },
+   "away": {
+    "id": "65",
+    "name": "Manchester City FC",
+    "short": "MCI"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.222,
+    "draw": 0.225,
+    "awayWin": 0.553,
+    "pick": "A",
+    "confidence": 0.553,
+    "reasoning": "Poisson model: expected goals Everton FC 1.11 vs Manchester City FC 1.88, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "Everton FC at home: 3W-3D-2L, 11 scored and 10 conceded in 8 games.",
+     "Manchester City FC away: 4W-2D-2L, 15 scored and 10 conceded in 8 games.",
+     "League averages this season: home teams 1.54 goals per game, away teams 1.25.",
+     "Recent league form (newest first): Everton FC LLLDL, Manchester City FC WWDDW (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Everton FC has 8 home games and Manchester City FC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "38101",
+     "name": "Erling Haaland",
+     "team": "Manchester City FC",
+     "probability": 0.587,
+     "confidence": 0.4,
+     "reasoning": "16 of Manchester City FC's 34 league goals this season (47%), applied to the 1.88 goals the model expects from them here.",
+     "evidence": [
+      "Erling Haaland: 16 league goals in 17 appearances this season.",
+      "Manchester City FC have scored 34 league goals in 17 games; the model expects 1.88 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "171995",
+     "name": "Thierno Barry",
+     "team": "Everton FC",
+     "probability": 0.35,
+     "confidence": 0.28,
+     "reasoning": "7 of Everton FC's 18 league goals this season (39%), applied to the 1.11 goals the model expects from them here.",
+     "evidence": [
+      "Thierno Barry: 7 league goals in 17 appearances this season.",
+      "Everton FC have scored 18 league goals in 17 games; the model expects 1.11 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "133242",
+     "name": "Rayan Cherki",
+     "team": "Manchester City FC",
+     "probability": 0.241,
+     "confidence": 0.193,
+     "reasoning": "5 of Manchester City FC's 34 league goals this season (15%), applied to the 1.88 goals the model expects from them here.",
+     "evidence": [
+      "Rayan Cherki: 5 league goals in 16 appearances this season.",
+      "Manchester City FC have scored 34 league goals in 17 games; the model expects 1.88 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "1-1",
+     "probability": 0.105
+    },
+    "alternatives": [
+     {
+      "score": "1-2",
+      "probability": 0.099
+     },
+     {
+      "score": "0-1",
+      "probability": 0.095
+     },
+     {
+      "score": "0-2",
+      "probability": 0.089
+     }
+    ],
+    "confidence": 0.263,
+    "reasoning": "1–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 1.11 (Everton FC) and 1.88 (Manchester City FC).",
+     "Top scorelines: 1-1 (10.5%), 1-2 (9.9%), 0-1 (9.5%), 0-2 (8.9%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Everton FC has 8 home games and Manchester City FC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-28T13:53:04.039Z"
+ }
+]
