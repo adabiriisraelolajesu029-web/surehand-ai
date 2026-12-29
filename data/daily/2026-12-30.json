@@ -1,0 +1,905 @@
+[
+ {
+  "fixture": {
+   "id": "560712",
+   "kickoffUtc": "2026-12-30T19:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "63",
+    "name": "Fulham FC",
+    "short": "FUL"
+   },
+   "away": {
+    "id": "57",
+    "name": "Arsenal FC",
+    "short": "ARS"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.116,
+    "draw": 0.219,
+    "awayWin": 0.665,
+    "pick": "A",
+    "confidence": 0.665,
+    "reasoning": "Poisson model: expected goals Fulham FC 0.59 vs Arsenal FC 1.79, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "Fulham FC at home: 1W-2D-5L, 8 scored and 16 conceded in 8 games.",
+     "Arsenal FC away: 4W-4D-1L, 10 scored and 8 conceded in 9 games.",
+     "League averages this season: home teams 1.54 goals per game, away teams 1.25.",
+     "Recent league form (newest first): Fulham FC LLLDD, Arsenal FC DWWDD (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Fulham FC has 8 home games and Arsenal FC 9 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "171",
+     "name": "Kai Havertz",
+     "team": "Arsenal FC",
+     "probability": 0.351,
+     "confidence": 0.281,
+     "reasoning": "7 of Arsenal FC's 29 league goals this season (24%), applied to the 1.79 goals the model expects from them here.",
+     "evidence": [
+      "Kai Havertz: 7 league goals in 17 appearances this season.",
+      "Arsenal FC have scored 29 league goals in 17 games; the model expects 1.79 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "7427",
+     "name": "Martin Ødegaard",
+     "team": "Arsenal FC",
+     "probability": 0.265,
+     "confidence": 0.212,
+     "reasoning": "5 of Arsenal FC's 29 league goals this season (17%), applied to the 1.79 goals the model expects from them here.",
+     "evidence": [
+      "Martin Ødegaard: 5 league goals in 17 appearances this season.",
+      "Arsenal FC have scored 29 league goals in 17 games; the model expects 1.79 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "99813",
+     "name": "Bukayo Saka",
+     "team": "Arsenal FC",
+     "probability": 0.169,
+     "confidence": 0.135,
+     "reasoning": "3 of Arsenal FC's 29 league goals this season (10%), applied to the 1.79 goals the model expects from them here.",
+     "evidence": [
+      "Bukayo Saka: 3 league goals in 7 appearances this season.",
+      "Arsenal FC have scored 29 league goals in 17 games; the model expects 1.79 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "0-1",
+     "probability": 0.166
+    },
+    "alternatives": [
+     {
+      "score": "0-2",
+      "probability": 0.149
+     },
+     {
+      "score": "1-1",
+      "probability": 0.098
+     },
+     {
+      "score": "0-0",
+      "probability": 0.093
+     }
+    ],
+    "confidence": 0.3,
+    "reasoning": "0–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 0.59 (Fulham FC) and 1.79 (Arsenal FC).",
+     "Top scorelines: 0-1 (16.6%), 0-2 (14.9%), 1-1 (9.8%), 0-0 (9.3%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Fulham FC has 8 home games and Arsenal FC 9 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-29T13:17:17.568Z"
+ },
+ {
+  "fixture": {
+   "id": "560713",
+   "kickoffUtc": "2026-12-30T19:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "1076",
+    "name": "Coventry City FC",
+    "short": "COV"
+   },
+   "away": {
+    "id": "402",
+    "name": "Brentford FC",
+    "short": "BRE"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.111,
+    "draw": 0.157,
+    "awayWin": 0.732,
+    "pick": "A",
+    "confidence": 0.732,
+    "reasoning": "Poisson model: expected goals Coventry City FC 0.91 vs Brentford FC 2.58, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "Coventry City FC at home: 4W-0D-5L, 13 scored and 20 conceded in 9 games.",
+     "Brentford FC away: 2W-5D-1L, 12 scored and 8 conceded in 8 games.",
+     "League averages this season: home teams 1.54 goals per game, away teams 1.25.",
+     "Recent league form (newest first): Coventry City FC LDLLW, Brentford FC DLWDD (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Coventry City FC has 9 home games and Brentford FC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "101910",
+     "name": "Keane Lewis-Potter",
+     "team": "Brentford FC",
+     "probability": 0.359,
+     "confidence": 0.287,
+     "reasoning": "5 of Brentford FC's 29 league goals this season (17%), applied to the 2.58 goals the model expects from them here.",
+     "evidence": [
+      "Keane Lewis-Potter: 5 league goals in 17 appearances this season.",
+      "Brentford FC have scored 29 league goals in 17 games; the model expects 2.58 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "123286",
+     "name": "Kevin Schade",
+     "team": "Brentford FC",
+     "probability": 0.299,
+     "confidence": 0.239,
+     "reasoning": "4 of Brentford FC's 29 league goals this season (14%), applied to the 2.58 goals the model expects from them here.",
+     "evidence": [
+      "Kevin Schade: 4 league goals in 17 appearances this season.",
+      "Brentford FC have scored 29 league goals in 17 games; the model expects 2.58 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "10000",
+     "name": "Vitaly Janelt",
+     "team": "Brentford FC",
+     "probability": 0.234,
+     "confidence": 0.187,
+     "reasoning": "3 of Brentford FC's 29 league goals this season (10%), applied to the 2.58 goals the model expects from them here.",
+     "evidence": [
+      "Vitaly Janelt: 3 league goals in 16 appearances this season.",
+      "Brentford FC have scored 29 league goals in 17 games; the model expects 2.58 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "0-2",
+     "probability": 0.101
+    },
+    "alternatives": [
+     {
+      "score": "1-2",
+      "probability": 0.093
+     },
+     {
+      "score": "0-3",
+      "probability": 0.087
+     },
+     {
+      "score": "1-3",
+      "probability": 0.08
+     }
+    ],
+    "confidence": 0.254,
+    "reasoning": "0–2 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 0.91 (Coventry City FC) and 2.58 (Brentford FC).",
+     "Top scorelines: 0-2 (10.1%), 1-2 (9.3%), 0-3 (8.7%), 1-3 (8.0%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Coventry City FC has 9 home games and Brentford FC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-29T13:16:43.257Z"
+ },
+ {
+  "fixture": {
+   "id": "560714",
+   "kickoffUtc": "2026-12-30T20:15:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "58",
+    "name": "Aston Villa FC",
+    "short": "AVL"
+   },
+   "away": {
+    "id": "64",
+    "name": "Liverpool FC",
+    "short": "LIV"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.318,
+    "draw": 0.265,
+    "awayWin": 0.417,
+    "pick": "A",
+    "confidence": 0.417,
+    "reasoning": "Poisson model: expected goals Aston Villa FC 1.17 vs Liverpool FC 1.38, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "Aston Villa FC at home: 3W-4D-2L, 13 scored and 11 conceded in 9 games.",
+     "Liverpool FC away: 4W-3D-1L, 12 scored and 9 conceded in 8 games.",
+     "League averages this season: home teams 1.54 goals per game, away teams 1.25.",
+     "Recent league form (newest first): Aston Villa FC WWWDW, Liverpool FC DWDLW (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Aston Villa FC has 9 home games and Liverpool FC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "6486",
+     "name": "Alexander Isak",
+     "team": "Liverpool FC",
+     "probability": 0.332,
+     "confidence": 0.266,
+     "reasoning": "7 of Liverpool FC's 24 league goals this season (29%), applied to the 1.38 goals the model expects from them here.",
+     "evidence": [
+      "Alexander Isak: 7 league goals in 16 appearances this season.",
+      "Liverpool FC have scored 24 league goals in 17 games; the model expects 1.38 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "152515",
+     "name": "Nicolas Jackson",
+     "team": "Aston Villa FC",
+     "probability": 0.315,
+     "confidence": 0.252,
+     "reasoning": "10 of Aston Villa FC's 31 league goals this season (32%), applied to the 1.17 goals the model expects from them here.",
+     "evidence": [
+      "Nicolas Jackson: 10 league goals in 16 appearances this season.",
+      "Aston Villa FC have scored 31 league goals in 17 games; the model expects 1.17 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "260718",
+     "name": "Alysson",
+     "team": "Aston Villa FC",
+     "probability": 0.261,
+     "confidence": 0.209,
+     "reasoning": "8 of Aston Villa FC's 31 league goals this season (26%), applied to the 1.17 goals the model expects from them here.",
+     "evidence": [
+      "Alysson: 8 league goals in 15 appearances this season.",
+      "Aston Villa FC have scored 31 league goals in 17 games; the model expects 1.17 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "1-1",
+     "probability": 0.126
+    },
+    "alternatives": [
+     {
+      "score": "0-1",
+      "probability": 0.107
+     },
+     {
+      "score": "1-0",
+      "probability": 0.091
+     },
+     {
+      "score": "1-2",
+      "probability": 0.087
+     }
+    ],
+    "confidence": 0.3,
+    "reasoning": "1–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 1.17 (Aston Villa FC) and 1.38 (Liverpool FC).",
+     "Top scorelines: 1-1 (12.6%), 0-1 (10.7%), 1-0 (9.1%), 1-2 (8.7%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Aston Villa FC has 9 home games and Liverpool FC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-29T13:18:32.235Z"
+ },
+ {
+  "fixture": {
+   "id": "560715",
+   "kickoffUtc": "2026-12-30T19:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "67",
+    "name": "Newcastle United FC",
+    "short": "NEW"
+   },
+   "away": {
+    "id": "351",
+    "name": "Nottingham Forest FC",
+    "short": "NOT"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.473,
+    "draw": 0.259,
+    "awayWin": 0.269,
+    "pick": "H",
+    "confidence": 0.473,
+    "reasoning": "Poisson model: expected goals Newcastle United FC 1.50 vs Nottingham Forest FC 1.06, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "Newcastle United FC at home: 2W-3D-4L, 11 scored and 13 conceded in 9 games.",
+     "Nottingham Forest FC away: 1W-4D-4L, 9 scored and 16 conceded in 9 games.",
+     "League averages this season: home teams 1.54 goals per game, away teams 1.25.",
+     "Recent league form (newest first): Newcastle United FC LWWLW, Nottingham Forest FC LWDDD (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Newcastle United FC has 9 home games and Nottingham Forest FC 9 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "8076",
+     "name": "Harvey Barnes",
+     "team": "Newcastle United FC",
+     "probability": 0.369,
+     "confidence": 0.295,
+     "reasoning": "8 of Newcastle United FC's 26 league goals this season (31%), applied to the 1.50 goals the model expects from them here.",
+     "evidence": [
+      "Harvey Barnes: 8 league goals in 17 appearances this season.",
+      "Newcastle United FC have scored 26 league goals in 17 games; the model expects 1.50 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "151095",
+     "name": "Liam Delap",
+     "team": "Nottingham Forest FC",
+     "probability": 0.268,
+     "confidence": 0.215,
+     "reasoning": "5 of Nottingham Forest FC's 17 league goals this season (29%), applied to the 1.06 goals the model expects from them here.",
+     "evidence": [
+      "Liam Delap: 5 league goals in 15 appearances this season.",
+      "Nottingham Forest FC have scored 17 league goals in 17 games; the model expects 1.06 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "77641",
+     "name": "Dan Ndoye",
+     "team": "Nottingham Forest FC",
+     "probability": 0.221,
+     "confidence": 0.177,
+     "reasoning": "4 of Nottingham Forest FC's 17 league goals this season (24%), applied to the 1.06 goals the model expects from them here.",
+     "evidence": [
+      "Dan Ndoye: 4 league goals in 17 appearances this season.",
+      "Nottingham Forest FC have scored 17 league goals in 17 games; the model expects 1.06 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "1-1",
+     "probability": 0.123
+    },
+    "alternatives": [
+     {
+      "score": "1-0",
+      "probability": 0.116
+     },
+     {
+      "score": "2-1",
+      "probability": 0.092
+     },
+     {
+      "score": "2-0",
+      "probability": 0.087
+     }
+    ],
+    "confidence": 0.3,
+    "reasoning": "1–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 1.50 (Newcastle United FC) and 1.06 (Nottingham Forest FC).",
+     "Top scorelines: 1-1 (12.3%), 1-0 (11.6%), 2-1 (9.2%), 2-0 (8.7%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Newcastle United FC has 9 home games and Nottingham Forest FC 9 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-29T13:16:58.907Z"
+ },
+ {
+  "fixture": {
+   "id": "560717",
+   "kickoffUtc": "2026-12-30T19:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "66",
+    "name": "Manchester United FC",
+    "short": "MUN"
+   },
+   "away": {
+    "id": "71",
+    "name": "Sunderland AFC",
+    "short": "SUN"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.445,
+    "draw": 0.222,
+    "awayWin": 0.333,
+    "pick": "H",
+    "confidence": 0.445,
+    "reasoning": "Poisson model: expected goals Manchester United FC 1.87 vs Sunderland AFC 1.60, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "Manchester United FC at home: 3W-2D-3L, 15 scored and 16 conceded in 8 games.",
+     "Sunderland AFC away: 2W-2D-5L, 10 scored and 15 conceded in 9 games.",
+     "League averages this season: home teams 1.54 goals per game, away teams 1.25.",
+     "Recent league form (newest first): Manchester United FC WLLWL, Sunderland AFC WDDWL (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Manchester United FC has 8 home games and Sunderland AFC 9 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "3257",
+     "name": "Bruno Fernandes",
+     "team": "Manchester United FC",
+     "probability": 0.435,
+     "confidence": 0.348,
+     "reasoning": "7 of Manchester United FC's 23 league goals this season (30%), applied to the 1.87 goals the model expects from them here.",
+     "evidence": [
+      "Bruno Fernandes: 7 league goals in 17 appearances this season.",
+      "Manchester United FC have scored 23 league goals in 17 games; the model expects 1.87 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "8626",
+     "name": "Bryan Mbeumo",
+     "team": "Manchester United FC",
+     "probability": 0.335,
+     "confidence": 0.268,
+     "reasoning": "5 of Manchester United FC's 23 league goals this season (22%), applied to the 1.87 goals the model expects from them here.",
+     "evidence": [
+      "Bryan Mbeumo: 5 league goals in 17 appearances this season.",
+      "Manchester United FC have scored 23 league goals in 17 games; the model expects 1.87 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "83599",
+     "name": "Wilson Isidor",
+     "team": "Sunderland AFC",
+     "probability": 0.259,
+     "confidence": 0.207,
+     "reasoning": "3 of Sunderland AFC's 16 league goals this season (19%), applied to the 1.60 goals the model expects from them here.",
+     "evidence": [
+      "Wilson Isidor: 3 league goals in 14 appearances this season.",
+      "Sunderland AFC have scored 16 league goals in 17 games; the model expects 1.60 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "1-1",
+     "probability": 0.093
+    },
+    "alternatives": [
+     {
+      "score": "2-1",
+      "probability": 0.087
+     },
+     {
+      "score": "1-2",
+      "probability": 0.074
+     },
+     {
+      "score": "2-2",
+      "probability": 0.07
+     }
+    ],
+    "confidence": 0.232,
+    "reasoning": "1–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 1.87 (Manchester United FC) and 1.60 (Sunderland AFC).",
+     "Top scorelines: 1-1 (9.3%), 2-1 (8.7%), 1-2 (7.4%), 2-2 (7.0%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Manchester United FC has 8 home games and Sunderland AFC 9 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-29T13:17:54.800Z"
+ },
+ {
+  "fixture": {
+   "id": "560718",
+   "kickoffUtc": "2026-12-30T20:15:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "349",
+    "name": "Ipswich Town FC",
+    "short": "IPS"
+   },
+   "away": {
+    "id": "61",
+    "name": "Chelsea FC",
+    "short": "CHE"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.213,
+    "draw": 0.198,
+    "awayWin": 0.589,
+    "pick": "A",
+    "confidence": 0.589,
+    "reasoning": "Poisson model: expected goals Ipswich Town FC 1.30 vs Chelsea FC 2.25, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "Ipswich Town FC at home: 2W-3D-3L, 8 scored and 12 conceded in 8 games.",
+     "Chelsea FC away: 3W-1D-4L, 14 scored and 15 conceded in 8 games.",
+     "League averages this season: home teams 1.54 goals per game, away teams 1.25.",
+     "Recent league form (newest first): Ipswich Town FC DLLLL, Chelsea FC WLDWW (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Ipswich Town FC has 8 home games and Chelsea FC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "103125",
+     "name": "João Pedro",
+     "team": "Chelsea FC",
+     "probability": 0.421,
+     "confidence": 0.337,
+     "reasoning": "8 of Chelsea FC's 33 league goals this season (24%), applied to the 2.25 goals the model expects from them here.",
+     "evidence": [
+      "João Pedro: 8 league goals in 8 appearances this season.",
+      "Chelsea FC have scored 33 league goals in 17 games; the model expects 2.25 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "82140",
+     "name": "Morgan Rogers",
+     "team": "Chelsea FC",
+     "probability": 0.336,
+     "confidence": 0.269,
+     "reasoning": "6 of Chelsea FC's 33 league goals this season (18%), applied to the 2.25 goals the model expects from them here.",
+     "evidence": [
+      "Morgan Rogers: 6 league goals in 17 appearances this season.",
+      "Chelsea FC have scored 33 league goals in 17 games; the model expects 2.25 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "144892",
+     "name": "Cole Palmer",
+     "team": "Chelsea FC",
+     "probability": 0.239,
+     "confidence": 0.191,
+     "reasoning": "4 of Chelsea FC's 33 league goals this season (12%), applied to the 2.25 goals the model expects from them here.",
+     "evidence": [
+      "Cole Palmer: 4 league goals in 17 appearances this season.",
+      "Chelsea FC have scored 33 league goals in 17 games; the model expects 2.25 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "1-2",
+     "probability": 0.095
+    },
+    "alternatives": [
+     {
+      "score": "1-1",
+      "probability": 0.084
+     },
+     {
+      "score": "0-2",
+      "probability": 0.073
+     },
+     {
+      "score": "1-3",
+      "probability": 0.071
+     }
+    ],
+    "confidence": 0.236,
+    "reasoning": "1–2 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 1.30 (Ipswich Town FC) and 2.25 (Chelsea FC).",
+     "Top scorelines: 1-2 (9.5%), 1-1 (8.4%), 0-2 (7.3%), 1-3 (7.1%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Ipswich Town FC has 8 home games and Chelsea FC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-29T13:18:13.314Z"
+ },
+ {
+  "fixture": {
+   "id": "560721",
+   "kickoffUtc": "2026-12-30T19:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "354",
+    "name": "Crystal Palace FC",
+    "short": "CRY"
+   },
+   "away": {
+    "id": "1044",
+    "name": "AFC Bournemouth",
+    "short": "BOU"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.284,
+    "draw": 0.193,
+    "awayWin": 0.522,
+    "pick": "A",
+    "confidence": 0.522,
+    "reasoning": "Poisson model: expected goals Crystal Palace FC 1.78 vs AFC Bournemouth 2.42, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "Crystal Palace FC at home: 2W-1D-5L, 12 scored and 18 conceded in 8 games.",
+     "AFC Bournemouth away: 3W-1D-4L, 12 scored and 16 conceded in 8 games.",
+     "League averages this season: home teams 1.54 goals per game, away teams 1.25.",
+     "Recent league form (newest first): Crystal Palace FC DDWDL, AFC Bournemouth LDLLD (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Crystal Palace FC has 8 home games and AFC Bournemouth 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "6396",
+     "name": "Marcus Tavernier",
+     "team": "AFC Bournemouth",
+     "probability": 0.483,
+     "confidence": 0.386,
+     "reasoning": "6 of AFC Bournemouth's 22 league goals this season (27%), applied to the 2.42 goals the model expects from them here.",
+     "evidence": [
+      "Marcus Tavernier: 6 league goals in 17 appearances this season.",
+      "AFC Bournemouth have scored 22 league goals in 17 games; the model expects 2.42 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "131260",
+     "name": "Evanilson",
+     "team": "AFC Bournemouth",
+     "probability": 0.483,
+     "confidence": 0.386,
+     "reasoning": "6 of AFC Bournemouth's 22 league goals this season (27%), applied to the 2.42 goals the model expects from them here.",
+     "evidence": [
+      "Evanilson: 6 league goals in 17 appearances this season.",
+      "AFC Bournemouth have scored 22 league goals in 17 games; the model expects 2.42 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "641",
+     "name": "Jean-Philippe Mateta",
+     "team": "Crystal Palace FC",
+     "probability": 0.321,
+     "confidence": 0.257,
+     "reasoning": "5 of Crystal Palace FC's 23 league goals this season (22%), applied to the 1.78 goals the model expects from them here.",
+     "evidence": [
+      "Jean-Philippe Mateta: 5 league goals in 8 appearances this season.",
+      "Crystal Palace FC have scored 23 league goals in 17 games; the model expects 1.78 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "1-2",
+     "probability": 0.078
+    },
+    "alternatives": [
+     {
+      "score": "2-2",
+      "probability": 0.07
+     },
+     {
+      "score": "1-1",
+      "probability": 0.065
+     },
+     {
+      "score": "1-3",
+      "probability": 0.063
+     }
+    ],
+    "confidence": 0.196,
+    "reasoning": "1–2 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 1.78 (Crystal Palace FC) and 2.42 (AFC Bournemouth).",
+     "Top scorelines: 1-2 (7.8%), 2-2 (7.0%), 1-1 (6.5%), 1-3 (6.3%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Crystal Palace FC has 8 home games and AFC Bournemouth 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-29T13:17:36.216Z"
+ }
+]

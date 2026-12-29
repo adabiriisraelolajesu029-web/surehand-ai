@@ -1,0 +1,366 @@
+{
+ "fixtureId": "560718",
+ "kickoffUtc": "2026-12-30T20:15:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "560718",
+   "kickoffUtc": "2026-12-30T20:15:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "349",
+    "name": "Ipswich Town FC",
+    "short": "IPS"
+   },
+   "away": {
+    "id": "61",
+    "name": "Chelsea FC",
+    "short": "CHE"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.5411764705882354,
+   "awayGoals": 1.2529411764705882
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Brentford FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "Brighton & Hove Albion FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Newcastle United FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Leeds United FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Coventry City FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Coventry City FC",
+     "venue": "A",
+     "gf": 3,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Aston Villa FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Manchester City FC",
+     "venue": "A",
+     "gf": 3,
+     "ga": 3,
+     "res": "D"
+    },
+    {
+     "opp": "Liverpool FC",
+     "venue": "H",
+     "gf": 3,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Crystal Palace FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 17,
+     "w": 3,
+     "d": 4,
+     "l": 10,
+     "gf": 18,
+     "ga": 35
+    },
+    "home": {
+     "p": 8,
+     "w": 2,
+     "d": 3,
+     "l": 3,
+     "gf": 8,
+     "ga": 12
+    },
+    "away": {
+     "p": 9,
+     "w": 1,
+     "d": 1,
+     "l": 7,
+     "gf": 10,
+     "ga": 23
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 17,
+     "w": 8,
+     "d": 2,
+     "l": 7,
+     "gf": 33,
+     "ga": 30
+    },
+    "home": {
+     "p": 9,
+     "w": 5,
+     "d": 1,
+     "l": 3,
+     "gf": 19,
+     "ga": 15
+    },
+    "away": {
+     "p": 8,
+     "w": 3,
+     "d": 1,
+     "l": 4,
+     "gf": 14,
+     "ga": 15
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2025-04-13",
+    "homeId": "61",
+    "awayId": "349",
+    "home": "Chelsea FC",
+    "away": "Ipswich Town FC",
+    "hg": 2,
+    "ag": 2
+   },
+   {
+    "date": "2024-12-30",
+    "homeId": "349",
+    "awayId": "61",
+    "home": "Ipswich Town FC",
+    "away": "Chelsea FC",
+    "hg": 2,
+    "ag": 0
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "176628",
+    "name": "Emersonn",
+    "team": "Ipswich Town FC",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "99120",
+    "name": "Leif Davis",
+    "team": "Ipswich Town FC",
+    "pos": "Defence",
+    "apps": 17,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "103125",
+    "name": "João Pedro",
+    "team": "Chelsea FC",
+    "pos": "Offence",
+    "apps": 8,
+    "goals": 8,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "82140",
+    "name": "Morgan Rogers",
+    "team": "Chelsea FC",
+    "pos": "Offence",
+    "apps": 17,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "144892",
+    "name": "Cole Palmer",
+    "team": "Chelsea FC",
+    "pos": "Midfield",
+    "apps": 17,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "150599",
+    "name": "Emanuel Emegha",
+    "team": "Chelsea FC",
+    "pos": "Offence",
+    "apps": 7,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "2074",
+    "name": "Pedro Neto",
+    "team": "Chelsea FC",
+    "pos": "Offence",
+    "apps": 17,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.213,
+   "draw": 0.198,
+   "awayWin": 0.589,
+   "pick": "A",
+   "confidence": 0.589,
+   "reasoning": "Poisson model: expected goals Ipswich Town FC 1.30 vs Chelsea FC 2.25, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Ipswich Town FC at home: 2W-3D-3L, 8 scored and 12 conceded in 8 games.",
+    "Chelsea FC away: 3W-1D-4L, 14 scored and 15 conceded in 8 games.",
+    "League averages this season: home teams 1.54 goals per game, away teams 1.25.",
+    "Recent league form (newest first): Ipswich Town FC DLLLL, Chelsea FC WLDWW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Ipswich Town FC has 8 home games and Chelsea FC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "103125",
+    "name": "João Pedro",
+    "team": "Chelsea FC",
+    "probability": 0.421,
+    "confidence": 0.337,
+    "reasoning": "8 of Chelsea FC's 33 league goals this season (24%), applied to the 2.25 goals the model expects from them here.",
+    "evidence": [
+     "João Pedro: 8 league goals in 8 appearances this season.",
+     "Chelsea FC have scored 33 league goals in 17 games; the model expects 2.25 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "82140",
+    "name": "Morgan Rogers",
+    "team": "Chelsea FC",
+    "probability": 0.336,
+    "confidence": 0.269,
+    "reasoning": "6 of Chelsea FC's 33 league goals this season (18%), applied to the 2.25 goals the model expects from them here.",
+    "evidence": [
+     "Morgan Rogers: 6 league goals in 17 appearances this season.",
+     "Chelsea FC have scored 33 league goals in 17 games; the model expects 2.25 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "144892",
+    "name": "Cole Palmer",
+    "team": "Chelsea FC",
+    "probability": 0.239,
+    "confidence": 0.191,
+    "reasoning": "4 of Chelsea FC's 33 league goals this season (12%), applied to the 2.25 goals the model expects from them here.",
+    "evidence": [
+     "Cole Palmer: 4 league goals in 17 appearances this season.",
+     "Chelsea FC have scored 33 league goals in 17 games; the model expects 2.25 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "1-2",
+    "probability": 0.095
+   },
+   "alternatives": [
+    {
+     "score": "1-1",
+     "probability": 0.084
+    },
+    {
+     "score": "0-2",
+     "probability": 0.073
+    },
+    {
+     "score": "1-3",
+     "probability": 0.071
+    }
+   ],
+   "confidence": 0.236,
+   "reasoning": "1–2 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 1.30 (Ipswich Town FC) and 2.25 (Chelsea FC).",
+    "Top scorelines: 1-2 (9.5%), 1-1 (8.4%), 0-2 (7.3%), 1-3 (7.1%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Ipswich Town FC has 8 home games and Chelsea FC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2026-12-29T13:17:54.801Z",
+ "lockedAt": "2026-12-29T13:18:13.314Z",
+ "result": null
+}
