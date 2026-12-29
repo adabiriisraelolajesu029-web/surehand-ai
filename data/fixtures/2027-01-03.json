@@ -40,26 +40,6 @@
   }
  },
  {
-  "id": "558469",
-  "kickoffUtc": "2027-01-03T14:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "SA",
-   "name": "Serie A",
-   "country": "Italy"
-  },
-  "home": {
-   "id": "115",
-   "name": "Udinese Calcio",
-   "short": "UDI"
-  },
-  "away": {
-   "id": "102",
-   "name": "Atalanta BC",
-   "short": "ATA"
-  }
- },
- {
   "id": "559586",
   "kickoffUtc": "2027-01-03T14:00:00.000Z",
   "status": "scheduled",
@@ -120,6 +100,26 @@
   }
  },
  {
+  "id": "558469",
+  "kickoffUtc": "2027-01-03T14:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "SA",
+   "name": "Serie A",
+   "country": "Italy"
+  },
+  "home": {
+   "id": "115",
+   "name": "Udinese Calcio",
+   "short": "UDI"
+  },
+  "away": {
+   "id": "102",
+   "name": "Atalanta BC",
+   "short": "ATA"
+  }
+ },
+ {
   "id": "564798",
   "kickoffUtc": "2027-01-03T15:15:00.000Z",
   "status": "scheduled",
@@ -140,26 +140,6 @@
   }
  },
  {
-  "id": "559591",
-  "kickoffUtc": "2027-01-03T16:15:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "FL1",
-   "name": "Ligue 1",
-   "country": "France"
-  },
-  "home": {
-   "id": "1045",
-   "name": "Paris FC",
-   "short": "PFC"
-  },
-  "away": {
-   "id": "533",
-   "name": "Le Havre AC",
-   "short": "HAC"
-  }
- },
- {
   "id": "559593",
   "kickoffUtc": "2027-01-03T16:15:00.000Z",
   "status": "scheduled",
@@ -177,6 +157,26 @@
    "id": "576",
    "name": "RC Strasbourg Alsace",
    "short": "RC "
+  }
+ },
+ {
+  "id": "559591",
+  "kickoffUtc": "2027-01-03T16:15:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "FL1",
+   "name": "Ligue 1",
+   "country": "France"
+  },
+  "home": {
+   "id": "1045",
+   "name": "Paris FC",
+   "short": "PFC"
+  },
+  "away": {
+   "id": "533",
+   "name": "Le Havre AC",
+   "short": "HAC"
   }
  },
  {
@@ -220,26 +220,6 @@
   }
  },
  {
-  "id": "564801",
-  "kickoffUtc": "2027-01-03T17:30:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "PD",
-   "name": "Primera Division",
-   "country": "Spain"
-  },
-  "home": {
-   "id": "5335",
-   "name": "Real Racing Club de Santander",
-   "short": "SAN"
-  },
-  "away": {
-   "id": "77",
-   "name": "Athletic Club",
-   "short": "ATH"
-  }
- },
- {
   "id": "564802",
   "kickoffUtc": "2027-01-03T17:30:00.000Z",
   "status": "scheduled",
@@ -257,6 +237,26 @@
    "id": "285",
    "name": "Elche CF",
    "short": "ELC"
+  }
+ },
+ {
+  "id": "564801",
+  "kickoffUtc": "2027-01-03T17:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PD",
+   "name": "Primera Division",
+   "country": "Spain"
+  },
+  "home": {
+   "id": "5335",
+   "name": "Real Racing Club de Santander",
+   "short": "SAN"
+  },
+  "away": {
+   "id": "77",
+   "name": "Athletic Club",
+   "short": "ATH"
   }
  },
  {
