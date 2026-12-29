@@ -1,0 +1,322 @@
+[
+ {
+  "id": "558476",
+  "kickoffUtc": "2027-01-03T11:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "SA",
+   "name": "Serie A",
+   "country": "Italy"
+  },
+  "home": {
+   "id": "108",
+   "name": "FC Internazionale Milano",
+   "short": "INT"
+  },
+  "away": {
+   "id": "471",
+   "name": "US Sassuolo Calcio",
+   "short": "SAS"
+  }
+ },
+ {
+  "id": "564806",
+  "kickoffUtc": "2027-01-03T13:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PD",
+   "name": "Primera Division",
+   "country": "Spain"
+  },
+  "home": {
+   "id": "94",
+   "name": "Villarreal CF",
+   "short": "VIL"
+  },
+  "away": {
+   "id": "559",
+   "name": "Sevilla FC",
+   "short": "SEV"
+  }
+ },
+ {
+  "id": "558469",
+  "kickoffUtc": "2027-01-03T14:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "SA",
+   "name": "Serie A",
+   "country": "Italy"
+  },
+  "home": {
+   "id": "115",
+   "name": "Udinese Calcio",
+   "short": "UDI"
+  },
+  "away": {
+   "id": "102",
+   "name": "Atalanta BC",
+   "short": "ATA"
+  }
+ },
+ {
+  "id": "559586",
+  "kickoffUtc": "2027-01-03T14:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "FL1",
+   "name": "Ligue 1",
+   "country": "France"
+  },
+  "home": {
+   "id": "535",
+   "name": "Le Mans FC",
+   "short": "LMF"
+  },
+  "away": {
+   "id": "523",
+   "name": "Olympique Lyonnais",
+   "short": "LYO"
+  }
+ },
+ {
+  "id": "560728",
+  "kickoffUtc": "2027-01-03T14:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "61",
+   "name": "Chelsea FC",
+   "short": "CHE"
+  },
+  "away": {
+   "id": "67",
+   "name": "Newcastle United FC",
+   "short": "NEW"
+  }
+ },
+ {
+  "id": "558470",
+  "kickoffUtc": "2027-01-03T14:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "SA",
+   "name": "Serie A",
+   "country": "Italy"
+  },
+  "home": {
+   "id": "7397",
+   "name": "Como 1907",
+   "short": "COM"
+  },
+  "away": {
+   "id": "5890",
+   "name": "US Lecce",
+   "short": "USL"
+  }
+ },
+ {
+  "id": "564798",
+  "kickoffUtc": "2027-01-03T15:15:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PD",
+   "name": "Primera Division",
+   "country": "Spain"
+  },
+  "home": {
+   "id": "86",
+   "name": "Real Madrid CF",
+   "short": "RMA"
+  },
+  "away": {
+   "id": "82",
+   "name": "Getafe CF",
+   "short": "GET"
+  }
+ },
+ {
+  "id": "559591",
+  "kickoffUtc": "2027-01-03T16:15:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "FL1",
+   "name": "Ligue 1",
+   "country": "France"
+  },
+  "home": {
+   "id": "1045",
+   "name": "Paris FC",
+   "short": "PFC"
+  },
+  "away": {
+   "id": "533",
+   "name": "Le Havre AC",
+   "short": "HAC"
+  }
+ },
+ {
+  "id": "559593",
+  "kickoffUtc": "2027-01-03T16:15:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "FL1",
+   "name": "Ligue 1",
+   "country": "France"
+  },
+  "home": {
+   "id": "521",
+   "name": "Lille OSC",
+   "short": "LIL"
+  },
+  "away": {
+   "id": "576",
+   "name": "RC Strasbourg Alsace",
+   "short": "RC "
+  }
+ },
+ {
+  "id": "560731",
+  "kickoffUtc": "2027-01-03T16:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "65",
+   "name": "Manchester City FC",
+   "short": "MCI"
+  },
+  "away": {
+   "id": "73",
+   "name": "Tottenham Hotspur FC",
+   "short": "TOT"
+  }
+ },
+ {
+  "id": "558472",
+  "kickoffUtc": "2027-01-03T17:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "SA",
+   "name": "Serie A",
+   "country": "Italy"
+  },
+  "home": {
+   "id": "112",
+   "name": "Parma Calcio 1913",
+   "short": "PAR"
+  },
+  "away": {
+   "id": "113",
+   "name": "SSC Napoli",
+   "short": "NAP"
+  }
+ },
+ {
+  "id": "564801",
+  "kickoffUtc": "2027-01-03T17:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PD",
+   "name": "Primera Division",
+   "country": "Spain"
+  },
+  "home": {
+   "id": "5335",
+   "name": "Real Racing Club de Santander",
+   "short": "SAN"
+  },
+  "away": {
+   "id": "77",
+   "name": "Athletic Club",
+   "short": "ATH"
+  }
+ },
+ {
+  "id": "564802",
+  "kickoffUtc": "2027-01-03T17:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PD",
+   "name": "Primera Division",
+   "country": "Spain"
+  },
+  "home": {
+   "id": "84",
+   "name": "Málaga CF",
+   "short": "MAL"
+  },
+  "away": {
+   "id": "285",
+   "name": "Elche CF",
+   "short": "ELC"
+  }
+ },
+ {
+  "id": "559585",
+  "kickoffUtc": "2027-01-03T19:45:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "FL1",
+   "name": "Ligue 1",
+   "country": "France"
+  },
+  "home": {
+   "id": "546",
+   "name": "Racing Club de Lens",
+   "short": "RCL"
+  },
+  "away": {
+   "id": "524",
+   "name": "Paris Saint-Germain FC",
+   "short": "PSG"
+  }
+ },
+ {
+  "id": "558477",
+  "kickoffUtc": "2027-01-03T19:45:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "SA",
+   "name": "Serie A",
+   "country": "Italy"
+  },
+  "home": {
+   "id": "103",
+   "name": "Bologna FC 1909",
+   "short": "BOL"
+  },
+  "away": {
+   "id": "109",
+   "name": "Juventus FC",
+   "short": "JUV"
+  }
+ },
+ {
+  "id": "564804",
+  "kickoffUtc": "2027-01-03T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PD",
+   "name": "Primera Division",
+   "country": "Spain"
+  },
+  "home": {
+   "id": "558",
+   "name": "RC Celta de Vigo",
+   "short": "CEL"
+  },
+  "away": {
+   "id": "560",
+   "name": "RC Deportivo La Coruña",
+   "short": "DEP"
+  }
+ }
+]
