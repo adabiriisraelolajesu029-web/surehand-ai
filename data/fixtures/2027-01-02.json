@@ -60,26 +60,6 @@
   }
  },
  {
-  "id": "558478",
-  "kickoffUtc": "2027-01-02T14:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "SA",
-   "name": "Serie A",
-   "country": "Italy"
-  },
-  "home": {
-   "id": "99",
-   "name": "ACF Fiorentina",
-   "short": "FIO"
-  },
-  "away": {
-   "id": "110",
-   "name": "SS Lazio",
-   "short": "LAZ"
-  }
- },
- {
   "id": "558474",
   "kickoffUtc": "2027-01-02T14:00:00.000Z",
   "status": "scheduled",
@@ -100,23 +80,23 @@
   }
  },
  {
-  "id": "560726",
-  "kickoffUtc": "2027-01-02T15:00:00.000Z",
+  "id": "558478",
+  "kickoffUtc": "2027-01-02T14:00:00.000Z",
   "status": "scheduled",
   "league": {
-   "id": "PL",
-   "name": "Premier League",
-   "country": "England"
+   "id": "SA",
+   "name": "Serie A",
+   "country": "Italy"
   },
   "home": {
-   "id": "71",
-   "name": "Sunderland AFC",
-   "short": "SUN"
+   "id": "99",
+   "name": "ACF Fiorentina",
+   "short": "FIO"
   },
   "away": {
-   "id": "322",
-   "name": "Hull City AFC",
-   "short": "HUL"
+   "id": "110",
+   "name": "SS Lazio",
+   "short": "LAZ"
   }
  },
  {
@@ -160,7 +140,7 @@
   }
  },
  {
-  "id": "560727",
+  "id": "560726",
   "kickoffUtc": "2027-01-02T15:00:00.000Z",
   "status": "scheduled",
   "league": {
@@ -169,14 +149,14 @@
    "country": "England"
   },
   "home": {
-   "id": "64",
-   "name": "Liverpool FC",
-   "short": "LIV"
+   "id": "71",
+   "name": "Sunderland AFC",
+   "short": "SUN"
   },
   "away": {
-   "id": "1076",
-   "name": "Coventry City FC",
-   "short": "COV"
+   "id": "322",
+   "name": "Hull City AFC",
+   "short": "HUL"
   }
  },
  {
@@ -197,6 +177,26 @@
    "id": "349",
    "name": "Ipswich Town FC",
    "short": "IPS"
+  }
+ },
+ {
+  "id": "560727",
+  "kickoffUtc": "2027-01-02T15:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "64",
+   "name": "Liverpool FC",
+   "short": "LIV"
+  },
+  "away": {
+   "id": "1076",
+   "name": "Coventry City FC",
+   "short": "COV"
   }
  },
  {
@@ -320,26 +320,6 @@
   }
  },
  {
-  "id": "559592",
-  "kickoffUtc": "2027-01-02T20:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "FL1",
-   "name": "Ligue 1",
-   "country": "France"
-  },
-  "home": {
-   "id": "525",
-   "name": "FC Lorient",
-   "short": "FCL"
-  },
-  "away": {
-   "id": "519",
-   "name": "AJ Auxerre",
-   "short": "AJA"
-  }
- },
- {
   "id": "559589",
   "kickoffUtc": "2027-01-02T20:00:00.000Z",
   "status": "scheduled",
@@ -380,7 +360,7 @@
   }
  },
  {
-  "id": "559588",
+  "id": "559592",
   "kickoffUtc": "2027-01-02T20:00:00.000Z",
   "status": "scheduled",
   "league": {
@@ -389,14 +369,14 @@
    "country": "France"
   },
   "home": {
-   "id": "531",
-   "name": "ES Troyes AC",
-   "short": "ETR"
+   "id": "525",
+   "name": "FC Lorient",
+   "short": "FCL"
   },
   "away": {
-   "id": "529",
-   "name": "Stade Rennais FC 1901",
-   "short": "REN"
+   "id": "519",
+   "name": "AJ Auxerre",
+   "short": "AJA"
   }
  },
  {
@@ -417,6 +397,26 @@
    "id": "522",
    "name": "OGC Nice",
    "short": "NIC"
+  }
+ },
+ {
+  "id": "559588",
+  "kickoffUtc": "2027-01-02T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "FL1",
+   "name": "Ligue 1",
+   "country": "France"
+  },
+  "home": {
+   "id": "531",
+   "name": "ES Troyes AC",
+   "short": "ETR"
+  },
+  "away": {
+   "id": "529",
+   "name": "Stade Rennais FC 1901",
+   "short": "REN"
   }
  }
 ]
