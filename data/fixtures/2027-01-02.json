@@ -60,26 +60,6 @@
   }
  },
  {
-  "id": "558474",
-  "kickoffUtc": "2027-01-02T14:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "SA",
-   "name": "Serie A",
-   "country": "Italy"
-  },
-  "home": {
-   "id": "586",
-   "name": "Torino FC",
-   "short": "TOR"
-  },
-  "away": {
-   "id": "454",
-   "name": "Venezia FC",
-   "short": "VEN"
-  }
- },
- {
   "id": "558478",
   "kickoffUtc": "2027-01-02T14:00:00.000Z",
   "status": "scheduled",
@@ -100,43 +80,23 @@
   }
  },
  {
-  "id": "560725",
-  "kickoffUtc": "2027-01-02T15:00:00.000Z",
+  "id": "558474",
+  "kickoffUtc": "2027-01-02T14:00:00.000Z",
   "status": "scheduled",
   "league": {
-   "id": "PL",
-   "name": "Premier League",
-   "country": "England"
+   "id": "SA",
+   "name": "Serie A",
+   "country": "Italy"
   },
   "home": {
-   "id": "57",
-   "name": "Arsenal FC",
-   "short": "ARS"
+   "id": "586",
+   "name": "Torino FC",
+   "short": "TOR"
   },
   "away": {
-   "id": "349",
-   "name": "Ipswich Town FC",
-   "short": "IPS"
-  }
- },
- {
-  "id": "560727",
-  "kickoffUtc": "2027-01-02T15:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "PL",
-   "name": "Premier League",
-   "country": "England"
-  },
-  "home": {
-   "id": "64",
-   "name": "Liverpool FC",
-   "short": "LIV"
-  },
-  "away": {
-   "id": "1076",
-   "name": "Coventry City FC",
-   "short": "COV"
+   "id": "454",
+   "name": "Venezia FC",
+   "short": "VEN"
   }
  },
  {
@@ -200,6 +160,46 @@
   }
  },
  {
+  "id": "560727",
+  "kickoffUtc": "2027-01-02T15:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "64",
+   "name": "Liverpool FC",
+   "short": "LIV"
+  },
+  "away": {
+   "id": "1076",
+   "name": "Coventry City FC",
+   "short": "COV"
+  }
+ },
+ {
+  "id": "560725",
+  "kickoffUtc": "2027-01-02T15:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "57",
+   "name": "Arsenal FC",
+   "short": "ARS"
+  },
+  "away": {
+   "id": "349",
+   "name": "Ipswich Town FC",
+   "short": "IPS"
+  }
+ },
+ {
   "id": "564800",
   "kickoffUtc": "2027-01-02T15:15:00.000Z",
   "status": "scheduled",
@@ -260,26 +260,6 @@
   }
  },
  {
-  "id": "560722",
-  "kickoffUtc": "2027-01-02T17:30:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "PL",
-   "name": "Premier League",
-   "country": "England"
-  },
-  "home": {
-   "id": "1044",
-   "name": "AFC Bournemouth",
-   "short": "BOU"
-  },
-  "away": {
-   "id": "58",
-   "name": "Aston Villa FC",
-   "short": "AVL"
-  }
- },
- {
   "id": "564799",
   "kickoffUtc": "2027-01-02T17:30:00.000Z",
   "status": "scheduled",
@@ -300,6 +280,26 @@
   }
  },
  {
+  "id": "560722",
+  "kickoffUtc": "2027-01-02T17:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "1044",
+   "name": "AFC Bournemouth",
+   "short": "BOU"
+  },
+  "away": {
+   "id": "58",
+   "name": "Aston Villa FC",
+   "short": "AVL"
+  }
+ },
+ {
   "id": "558475",
   "kickoffUtc": "2027-01-02T19:45:00.000Z",
   "status": "scheduled",
@@ -317,66 +317,6 @@
    "id": "98",
    "name": "AC Milan",
    "short": "MIL"
-  }
- },
- {
-  "id": "559590",
-  "kickoffUtc": "2027-01-02T20:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "FL1",
-   "name": "Ligue 1",
-   "country": "France"
-  },
-  "home": {
-   "id": "548",
-   "name": "AS Monaco FC",
-   "short": "ASM"
-  },
-  "away": {
-   "id": "522",
-   "name": "OGC Nice",
-   "short": "NIC"
-  }
- },
- {
-  "id": "559588",
-  "kickoffUtc": "2027-01-02T20:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "FL1",
-   "name": "Ligue 1",
-   "country": "France"
-  },
-  "home": {
-   "id": "531",
-   "name": "ES Troyes AC",
-   "short": "ETR"
-  },
-  "away": {
-   "id": "529",
-   "name": "Stade Rennais FC 1901",
-   "short": "REN"
-  }
- },
- {
-  "id": "564805",
-  "kickoffUtc": "2027-01-02T20:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "PD",
-   "name": "Primera Division",
-   "country": "Spain"
-  },
-  "home": {
-   "id": "80",
-   "name": "RCD Espanyol de Barcelona",
-   "short": "ESP"
-  },
-  "away": {
-   "id": "81",
-   "name": "FC Barcelona",
-   "short": "FCB"
   }
  },
  {
@@ -417,6 +357,66 @@
    "id": "532",
    "name": "Angers SCO",
    "short": "ANG"
+  }
+ },
+ {
+  "id": "564805",
+  "kickoffUtc": "2027-01-02T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PD",
+   "name": "Primera Division",
+   "country": "Spain"
+  },
+  "home": {
+   "id": "80",
+   "name": "RCD Espanyol de Barcelona",
+   "short": "ESP"
+  },
+  "away": {
+   "id": "81",
+   "name": "FC Barcelona",
+   "short": "FCB"
+  }
+ },
+ {
+  "id": "559588",
+  "kickoffUtc": "2027-01-02T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "FL1",
+   "name": "Ligue 1",
+   "country": "France"
+  },
+  "home": {
+   "id": "531",
+   "name": "ES Troyes AC",
+   "short": "ETR"
+  },
+  "away": {
+   "id": "529",
+   "name": "Stade Rennais FC 1901",
+   "short": "REN"
+  }
+ },
+ {
+  "id": "559590",
+  "kickoffUtc": "2027-01-02T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "FL1",
+   "name": "Ligue 1",
+   "country": "France"
+  },
+  "home": {
+   "id": "548",
+   "name": "AS Monaco FC",
+   "short": "ASM"
+  },
+  "away": {
+   "id": "522",
+   "name": "OGC Nice",
+   "short": "NIC"
   }
  }
 ]
