@@ -100,6 +100,26 @@
   }
  },
  {
+  "id": "560729",
+  "kickoffUtc": "2027-01-02T15:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "351",
+   "name": "Nottingham Forest FC",
+   "short": "NOT"
+  },
+  "away": {
+   "id": "63",
+   "name": "Fulham FC",
+   "short": "FUL"
+  }
+ },
+ {
   "id": "560723",
   "kickoffUtc": "2027-01-02T15:00:00.000Z",
   "status": "scheduled",
@@ -137,26 +157,6 @@
    "id": "322",
    "name": "Hull City AFC",
    "short": "HUL"
-  }
- },
- {
-  "id": "560729",
-  "kickoffUtc": "2027-01-02T15:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "PL",
-   "name": "Premier League",
-   "country": "England"
-  },
-  "home": {
-   "id": "351",
-   "name": "Nottingham Forest FC",
-   "short": "NOT"
-  },
-  "away": {
-   "id": "63",
-   "name": "Fulham FC",
-   "short": "FUL"
   }
  },
  {
@@ -380,26 +380,6 @@
   }
  },
  {
-  "id": "559590",
-  "kickoffUtc": "2027-01-02T20:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "FL1",
-   "name": "Ligue 1",
-   "country": "France"
-  },
-  "home": {
-   "id": "548",
-   "name": "AS Monaco FC",
-   "short": "ASM"
-  },
-  "away": {
-   "id": "522",
-   "name": "OGC Nice",
-   "short": "NIC"
-  }
- },
- {
   "id": "559588",
   "kickoffUtc": "2027-01-02T20:00:00.000Z",
   "status": "scheduled",
@@ -417,6 +397,26 @@
    "id": "529",
    "name": "Stade Rennais FC 1901",
    "short": "REN"
+  }
+ },
+ {
+  "id": "559590",
+  "kickoffUtc": "2027-01-02T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "FL1",
+   "name": "Ligue 1",
+   "country": "France"
+  },
+  "home": {
+   "id": "548",
+   "name": "AS Monaco FC",
+   "short": "ASM"
+  },
+  "away": {
+   "id": "522",
+   "name": "OGC Nice",
+   "short": "NIC"
   }
  }
 ]

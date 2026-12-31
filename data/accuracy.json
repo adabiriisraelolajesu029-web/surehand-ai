@@ -1,22 +1,99 @@
 {
- "settled": 414,
+ "settled": 421,
  "outcome": {
-  "n": 414,
-  "hit": 206,
-  "rate": 0.4975845410628019
+  "n": 421,
+  "hit": 212,
+  "rate": 0.503562945368171
  },
  "correctScore": {
-  "n": 414,
+  "n": 421,
   "hit": 31,
-  "rate": 0.0748792270531401
+  "rate": 0.07363420427553444
  },
  "goalscorer": {
   "n": 6,
   "hit": 4,
   "rate": 0.6666666666666666
  },
- "updatedAt": "2026-12-30T18:20:43.665Z",
+ "updatedAt": "2026-12-31T03:46:40.490Z",
  "tracked": [
+  {
+   "match": "Aston Villa FC v Liverpool FC",
+   "lockedAt": "2026-12-29T13:18:32.235Z",
+   "pick": "A",
+   "score": "1-1",
+   "actual": {
+    "home": 2,
+    "away": 5
+   },
+   "scorers": []
+  },
+  {
+   "match": "Ipswich Town FC v Chelsea FC",
+   "lockedAt": "2026-12-29T13:18:13.314Z",
+   "pick": "A",
+   "score": "1-2",
+   "actual": {
+    "home": 0,
+    "away": 4
+   },
+   "scorers": []
+  },
+  {
+   "match": "Fulham FC v Arsenal FC",
+   "lockedAt": "2026-12-29T13:17:17.568Z",
+   "pick": "A",
+   "score": "0-1",
+   "actual": {
+    "home": 1,
+    "away": 2
+   },
+   "scorers": []
+  },
+  {
+   "match": "Coventry City FC v Brentford FC",
+   "lockedAt": "2026-12-29T13:16:43.257Z",
+   "pick": "A",
+   "score": "0-2",
+   "actual": {
+    "home": 1,
+    "away": 3
+   },
+   "scorers": []
+  },
+  {
+   "match": "Newcastle United FC v Nottingham Forest FC",
+   "lockedAt": "2026-12-29T13:16:58.907Z",
+   "pick": "H",
+   "score": "1-1",
+   "actual": {
+    "home": 2,
+    "away": 2
+   },
+   "scorers": []
+  },
+  {
+   "match": "Manchester United FC v Sunderland AFC",
+   "lockedAt": "2026-12-29T13:17:54.800Z",
+   "pick": "H",
+   "score": "1-1",
+   "actual": {
+    "home": 2,
+    "away": 0
+   },
+   "scorers": []
+  },
+  {
+   "match": "Crystal Palace FC v AFC Bournemouth",
+   "lockedAt": "2026-12-29T13:17:36.216Z",
+   "pick": "A",
+   "score": "1-2",
+   "actual": {
+    "home": 0,
+    "away": 2
+   },
+   "scorers": []
+  },
   {
    "match": "Everton FC v Manchester City FC",
    "lockedAt": "2026-12-28T13:53:04.039Z",
@@ -1063,83 +1140,6 @@
    "actual": {
     "home": 4,
     "away": 2
-   },
-   "scorers": []
-  },
-  {
-   "match": "1. FC Köln v RB Leipzig",
-   "lockedAt": "2026-12-11T04:18:36.415Z",
-   "pick": "H",
-   "score": "1-1",
-   "actual": {
-    "home": 4,
-    "away": 1
-   },
-   "scorers": []
-  },
-  {
-   "match": "Cagliari Calcio v Venezia FC",
-   "lockedAt": "2026-12-11T04:17:11.561Z",
-   "pick": "H",
-   "score": "0-0",
-   "actual": {
-    "home": 0,
-    "away": 0
-   },
-   "scorers": []
-  },
-  {
-   "match": "Levante UD v Deportivo Alavés",
-   "lockedAt": "2026-12-11T04:16:38.556Z",
-   "pick": "H",
-   "score": "1-1",
-   "actual": {
-    "home": 3,
-    "away": 3
-   },
-   "scorers": []
-  },
-  {
-   "match": "Elche CF v Sevilla FC",
-   "lockedAt": "2026-12-10T11:24:54.504Z",
-   "pick": "A",
-   "score": "1-2",
-   "actual": {
-    "home": 0,
-    "away": 0
-   },
-   "scorers": []
-  },
-  {
-   "match": "Udinese Calcio v Frosinone Calcio",
-   "lockedAt": "2026-12-10T11:24:23.987Z",
-   "pick": "A",
-   "score": "1-2",
-   "actual": {
-    "home": 2,
-    "away": 3
-   },
-   "scorers": []
-  },
-  {
-   "match": "AJ Auxerre v Toulouse FC",
-   "lockedAt": "2026-12-10T11:23:50.986Z",
-   "pick": "A",
-   "score": "0-1",
-   "actual": {
-    "home": 1,
-    "away": 1
-   },
-   "scorers": []
-  },
-  {
-   "match": "Hamburger SV v FC Schalke 04",
-   "lockedAt": "2026-12-10T11:23:19.792Z",
-   "pick": "H",
-   "score": "1-0",
-   "actual": {
-    "home": 1,
-    "away": 3
    },
    "scorers": []
   }
