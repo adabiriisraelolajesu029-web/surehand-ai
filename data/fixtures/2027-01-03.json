@@ -60,6 +60,26 @@
   }
  },
  {
+  "id": "558470",
+  "kickoffUtc": "2027-01-03T14:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "SA",
+   "name": "Serie A",
+   "country": "Italy"
+  },
+  "home": {
+   "id": "7397",
+   "name": "Como 1907",
+   "short": "COM"
+  },
+  "away": {
+   "id": "5890",
+   "name": "US Lecce",
+   "short": "USL"
+  }
+ },
+ {
   "id": "559586",
   "kickoffUtc": "2027-01-03T14:00:00.000Z",
   "status": "scheduled",
@@ -97,26 +117,6 @@
    "id": "67",
    "name": "Newcastle United FC",
    "short": "NEW"
-  }
- },
- {
-  "id": "558470",
-  "kickoffUtc": "2027-01-03T14:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "SA",
-   "name": "Serie A",
-   "country": "Italy"
-  },
-  "home": {
-   "id": "7397",
-   "name": "Como 1907",
-   "short": "COM"
-  },
-  "away": {
-   "id": "5890",
-   "name": "US Lecce",
-   "short": "USL"
   }
  },
  {

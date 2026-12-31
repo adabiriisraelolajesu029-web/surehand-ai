@@ -100,7 +100,7 @@
   }
  },
  {
-  "id": "560729",
+  "id": "560725",
   "kickoffUtc": "2027-01-02T15:00:00.000Z",
   "status": "scheduled",
   "league": {
@@ -109,14 +109,34 @@
    "country": "England"
   },
   "home": {
-   "id": "351",
-   "name": "Nottingham Forest FC",
-   "short": "NOT"
+   "id": "57",
+   "name": "Arsenal FC",
+   "short": "ARS"
   },
   "away": {
-   "id": "63",
-   "name": "Fulham FC",
-   "short": "FUL"
+   "id": "349",
+   "name": "Ipswich Town FC",
+   "short": "IPS"
+  }
+ },
+ {
+  "id": "560727",
+  "kickoffUtc": "2027-01-02T15:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "64",
+   "name": "Liverpool FC",
+   "short": "LIV"
+  },
+  "away": {
+   "id": "1076",
+   "name": "Coventry City FC",
+   "short": "COV"
   }
  },
  {
@@ -160,7 +180,7 @@
   }
  },
  {
-  "id": "560725",
+  "id": "560729",
   "kickoffUtc": "2027-01-02T15:00:00.000Z",
   "status": "scheduled",
   "league": {
@@ -169,34 +189,14 @@
    "country": "England"
   },
   "home": {
-   "id": "57",
-   "name": "Arsenal FC",
-   "short": "ARS"
+   "id": "351",
+   "name": "Nottingham Forest FC",
+   "short": "NOT"
   },
   "away": {
-   "id": "349",
-   "name": "Ipswich Town FC",
-   "short": "IPS"
-  }
- },
- {
-  "id": "560727",
-  "kickoffUtc": "2027-01-02T15:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "PL",
-   "name": "Premier League",
-   "country": "England"
-  },
-  "home": {
-   "id": "64",
-   "name": "Liverpool FC",
-   "short": "LIV"
-  },
-  "away": {
-   "id": "1076",
-   "name": "Coventry City FC",
-   "short": "COV"
+   "id": "63",
+   "name": "Fulham FC",
+   "short": "FUL"
   }
  },
  {
@@ -260,26 +260,6 @@
   }
  },
  {
-  "id": "564799",
-  "kickoffUtc": "2027-01-02T17:30:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "PD",
-   "name": "Primera Division",
-   "country": "Spain"
-  },
-  "home": {
-   "id": "92",
-   "name": "Real Sociedad de Fútbol",
-   "short": "RSO"
-  },
-  "away": {
-   "id": "79",
-   "name": "CA Osasuna",
-   "short": "OSA"
-  }
- },
- {
   "id": "560722",
   "kickoffUtc": "2027-01-02T17:30:00.000Z",
   "status": "scheduled",
@@ -300,6 +280,26 @@
   }
  },
  {
+  "id": "564799",
+  "kickoffUtc": "2027-01-02T17:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PD",
+   "name": "Primera Division",
+   "country": "Spain"
+  },
+  "home": {
+   "id": "92",
+   "name": "Real Sociedad de Fútbol",
+   "short": "RSO"
+  },
+  "away": {
+   "id": "79",
+   "name": "CA Osasuna",
+   "short": "OSA"
+  }
+ },
+ {
   "id": "558475",
   "kickoffUtc": "2027-01-02T19:45:00.000Z",
   "status": "scheduled",
@@ -317,6 +317,46 @@
    "id": "98",
    "name": "AC Milan",
    "short": "MIL"
+  }
+ },
+ {
+  "id": "559590",
+  "kickoffUtc": "2027-01-02T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "FL1",
+   "name": "Ligue 1",
+   "country": "France"
+  },
+  "home": {
+   "id": "548",
+   "name": "AS Monaco FC",
+   "short": "ASM"
+  },
+  "away": {
+   "id": "522",
+   "name": "OGC Nice",
+   "short": "NIC"
+  }
+ },
+ {
+  "id": "559588",
+  "kickoffUtc": "2027-01-02T20:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "FL1",
+   "name": "Ligue 1",
+   "country": "France"
+  },
+  "home": {
+   "id": "531",
+   "name": "ES Troyes AC",
+   "short": "ETR"
+  },
+  "away": {
+   "id": "529",
+   "name": "Stade Rennais FC 1901",
+   "short": "REN"
   }
  },
  {
@@ -377,46 +417,6 @@
    "id": "519",
    "name": "AJ Auxerre",
    "short": "AJA"
-  }
- },
- {
-  "id": "559588",
-  "kickoffUtc": "2027-01-02T20:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "FL1",
-   "name": "Ligue 1",
-   "country": "France"
-  },
-  "home": {
-   "id": "531",
-   "name": "ES Troyes AC",
-   "short": "ETR"
-  },
-  "away": {
-   "id": "529",
-   "name": "Stade Rennais FC 1901",
-   "short": "REN"
-  }
- },
- {
-  "id": "559590",
-  "kickoffUtc": "2027-01-02T20:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "FL1",
-   "name": "Ligue 1",
-   "country": "France"
-  },
-  "home": {
-   "id": "548",
-   "name": "AS Monaco FC",
-   "short": "ASM"
-  },
-  "away": {
-   "id": "522",
-   "name": "OGC Nice",
-   "short": "NIC"
   }
  }
 ]

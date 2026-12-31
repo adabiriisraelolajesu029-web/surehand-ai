@@ -1,0 +1,131 @@
+[
+ {
+  "fixture": {
+   "id": "560724",
+   "kickoffUtc": "2027-01-01T20:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "341",
+    "name": "Leeds United FC",
+    "short": "LEE"
+   },
+   "away": {
+    "id": "62",
+    "name": "Everton FC",
+    "short": "EVE"
+   }
+  },
+  "prediction": {
+   "method": "statistical-model",
+   "outcome": {
+    "homeWin": 0.751,
+    "draw": 0.188,
+    "awayWin": 0.061,
+    "pick": "H",
+    "confidence": 0.751,
+    "reasoning": "Poisson model: expected goals Leeds United FC 1.91 vs Everton FC 0.36, from each side's season scoring and conceding rates at this venue.",
+    "evidence": [
+     "Leeds United FC at home: 5W-3D-0L, 15 scored and 4 conceded in 8 games.",
+     "Everton FC away: 1W-3D-5L, 7 scored and 15 conceded in 9 games.",
+     "League averages this season: home teams 1.51 goals per game, away teams 1.32.",
+     "Recent league form (newest first): Leeds United FC WLWDW, Everton FC DLLLD (shown for context, not used by the model)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Leeds United FC has 8 home games and Everton FC 9 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Simple Poisson models tend to slightly underestimate draws."
+    ]
+   },
+   "goalscorers": [
+    {
+     "playerId": "7839",
+     "name": "Dominic Calvert-Lewin",
+     "team": "Leeds United FC",
+     "probability": 0.507,
+     "confidence": 0.4,
+     "reasoning": "10 of Leeds United FC's 27 league goals this season (37%), applied to the 1.91 goals the model expects from them here.",
+     "evidence": [
+      "Dominic Calvert-Lewin: 10 league goals in 18 appearances this season.",
+      "Leeds United FC have scored 27 league goals in 18 games; the model expects 1.91 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "16058",
+     "name": "Noah Okafor",
+     "team": "Leeds United FC",
+     "probability": 0.246,
+     "confidence": 0.197,
+     "reasoning": "4 of Leeds United FC's 27 league goals this season (15%), applied to the 1.91 goals the model expects from them here.",
+     "evidence": [
+      "Noah Okafor: 4 league goals in 15 appearances this season.",
+      "Leeds United FC have scored 27 league goals in 18 games; the model expects 1.91 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    },
+    {
+     "playerId": "65843",
+     "name": "Anton Stach",
+     "team": "Leeds United FC",
+     "probability": 0.191,
+     "confidence": 0.153,
+     "reasoning": "3 of Leeds United FC's 27 league goals this season (11%), applied to the 1.91 goals the model expects from them here.",
+     "evidence": [
+      "Anton Stach: 3 league goals in 16 appearances this season.",
+      "Leeds United FC have scored 27 league goals in 18 games; the model expects 1.91 in this match."
+     ],
+     "uncertainties": [
+      "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+      "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+      "Only the league's top scorers are considered; other players may score too."
+     ]
+    }
+   ],
+   "correctScore": {
+    "top": {
+     "score": "1-0",
+     "probability": 0.198
+    },
+    "alternatives": [
+     {
+      "score": "2-0",
+      "probability": 0.188
+     },
+     {
+      "score": "3-0",
+      "probability": 0.12
+     },
+     {
+      "score": "0-0",
+      "probability": 0.104
+     }
+    ],
+    "confidence": 0.3,
+    "reasoning": "1–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+    "evidence": [
+     "Expected goals 1.91 (Leeds United FC) and 0.36 (Everton FC).",
+     "Top scorelines: 1-0 (19.8%), 2-0 (18.8%), 3-0 (12.0%), 0-0 (10.4%)."
+    ],
+    "uncertainties": [
+     "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+     "Small sample: Leeds United FC has 8 home games and Everton FC 9 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+     "Exact scores depend heavily on chance; no model predicts them reliably."
+    ]
+   }
+  },
+  "lockedAt": "2026-12-31T12:51:47.524Z"
+ }
+]
