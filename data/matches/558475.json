@@ -1,0 +1,393 @@
+{
+ "fixtureId": "558475",
+ "kickoffUtc": "2027-01-02T19:45:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "558475",
+   "kickoffUtc": "2027-01-02T19:45:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "SA",
+    "name": "Serie A",
+    "country": "Italy"
+   },
+   "home": {
+    "id": "5911",
+    "name": "AC Monza",
+    "short": "MON"
+   },
+   "away": {
+    "id": "98",
+    "name": "AC Milan",
+    "short": "MIL"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.6625,
+   "awayGoals": 1.45
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Venezia FC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Juventus FC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Como 1907",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "AS Roma",
+     "venue": "A",
+     "gf": 0,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "ACF Fiorentina",
+     "venue": "H",
+     "gf": 3,
+     "ga": 0,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Como 1907",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "SSC Napoli",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Parma Calcio 1913",
+     "venue": "H",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Cagliari Calcio",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Frosinone Calcio",
+     "venue": "H",
+     "gf": 5,
+     "ga": 1,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 16,
+     "w": 6,
+     "d": 1,
+     "l": 9,
+     "gf": 26,
+     "ga": 31
+    },
+    "home": {
+     "p": 7,
+     "w": 4,
+     "d": 0,
+     "l": 3,
+     "gf": 14,
+     "ga": 9
+    },
+    "away": {
+     "p": 9,
+     "w": 2,
+     "d": 1,
+     "l": 6,
+     "gf": 12,
+     "ga": 22
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 16,
+     "w": 10,
+     "d": 5,
+     "l": 1,
+     "gf": 32,
+     "ga": 16
+    },
+    "home": {
+     "p": 8,
+     "w": 6,
+     "d": 1,
+     "l": 1,
+     "gf": 20,
+     "ga": 9
+    },
+    "away": {
+     "p": 8,
+     "w": 4,
+     "d": 4,
+     "l": 0,
+     "gf": 12,
+     "ga": 7
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2025-05-24",
+    "homeId": "98",
+    "awayId": "5911",
+    "home": "AC Milan",
+    "away": "AC Monza",
+    "hg": 2,
+    "ag": 0
+   },
+   {
+    "date": "2024-11-02",
+    "homeId": "5911",
+    "awayId": "98",
+    "home": "AC Monza",
+    "away": "AC Milan",
+    "hg": 0,
+    "ag": 1
+   },
+   {
+    "date": "2024-02-18",
+    "homeId": "5911",
+    "awayId": "98",
+    "home": "AC Monza",
+    "away": "AC Milan",
+    "hg": 4,
+    "ag": 2
+   },
+   {
+    "date": "2023-12-17",
+    "homeId": "98",
+    "awayId": "5911",
+    "home": "AC Milan",
+    "away": "AC Monza",
+    "hg": 3,
+    "ag": 0
+   },
+   {
+    "date": "2023-02-18",
+    "homeId": "5911",
+    "awayId": "98",
+    "home": "AC Monza",
+    "away": "AC Milan",
+    "hg": 0,
+    "ag": 1
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "252836",
+    "name": "Gustavo Varela",
+    "team": "AC Monza",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 13,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "265567",
+    "name": "Jay Robinson",
+    "team": "AC Monza",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "145",
+    "name": "Christian Pulisic",
+    "team": "AC Milan",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 7,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "192142",
+    "name": "Alphadjo Cisse",
+    "team": "AC Milan",
+    "pos": "Midfield",
+    "apps": 16,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "3368",
+    "name": "Adrien Rabiot",
+    "team": "AC Milan",
+    "pos": "Midfield",
+    "apps": 12,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "182192",
+    "name": "Diego Moreira",
+    "team": "AC Milan",
+    "pos": "Midfield",
+    "apps": 14,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "101431",
+    "name": "Gonçalo Ramos",
+    "team": "AC Milan",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.248,
+   "draw": 0.245,
+   "awayWin": 0.507,
+   "pick": "A",
+   "confidence": 0.507,
+   "reasoning": "Poisson model: expected goals AC Monza 1.08 vs AC Milan 1.65, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "AC Monza at home: 4W-0D-3L, 14 scored and 9 conceded in 7 games.",
+    "AC Milan away: 4W-4D-0L, 12 scored and 7 conceded in 8 games.",
+    "League averages this season: home teams 1.66 goals per game, away teams 1.45.",
+    "Recent league form (newest first): AC Monza WWWLW, AC Milan DDWWW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: AC Monza has 7 home games and AC Milan 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "252836",
+    "name": "Gustavo Varela",
+    "team": "AC Monza",
+    "probability": 0.416,
+    "confidence": 0.333,
+    "reasoning": "13 of AC Monza's 26 league goals this season (50%), applied to the 1.08 goals the model expects from them here.",
+    "evidence": [
+     "Gustavo Varela: 13 league goals in 15 appearances this season.",
+     "AC Monza have scored 26 league goals in 16 games; the model expects 1.08 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "145",
+    "name": "Christian Pulisic",
+    "team": "AC Milan",
+    "probability": 0.303,
+    "confidence": 0.242,
+    "reasoning": "7 of AC Milan's 32 league goals this season (22%), applied to the 1.65 goals the model expects from them here.",
+    "evidence": [
+     "Christian Pulisic: 7 league goals in 16 appearances this season.",
+     "AC Milan have scored 32 league goals in 16 games; the model expects 1.65 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "192142",
+    "name": "Alphadjo Cisse",
+    "team": "AC Milan",
+    "probability": 0.266,
+    "confidence": 0.213,
+    "reasoning": "6 of AC Milan's 32 league goals this season (19%), applied to the 1.65 goals the model expects from them here.",
+    "evidence": [
+     "Alphadjo Cisse: 6 league goals in 16 appearances this season.",
+     "AC Milan have scored 32 league goals in 16 games; the model expects 1.65 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "1-1",
+    "probability": 0.116
+   },
+   "alternatives": [
+    {
+     "score": "0-1",
+     "probability": 0.108
+    },
+    {
+     "score": "1-2",
+     "probability": 0.096
+    },
+    {
+     "score": "0-2",
+     "probability": 0.089
+    }
+   ],
+   "confidence": 0.291,
+   "reasoning": "1–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 1.08 (AC Monza) and 1.65 (AC Milan).",
+    "Top scorelines: 1-1 (11.6%), 0-1 (10.8%), 1-2 (9.6%), 0-2 (8.9%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: AC Monza has 7 home games and AC Milan 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2027-01-01T13:25:08.052Z",
+ "lockedAt": "2027-01-01T13:25:20.921Z",
+ "result": null
+}

@@ -20,26 +20,6 @@
   }
  },
  {
-  "id": "558459",
-  "kickoffUtc": "2027-01-06T14:00:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "SA",
-   "name": "Serie A",
-   "country": "Italy"
-  },
-  "home": {
-   "id": "470",
-   "name": "Frosinone Calcio",
-   "short": "FRO"
-  },
-  "away": {
-   "id": "103",
-   "name": "Bologna FC 1909",
-   "short": "BOL"
-  }
- },
- {
   "id": "558468",
   "kickoffUtc": "2027-01-06T14:00:00.000Z",
   "status": "scheduled",
@@ -57,6 +37,26 @@
    "id": "112",
    "name": "Parma Calcio 1913",
    "short": "PAR"
+  }
+ },
+ {
+  "id": "558459",
+  "kickoffUtc": "2027-01-06T14:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "SA",
+   "name": "Serie A",
+   "country": "Italy"
+  },
+  "home": {
+   "id": "470",
+   "name": "Frosinone Calcio",
+   "short": "FRO"
+  },
+  "away": {
+   "id": "103",
+   "name": "Bologna FC 1909",
+   "short": "BOL"
   }
  },
  {
@@ -100,26 +100,6 @@
   }
  },
  {
-  "id": "560737",
-  "kickoffUtc": "2027-01-06T19:30:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "PL",
-   "name": "Premier League",
-   "country": "England"
-  },
-  "home": {
-   "id": "63",
-   "name": "Fulham FC",
-   "short": "FUL"
-  },
-  "away": {
-   "id": "73",
-   "name": "Tottenham Hotspur FC",
-   "short": "TOT"
-  }
- },
- {
   "id": "560741",
   "kickoffUtc": "2027-01-06T19:30:00.000Z",
   "status": "scheduled",
@@ -137,6 +117,26 @@
    "id": "1076",
    "name": "Coventry City FC",
    "short": "COV"
+  }
+ },
+ {
+  "id": "560737",
+  "kickoffUtc": "2027-01-06T19:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "63",
+   "name": "Fulham FC",
+   "short": "FUL"
+  },
+  "away": {
+   "id": "73",
+   "name": "Tottenham Hotspur FC",
+   "short": "TOT"
   }
  },
  {

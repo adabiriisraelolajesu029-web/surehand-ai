@@ -1,0 +1,355 @@
+{
+ "fixtureId": "564799",
+ "kickoffUtc": "2027-01-02T17:30:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "564799",
+   "kickoffUtc": "2027-01-02T17:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PD",
+    "name": "Primera Division",
+    "country": "Spain"
+   },
+   "home": {
+    "id": "92",
+    "name": "Real Sociedad de Fútbol",
+    "short": "RSO"
+   },
+   "away": {
+    "id": "79",
+    "name": "CA Osasuna",
+    "short": "OSA"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.622093023255814,
+   "awayGoals": 1.4244186046511629
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "FC Barcelona",
+     "venue": "A",
+     "gf": 0,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Getafe CF",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Villarreal CF",
+     "venue": "A",
+     "gf": 1,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Real Madrid CF",
+     "venue": "H",
+     "gf": 0,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Sevilla FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 4,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Villarreal CF",
+     "venue": "H",
+     "gf": 1,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Real Madrid CF",
+     "venue": "A",
+     "gf": 0,
+     "ga": 5,
+     "res": "L"
+    },
+    {
+     "opp": "Elche CF",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Valencia CF",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Málaga CF",
+     "venue": "H",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 18,
+     "w": 8,
+     "d": 1,
+     "l": 9,
+     "gf": 28,
+     "ga": 37
+    },
+    "home": {
+     "p": 9,
+     "w": 5,
+     "d": 1,
+     "l": 3,
+     "gf": 12,
+     "ga": 15
+    },
+    "away": {
+     "p": 9,
+     "w": 3,
+     "d": 0,
+     "l": 6,
+     "gf": 16,
+     "ga": 22
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 17,
+     "w": 5,
+     "d": 4,
+     "l": 8,
+     "gf": 17,
+     "ga": 32
+    },
+    "home": {
+     "p": 9,
+     "w": 4,
+     "d": 3,
+     "l": 2,
+     "gf": 9,
+     "ga": 7
+    },
+    "away": {
+     "p": 8,
+     "w": 1,
+     "d": 1,
+     "l": 6,
+     "gf": 8,
+     "ga": 25
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-03-15",
+    "homeId": "92",
+    "awayId": "79",
+    "home": "Real Sociedad de Fútbol",
+    "away": "CA Osasuna",
+    "hg": 3,
+    "ag": 1
+   },
+   {
+    "date": "2025-11-22",
+    "homeId": "79",
+    "awayId": "92",
+    "home": "CA Osasuna",
+    "away": "Real Sociedad de Fútbol",
+    "hg": 1,
+    "ag": 3
+   },
+   {
+    "date": "2025-02-02",
+    "homeId": "79",
+    "awayId": "92",
+    "home": "CA Osasuna",
+    "away": "Real Sociedad de Fútbol",
+    "hg": 2,
+    "ag": 1
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "82516",
+    "name": "Luka Sučić",
+    "team": "Real Sociedad de Fútbol",
+    "pos": "Midfield",
+    "apps": 18,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "182319",
+    "name": "Orri Oskarsson",
+    "team": "Real Sociedad de Fútbol",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "180137",
+    "name": "Mikel Oyarzabal",
+    "team": "Real Sociedad de Fútbol",
+    "pos": "Offence",
+    "apps": 17,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "3259",
+    "name": "Gonçalo Guedes",
+    "team": "Real Sociedad de Fútbol",
+    "pos": "Offence",
+    "apps": 17,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "2237",
+    "name": "Ante Budimir",
+    "team": "CA Osasuna",
+    "pos": "Offence",
+    "apps": 17,
+    "goals": 10,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.645,
+   "draw": 0.182,
+   "awayWin": 0.173,
+   "pick": "H",
+   "confidence": 0.645,
+   "reasoning": "Poisson model: expected goals Real Sociedad de Fútbol 2.43 vs CA Osasuna 1.20, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Real Sociedad de Fútbol at home: 5W-1D-3L, 12 scored and 15 conceded in 9 games.",
+    "CA Osasuna away: 1W-1D-6L, 8 scored and 25 conceded in 8 games.",
+    "League averages this season: home teams 1.62 goals per game, away teams 1.42.",
+    "Recent league form (newest first): Real Sociedad de Fútbol LWLLL, CA Osasuna LLWDW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Real Sociedad de Fútbol has 9 home games and CA Osasuna 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "2237",
+    "name": "Ante Budimir",
+    "team": "CA Osasuna",
+    "probability": 0.451,
+    "confidence": 0.361,
+    "reasoning": "10 of CA Osasuna's 17 league goals this season (50%), applied to the 1.20 goals the model expects from them here.",
+    "evidence": [
+     "Ante Budimir: 10 league goals in 17 appearances this season.",
+     "CA Osasuna have scored 17 league goals in 17 games; the model expects 1.20 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "82516",
+    "name": "Luka Sučić",
+    "team": "Real Sociedad de Fútbol",
+    "probability": 0.406,
+    "confidence": 0.325,
+    "reasoning": "6 of Real Sociedad de Fútbol's 28 league goals this season (21%), applied to the 2.43 goals the model expects from them here.",
+    "evidence": [
+     "Luka Sučić: 6 league goals in 18 appearances this season.",
+     "Real Sociedad de Fútbol have scored 28 league goals in 18 games; the model expects 2.43 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "182319",
+    "name": "Orri Oskarsson",
+    "team": "Real Sociedad de Fútbol",
+    "probability": 0.293,
+    "confidence": 0.235,
+    "reasoning": "4 of Real Sociedad de Fútbol's 28 league goals this season (14%), applied to the 2.43 goals the model expects from them here.",
+    "evidence": [
+     "Orri Oskarsson: 4 league goals in 16 appearances this season.",
+     "Real Sociedad de Fútbol have scored 28 league goals in 18 games; the model expects 2.43 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "2-1",
+    "probability": 0.094
+   },
+   "alternatives": [
+    {
+     "score": "2-0",
+     "probability": 0.078
+    },
+    {
+     "score": "1-1",
+     "probability": 0.077
+    },
+    {
+     "score": "3-1",
+     "probability": 0.076
+    }
+   ],
+   "confidence": 0.235,
+   "reasoning": "2–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 2.43 (Real Sociedad de Fútbol) and 1.20 (CA Osasuna).",
+    "Top scorelines: 2-1 (9.4%), 2-0 (7.8%), 1-1 (7.7%), 3-1 (7.6%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Real Sociedad de Fútbol has 9 home games and CA Osasuna 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2027-01-01T13:24:03.264Z",
+ "lockedAt": "2027-01-01T13:24:32.914Z",
+ "result": null
+}

@@ -1,0 +1,413 @@
+{
+ "fixtureId": "559587",
+ "kickoffUtc": "2027-01-02T16:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "559587",
+   "kickoffUtc": "2027-01-02T16:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "FL1",
+    "name": "Ligue 1",
+    "country": "France"
+   },
+   "home": {
+    "id": "512",
+    "name": "Stade Brestois 29",
+    "short": "BRE"
+   },
+   "away": {
+    "id": "516",
+    "name": "Olympique de Marseille",
+    "short": "MAR"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.5873015873015872,
+   "awayGoals": 1.3333333333333333
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "ES Troyes AC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "Stade Rennais FC 1901",
+     "venue": "A",
+     "gf": 3,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Paris FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "RC Strasbourg Alsace",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Olympique Lyonnais",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Olympique Lyonnais",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "OGC Nice",
+     "venue": "H",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "AJ Auxerre",
+     "venue": "A",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Le Mans FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Racing Club de Lens",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 14,
+     "w": 6,
+     "d": 3,
+     "l": 5,
+     "gf": 23,
+     "ga": 17
+    },
+    "home": {
+     "p": 7,
+     "w": 3,
+     "d": 1,
+     "l": 3,
+     "gf": 11,
+     "ga": 7
+    },
+    "away": {
+     "p": 7,
+     "w": 3,
+     "d": 2,
+     "l": 2,
+     "gf": 12,
+     "ga": 10
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 14,
+     "w": 9,
+     "d": 0,
+     "l": 5,
+     "gf": 29,
+     "ga": 18
+    },
+    "home": {
+     "p": 7,
+     "w": 4,
+     "d": 0,
+     "l": 3,
+     "gf": 16,
+     "ga": 11
+    },
+    "away": {
+     "p": 7,
+     "w": 5,
+     "d": 0,
+     "l": 2,
+     "gf": 13,
+     "ga": 7
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-02-20",
+    "homeId": "512",
+    "awayId": "516",
+    "home": "Stade Brestois 29",
+    "away": "Olympique de Marseille",
+    "hg": 2,
+    "ag": 0
+   },
+   {
+    "date": "2025-11-08",
+    "homeId": "516",
+    "awayId": "512",
+    "home": "Olympique de Marseille",
+    "away": "Stade Brestois 29",
+    "hg": 3,
+    "ag": 0
+   },
+   {
+    "date": "2025-04-27",
+    "homeId": "516",
+    "awayId": "512",
+    "home": "Olympique de Marseille",
+    "away": "Stade Brestois 29",
+    "hg": 4,
+    "ag": 1
+   },
+   {
+    "date": "2024-08-17",
+    "homeId": "512",
+    "awayId": "516",
+    "home": "Stade Brestois 29",
+    "away": "Olympique de Marseille",
+    "hg": 1,
+    "ag": 5
+   },
+   {
+    "date": "2024-02-18",
+    "homeId": "512",
+    "awayId": "516",
+    "home": "Stade Brestois 29",
+    "away": "Olympique de Marseille",
+    "hg": 1,
+    "ag": 0
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "723",
+    "name": "Ludovic Ajorque",
+    "team": "Stade Brestois 29",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "175942",
+    "name": "Kamory Doumbia",
+    "team": "Stade Brestois 29",
+    "pos": "Midfield",
+    "apps": 13,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "212975",
+    "name": "Noah Edjouma",
+    "team": "Stade Brestois 29",
+    "pos": "Offence",
+    "apps": 10,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "8476",
+    "name": "Amine Gouiri",
+    "team": "Olympique de Marseille",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 11,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "119703",
+    "name": "Igor Paixão",
+    "team": "Olympique de Marseille",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "3714",
+    "name": "Amine Harit",
+    "team": "Olympique de Marseille",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "80754",
+    "name": "Himad Abdelli",
+    "team": "Olympique de Marseille",
+    "pos": "Midfield",
+    "apps": 14,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "250795",
+    "name": "Keyliane Abdallah",
+    "team": "Olympique de Marseille",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "8093",
+    "name": "Pierre Emile Højbjerg",
+    "team": "Olympique de Marseille",
+    "pos": "Midfield",
+    "apps": 11,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.309,
+   "draw": 0.258,
+   "awayWin": 0.433,
+   "pick": "A",
+   "confidence": 0.433,
+   "reasoning": "Poisson model: expected goals Stade Brestois 29 1.19 vs Olympique de Marseille 1.46, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Stade Brestois 29 at home: 3W-1D-3L, 11 scored and 7 conceded in 7 games.",
+    "Olympique de Marseille away: 5W-0D-2L, 13 scored and 7 conceded in 7 games.",
+    "League averages this season: home teams 1.59 goals per game, away teams 1.33.",
+    "Recent league form (newest first): Stade Brestois 29 LLWWW, Olympique de Marseille WWWLW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Stade Brestois 29 has 7 home games and Olympique de Marseille 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "8476",
+    "name": "Amine Gouiri",
+    "team": "Olympique de Marseille",
+    "probability": 0.425,
+    "confidence": 0.34,
+    "reasoning": "11 of Olympique de Marseille's 29 league goals this season (38%), applied to the 1.46 goals the model expects from them here.",
+    "evidence": [
+     "Amine Gouiri: 11 league goals in 14 appearances this season.",
+     "Olympique de Marseille have scored 29 league goals in 14 games; the model expects 1.46 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "723",
+    "name": "Ludovic Ajorque",
+    "team": "Stade Brestois 29",
+    "probability": 0.267,
+    "confidence": 0.213,
+    "reasoning": "6 of Stade Brestois 29's 23 league goals this season (26%), applied to the 1.19 goals the model expects from them here.",
+    "evidence": [
+     "Ludovic Ajorque: 6 league goals in 14 appearances this season.",
+     "Stade Brestois 29 have scored 23 league goals in 14 games; the model expects 1.19 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "175942",
+    "name": "Kamory Doumbia",
+    "team": "Stade Brestois 29",
+    "probability": 0.187,
+    "confidence": 0.149,
+    "reasoning": "4 of Stade Brestois 29's 23 league goals this season (17%), applied to the 1.19 goals the model expects from them here.",
+    "evidence": [
+     "Kamory Doumbia: 4 league goals in 13 appearances this season.",
+     "Stade Brestois 29 have scored 23 league goals in 14 games; the model expects 1.19 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "1-1",
+    "probability": 0.123
+   },
+   "alternatives": [
+    {
+     "score": "0-1",
+     "probability": 0.103
+    },
+    {
+     "score": "1-2",
+     "probability": 0.09
+    },
+    {
+     "score": "1-0",
+     "probability": 0.084
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "1–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 1.19 (Stade Brestois 29) and 1.46 (Olympique de Marseille).",
+    "Top scorelines: 1-1 (12.3%), 0-1 (10.3%), 1-2 (9.0%), 1-0 (8.4%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Stade Brestois 29 has 7 home games and Olympique de Marseille 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2027-01-01T13:22:55.979Z",
+ "lockedAt": "2027-01-01T13:23:33.964Z",
+ "result": null
+}

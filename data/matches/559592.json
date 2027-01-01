@@ -1,0 +1,364 @@
+{
+ "fixtureId": "559592",
+ "kickoffUtc": "2027-01-02T20:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "559592",
+   "kickoffUtc": "2027-01-02T20:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "FL1",
+    "name": "Ligue 1",
+    "country": "France"
+   },
+   "home": {
+    "id": "525",
+    "name": "FC Lorient",
+    "short": "FCL"
+   },
+   "away": {
+    "id": "519",
+    "name": "AJ Auxerre",
+    "short": "AJA"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.5873015873015872,
+   "awayGoals": 1.3333333333333333
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Lille OSC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "RC Strasbourg Alsace",
+     "venue": "A",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Paris Saint-Germain FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Stade Rennais FC 1901",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Le Havre AC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Toulouse FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Lille OSC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Olympique de Marseille",
+     "venue": "H",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "AS Monaco FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Paris FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 14,
+     "w": 6,
+     "d": 4,
+     "l": 4,
+     "gf": 14,
+     "ga": 11
+    },
+    "home": {
+     "p": 7,
+     "w": 3,
+     "d": 2,
+     "l": 2,
+     "gf": 8,
+     "ga": 7
+    },
+    "away": {
+     "p": 7,
+     "w": 3,
+     "d": 2,
+     "l": 2,
+     "gf": 6,
+     "ga": 4
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 14,
+     "w": 3,
+     "d": 4,
+     "l": 7,
+     "gf": 16,
+     "ga": 29
+    },
+    "home": {
+     "p": 7,
+     "w": 2,
+     "d": 2,
+     "l": 3,
+     "gf": 6,
+     "ga": 9
+    },
+    "away": {
+     "p": 7,
+     "w": 1,
+     "d": 2,
+     "l": 4,
+     "gf": 10,
+     "ga": 20
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-03-01",
+    "homeId": "525",
+    "awayId": "519",
+    "home": "FC Lorient",
+    "away": "AJ Auxerre",
+    "hg": 2,
+    "ag": 2
+   },
+   {
+    "date": "2025-08-17",
+    "homeId": "519",
+    "awayId": "525",
+    "home": "AJ Auxerre",
+    "away": "FC Lorient",
+    "hg": 1,
+    "ag": 0
+   },
+   {
+    "date": "2023-02-26",
+    "homeId": "525",
+    "awayId": "519",
+    "home": "FC Lorient",
+    "away": "AJ Auxerre",
+    "hg": 0,
+    "ag": 1
+   },
+   {
+    "date": "2022-09-16",
+    "homeId": "519",
+    "awayId": "525",
+    "home": "AJ Auxerre",
+    "away": "FC Lorient",
+    "hg": 1,
+    "ag": 3
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "290088",
+    "name": "Mamadou Koné",
+    "team": "FC Lorient",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "8437",
+    "name": "Jean-Victor Makengo",
+    "team": "FC Lorient",
+    "pos": "Midfield",
+    "apps": 14,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "157596",
+    "name": "Noah Mbamba",
+    "team": "FC Lorient",
+    "pos": "Midfield",
+    "apps": 10,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "128242",
+    "name": "Cameron Archer",
+    "team": "AJ Auxerre",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 7,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "4289",
+    "name": "Daniel Namaso",
+    "team": "AJ Auxerre",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.609,
+   "draw": 0.221,
+   "awayWin": 0.17,
+   "pick": "H",
+   "confidence": 0.609,
+   "reasoning": "Poisson model: expected goals FC Lorient 1.86 vs AJ Auxerre 0.87, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "FC Lorient at home: 3W-2D-2L, 8 scored and 7 conceded in 7 games.",
+    "AJ Auxerre away: 1W-2D-4L, 10 scored and 20 conceded in 7 games.",
+    "League averages this season: home teams 1.59 goals per game, away teams 1.33.",
+    "Recent league form (newest first): FC Lorient WWLDW, AJ Auxerre DDLDL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: FC Lorient has 7 home games and AJ Auxerre 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "290088",
+    "name": "Mamadou Koné",
+    "team": "FC Lorient",
+    "probability": 0.329,
+    "confidence": 0.264,
+    "reasoning": "3 of FC Lorient's 14 league goals this season (21%), applied to the 1.86 goals the model expects from them here.",
+    "evidence": [
+     "Mamadou Koné: 3 league goals in 13 appearances this season.",
+     "FC Lorient have scored 14 league goals in 14 games; the model expects 1.86 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "128242",
+    "name": "Cameron Archer",
+    "team": "AJ Auxerre",
+    "probability": 0.316,
+    "confidence": 0.253,
+    "reasoning": "7 of AJ Auxerre's 16 league goals this season (44%), applied to the 0.87 goals the model expects from them here.",
+    "evidence": [
+     "Cameron Archer: 7 league goals in 12 appearances this season.",
+     "AJ Auxerre have scored 16 league goals in 14 games; the model expects 0.87 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "8437",
+    "name": "Jean-Victor Makengo",
+    "team": "FC Lorient",
+    "probability": 0.234,
+    "confidence": 0.187,
+    "reasoning": "2 of FC Lorient's 14 league goals this season (14%), applied to the 1.86 goals the model expects from them here.",
+    "evidence": [
+     "Jean-Victor Makengo: 2 league goals in 14 appearances this season.",
+     "FC Lorient have scored 14 league goals in 14 games; the model expects 1.86 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "1-0",
+    "probability": 0.121
+   },
+   "alternatives": [
+    {
+     "score": "2-0",
+     "probability": 0.113
+    },
+    {
+     "score": "1-1",
+     "probability": 0.105
+    },
+    {
+     "score": "2-1",
+     "probability": 0.098
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "1–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 1.86 (FC Lorient) and 0.87 (AJ Auxerre).",
+    "Top scorelines: 1-0 (12.1%), 2-0 (11.3%), 1-1 (10.5%), 2-1 (9.8%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: FC Lorient has 7 home games and AJ Auxerre 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2027-01-01T13:25:58.156Z",
+ "lockedAt": "2027-01-01T13:26:16.819Z",
+ "result": null
+}

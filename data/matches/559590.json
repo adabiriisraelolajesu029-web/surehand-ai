@@ -1,0 +1,393 @@
+{
+ "fixtureId": "559590",
+ "kickoffUtc": "2027-01-02T20:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "559590",
+   "kickoffUtc": "2027-01-02T20:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "FL1",
+    "name": "Ligue 1",
+    "country": "France"
+   },
+   "home": {
+    "id": "548",
+    "name": "AS Monaco FC",
+    "short": "ASM"
+   },
+   "away": {
+    "id": "522",
+    "name": "OGC Nice",
+    "short": "NIC"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.5873015873015872,
+   "awayGoals": 1.3333333333333333
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Stade Rennais FC 1901",
+     "venue": "A",
+     "gf": 2,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Angers SCO",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Olympique Lyonnais",
+     "venue": "A",
+     "gf": 3,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "AJ Auxerre",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Le Mans FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Racing Club de Lens",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Olympique de Marseille",
+     "venue": "A",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "ES Troyes AC",
+     "venue": "H",
+     "gf": 4,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Paris Saint-Germain FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Angers SCO",
+     "venue": "A",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 14,
+     "w": 6,
+     "d": 5,
+     "l": 3,
+     "gf": 21,
+     "ga": 18
+    },
+    "home": {
+     "p": 6,
+     "w": 3,
+     "d": 3,
+     "l": 0,
+     "gf": 10,
+     "ga": 6
+    },
+    "away": {
+     "p": 8,
+     "w": 3,
+     "d": 2,
+     "l": 3,
+     "gf": 11,
+     "ga": 12
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 14,
+     "w": 6,
+     "d": 2,
+     "l": 6,
+     "gf": 22,
+     "ga": 19
+    },
+    "home": {
+     "p": 8,
+     "w": 4,
+     "d": 2,
+     "l": 2,
+     "gf": 17,
+     "ga": 11
+    },
+    "away": {
+     "p": 6,
+     "w": 2,
+     "d": 0,
+     "l": 4,
+     "gf": 5,
+     "ga": 8
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-02-08",
+    "homeId": "522",
+    "awayId": "548",
+    "home": "OGC Nice",
+    "away": "AS Monaco FC",
+    "hg": 0,
+    "ag": 0
+   },
+   {
+    "date": "2025-10-05",
+    "homeId": "548",
+    "awayId": "522",
+    "home": "AS Monaco FC",
+    "away": "OGC Nice",
+    "hg": 2,
+    "ag": 2
+   },
+   {
+    "date": "2025-03-29",
+    "homeId": "548",
+    "awayId": "522",
+    "home": "AS Monaco FC",
+    "away": "OGC Nice",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "date": "2024-10-27",
+    "homeId": "522",
+    "awayId": "548",
+    "home": "OGC Nice",
+    "away": "AS Monaco FC",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "date": "2024-02-11",
+    "homeId": "522",
+    "awayId": "548",
+    "home": "OGC Nice",
+    "away": "AS Monaco FC",
+    "hg": 2,
+    "ag": 3
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "244696",
+    "name": "Paris Brunner",
+    "team": "AS Monaco FC",
+    "pos": "Offence",
+    "apps": 9,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "170412",
+    "name": "Matthis Abline",
+    "team": "AS Monaco FC",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "131040",
+    "name": "Folarin Balogun",
+    "team": "AS Monaco FC",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "204238",
+    "name": "Edan Diop",
+    "team": "AS Monaco FC",
+    "pos": "Midfield",
+    "apps": 11,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "156808",
+    "name": "Sepe Elye Wahi",
+    "team": "OGC Nice",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 9,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "1023",
+    "name": "Jonathan Clauss",
+    "team": "OGC Nice",
+    "pos": "Defence",
+    "apps": 14,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "180827",
+    "name": "Mohammed Amoura",
+    "team": "OGC Nice",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.508,
+   "draw": 0.268,
+   "awayWin": 0.224,
+   "pick": "H",
+   "confidence": 0.508,
+   "reasoning": "Poisson model: expected goals AS Monaco FC 1.45 vs OGC Nice 0.86, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "AS Monaco FC at home: 3W-3D-0L, 10 scored and 6 conceded in 6 games.",
+    "OGC Nice away: 2W-0D-4L, 5 scored and 8 conceded in 6 games.",
+    "League averages this season: home teams 1.59 goals per game, away teams 1.33.",
+    "Recent league form (newest first): AS Monaco FC LWWDD, OGC Nice LLWLW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: AS Monaco FC has 6 home games and OGC Nice 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "156808",
+    "name": "Sepe Elye Wahi",
+    "team": "OGC Nice",
+    "probability": 0.297,
+    "confidence": 0.238,
+    "reasoning": "9 of OGC Nice's 22 league goals this season (41%), applied to the 0.86 goals the model expects from them here.",
+    "evidence": [
+     "Sepe Elye Wahi: 9 league goals in 13 appearances this season.",
+     "OGC Nice have scored 22 league goals in 14 games; the model expects 0.86 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "244696",
+    "name": "Paris Brunner",
+    "team": "AS Monaco FC",
+    "probability": 0.241,
+    "confidence": 0.193,
+    "reasoning": "4 of AS Monaco FC's 21 league goals this season (19%), applied to the 1.45 goals the model expects from them here.",
+    "evidence": [
+     "Paris Brunner: 4 league goals in 9 appearances this season.",
+     "AS Monaco FC have scored 21 league goals in 14 games; the model expects 1.45 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "170412",
+    "name": "Matthis Abline",
+    "team": "AS Monaco FC",
+    "probability": 0.241,
+    "confidence": 0.193,
+    "reasoning": "4 of AS Monaco FC's 21 league goals this season (19%), applied to the 1.45 goals the model expects from them here.",
+    "evidence": [
+     "Matthis Abline: 4 league goals in 13 appearances this season.",
+     "AS Monaco FC have scored 21 league goals in 14 games; the model expects 1.45 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "1-0",
+    "probability": 0.144
+   },
+   "alternatives": [
+    {
+     "score": "1-1",
+     "probability": 0.124
+    },
+    {
+     "score": "2-0",
+     "probability": 0.104
+    },
+    {
+     "score": "0-0",
+     "probability": 0.099
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "1–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 1.45 (AS Monaco FC) and 0.86 (OGC Nice).",
+    "Top scorelines: 1-0 (14.4%), 1-1 (12.4%), 2-0 (10.4%), 0-0 (9.9%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: AS Monaco FC has 6 home games and OGC Nice 6 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2027-01-01T13:26:36.167Z",
+ "lockedAt": "2027-01-01T13:26:53.950Z",
+ "result": null
+}
