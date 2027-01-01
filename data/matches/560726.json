@@ -1,0 +1,364 @@
+{
+ "fixtureId": "560726",
+ "kickoffUtc": "2027-01-02T15:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "560726",
+   "kickoffUtc": "2027-01-02T15:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "71",
+    "name": "Sunderland AFC",
+    "short": "SUN"
+   },
+   "away": {
+    "id": "322",
+    "name": "Hull City AFC",
+    "short": "HUL"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.5055555555555555,
+   "awayGoals": 1.3166666666666667
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Manchester United FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Everton FC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Crystal Palace FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "Nottingham Forest FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "Newcastle United FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Leeds United FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 5,
+     "res": "L"
+    },
+    {
+     "opp": "Liverpool FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Manchester City FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Tottenham Hotspur FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "AFC Bournemouth",
+     "venue": "A",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 18,
+     "w": 4,
+     "d": 5,
+     "l": 9,
+     "gf": 16,
+     "ga": 27
+    },
+    "home": {
+     "p": 8,
+     "w": 2,
+     "d": 3,
+     "l": 3,
+     "gf": 6,
+     "ga": 10
+    },
+    "away": {
+     "p": 10,
+     "w": 2,
+     "d": 2,
+     "l": 6,
+     "gf": 10,
+     "ga": 17
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 18,
+     "w": 6,
+     "d": 7,
+     "l": 5,
+     "gf": 23,
+     "ga": 22
+    },
+    "home": {
+     "p": 10,
+     "w": 3,
+     "d": 6,
+     "l": 1,
+     "gf": 13,
+     "ga": 12
+    },
+    "away": {
+     "p": 8,
+     "w": 3,
+     "d": 1,
+     "l": 4,
+     "gf": 10,
+     "ga": 10
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2025-02-22",
+    "homeId": "71",
+    "awayId": "322",
+    "home": "Sunderland AFC",
+    "away": "Hull City AFC",
+    "hg": 0,
+    "ag": 1
+   },
+   {
+    "date": "2024-10-20",
+    "homeId": "322",
+    "awayId": "71",
+    "home": "Hull City AFC",
+    "away": "Sunderland AFC",
+    "hg": 0,
+    "ag": 1
+   },
+   {
+    "date": "2024-01-19",
+    "homeId": "71",
+    "awayId": "322",
+    "home": "Sunderland AFC",
+    "away": "Hull City AFC",
+    "hg": 0,
+    "ag": 1
+   },
+   {
+    "date": "2023-12-26",
+    "homeId": "322",
+    "awayId": "71",
+    "home": "Hull City AFC",
+    "away": "Sunderland AFC",
+    "hg": 0,
+    "ag": 1
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "83599",
+    "name": "Wilson Isidor",
+    "team": "Sunderland AFC",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "99664",
+    "name": "Enzo Le Fée",
+    "team": "Sunderland AFC",
+    "pos": "Midfield",
+    "apps": 13,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "97535",
+    "name": "Brian Brobbey",
+    "team": "Sunderland AFC",
+    "pos": "Offence",
+    "apps": 9,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "4359",
+    "name": "Oliver McBurnie",
+    "team": "Hull City AFC",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 7,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "213072",
+    "name": "Mohamed Belloumi",
+    "team": "Hull City AFC",
+    "pos": "Offence",
+    "apps": 17,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.21,
+   "draw": 0.302,
+   "awayWin": 0.488,
+   "pick": "A",
+   "confidence": 0.488,
+   "reasoning": "Poisson model: expected goals Sunderland AFC 0.69 vs Hull City AFC 1.22, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Sunderland AFC at home: 2W-3D-3L, 6 scored and 10 conceded in 8 games.",
+    "Hull City AFC away: 3W-1D-4L, 10 scored and 10 conceded in 8 games.",
+    "League averages this season: home teams 1.51 goals per game, away teams 1.32.",
+    "Recent league form (newest first): Sunderland AFC LWDDW, Hull City AFC LDLWW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Sunderland AFC has 8 home games and Hull City AFC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "4359",
+    "name": "Oliver McBurnie",
+    "team": "Hull City AFC",
+    "probability": 0.309,
+    "confidence": 0.247,
+    "reasoning": "7 of Hull City AFC's 23 league goals this season (30%), applied to the 1.22 goals the model expects from them here.",
+    "evidence": [
+     "Oliver McBurnie: 7 league goals in 14 appearances this season.",
+     "Hull City AFC have scored 23 league goals in 18 games; the model expects 1.22 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "213072",
+    "name": "Mohamed Belloumi",
+    "team": "Hull City AFC",
+    "probability": 0.19,
+    "confidence": 0.152,
+    "reasoning": "4 of Hull City AFC's 23 league goals this season (17%), applied to the 1.22 goals the model expects from them here.",
+    "evidence": [
+     "Mohamed Belloumi: 4 league goals in 17 appearances this season.",
+     "Hull City AFC have scored 23 league goals in 18 games; the model expects 1.22 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "83599",
+    "name": "Wilson Isidor",
+    "team": "Sunderland AFC",
+    "probability": 0.121,
+    "confidence": 0.097,
+    "reasoning": "3 of Sunderland AFC's 16 league goals this season (19%), applied to the 0.69 goals the model expects from them here.",
+    "evidence": [
+     "Wilson Isidor: 3 league goals in 15 appearances this season.",
+     "Sunderland AFC have scored 16 league goals in 18 games; the model expects 0.69 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "0-1",
+    "probability": 0.181
+   },
+   "alternatives": [
+    {
+     "score": "0-0",
+     "probability": 0.149
+    },
+    {
+     "score": "1-1",
+     "probability": 0.125
+    },
+    {
+     "score": "0-2",
+     "probability": 0.11
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "0–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 0.69 (Sunderland AFC) and 1.22 (Hull City AFC).",
+    "Top scorelines: 0-1 (18.1%), 0-0 (14.9%), 1-1 (12.5%), 0-2 (11.0%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Sunderland AFC has 8 home games and Hull City AFC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2027-01-01T03:55:15.142Z",
+ "lockedAt": "2027-01-01T03:55:33.753Z",
+ "result": null
+}

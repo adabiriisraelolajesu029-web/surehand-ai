@@ -1,0 +1,182 @@
+[
+ {
+  "id": "558465",
+  "kickoffUtc": "2027-01-06T11:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "SA",
+   "name": "Serie A",
+   "country": "Italy"
+  },
+  "home": {
+   "id": "109",
+   "name": "Juventus FC",
+   "short": "JUV"
+  },
+  "away": {
+   "id": "586",
+   "name": "Torino FC",
+   "short": "TOR"
+  }
+ },
+ {
+  "id": "558459",
+  "kickoffUtc": "2027-01-06T14:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "SA",
+   "name": "Serie A",
+   "country": "Italy"
+  },
+  "home": {
+   "id": "470",
+   "name": "Frosinone Calcio",
+   "short": "FRO"
+  },
+  "away": {
+   "id": "103",
+   "name": "Bologna FC 1909",
+   "short": "BOL"
+  }
+ },
+ {
+  "id": "558468",
+  "kickoffUtc": "2027-01-06T14:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "SA",
+   "name": "Serie A",
+   "country": "Italy"
+  },
+  "home": {
+   "id": "5890",
+   "name": "US Lecce",
+   "short": "USL"
+  },
+  "away": {
+   "id": "112",
+   "name": "Parma Calcio 1913",
+   "short": "PAR"
+  }
+ },
+ {
+  "id": "558466",
+  "kickoffUtc": "2027-01-06T17:00:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "SA",
+   "name": "Serie A",
+   "country": "Italy"
+  },
+  "home": {
+   "id": "102",
+   "name": "Atalanta BC",
+   "short": "ATA"
+  },
+  "away": {
+   "id": "7397",
+   "name": "Como 1907",
+   "short": "COM"
+  }
+ },
+ {
+  "id": "560740",
+  "kickoffUtc": "2027-01-06T19:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "354",
+   "name": "Crystal Palace FC",
+   "short": "CRY"
+  },
+  "away": {
+   "id": "61",
+   "name": "Chelsea FC",
+   "short": "CHE"
+  }
+ },
+ {
+  "id": "560737",
+  "kickoffUtc": "2027-01-06T19:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "63",
+   "name": "Fulham FC",
+   "short": "FUL"
+  },
+  "away": {
+   "id": "73",
+   "name": "Tottenham Hotspur FC",
+   "short": "TOT"
+  }
+ },
+ {
+  "id": "560741",
+  "kickoffUtc": "2027-01-06T19:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "349",
+   "name": "Ipswich Town FC",
+   "short": "IPS"
+  },
+  "away": {
+   "id": "1076",
+   "name": "Coventry City FC",
+   "short": "COV"
+  }
+ },
+ {
+  "id": "558467",
+  "kickoffUtc": "2027-01-06T19:45:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "SA",
+   "name": "Serie A",
+   "country": "Italy"
+  },
+  "home": {
+   "id": "110",
+   "name": "SS Lazio",
+   "short": "LAZ"
+  },
+  "away": {
+   "id": "108",
+   "name": "FC Internazionale Milano",
+   "short": "INT"
+  }
+ },
+ {
+  "id": "560733",
+  "kickoffUtc": "2027-01-06T20:15:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "341",
+   "name": "Leeds United FC",
+   "short": "LEE"
+  },
+  "away": {
+   "id": "65",
+   "name": "Manchester City FC",
+   "short": "MCI"
+  }
+ }
+]

@@ -1,0 +1,413 @@
+{
+ "fixtureId": "560723",
+ "kickoffUtc": "2027-01-02T15:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "560723",
+   "kickoffUtc": "2027-01-02T15:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "402",
+    "name": "Brentford FC",
+    "short": "BRE"
+   },
+   "away": {
+    "id": "354",
+    "name": "Crystal Palace FC",
+    "short": "CRY"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.5055555555555555,
+   "awayGoals": 1.3166666666666667
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Coventry City FC",
+     "venue": "A",
+     "gf": 3,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Ipswich Town FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "Newcastle United FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Fulham FC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Manchester City FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    }
+   ],
+   "away": [
+    {
+     "opp": "AFC Bournemouth",
+     "venue": "H",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Arsenal FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Sunderland AFC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "Manchester United FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Aston Villa FC",
+     "venue": "A",
+     "gf": 3,
+     "ga": 3,
+     "res": "D"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 18,
+     "w": 7,
+     "d": 8,
+     "l": 3,
+     "gf": 32,
+     "ga": 18
+    },
+    "home": {
+     "p": 9,
+     "w": 4,
+     "d": 3,
+     "l": 2,
+     "gf": 17,
+     "ga": 9
+    },
+    "away": {
+     "p": 9,
+     "w": 3,
+     "d": 5,
+     "l": 1,
+     "gf": 15,
+     "ga": 9
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 18,
+     "w": 3,
+     "d": 4,
+     "l": 11,
+     "gf": 23,
+     "ga": 41
+    },
+    "home": {
+     "p": 9,
+     "w": 2,
+     "d": 1,
+     "l": 6,
+     "gf": 12,
+     "ga": 20
+    },
+    "away": {
+     "p": 9,
+     "w": 1,
+     "d": 3,
+     "l": 5,
+     "gf": 11,
+     "ga": 21
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-05-17",
+    "homeId": "402",
+    "awayId": "354",
+    "home": "Brentford FC",
+    "away": "Crystal Palace FC",
+    "hg": 2,
+    "ag": 2
+   },
+   {
+    "date": "2025-11-01",
+    "homeId": "354",
+    "awayId": "402",
+    "home": "Crystal Palace FC",
+    "away": "Brentford FC",
+    "hg": 2,
+    "ag": 0
+   },
+   {
+    "date": "2025-01-26",
+    "homeId": "354",
+    "awayId": "402",
+    "home": "Crystal Palace FC",
+    "away": "Brentford FC",
+    "hg": 1,
+    "ag": 2
+   },
+   {
+    "date": "2024-08-18",
+    "homeId": "402",
+    "awayId": "354",
+    "home": "Brentford FC",
+    "away": "Crystal Palace FC",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "date": "2023-12-30",
+    "homeId": "354",
+    "awayId": "402",
+    "home": "Crystal Palace FC",
+    "away": "Brentford FC",
+    "hg": 3,
+    "ag": 1
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "101910",
+    "name": "Keane Lewis-Potter",
+    "team": "Brentford FC",
+    "pos": "Defence",
+    "apps": 18,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "123286",
+    "name": "Kevin Schade",
+    "team": "Brentford FC",
+    "pos": "Offence",
+    "apps": 18,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "138230",
+    "name": "Thiago",
+    "team": "Brentford FC",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "10000",
+    "name": "Vitaly Janelt",
+    "team": "Brentford FC",
+    "pos": "Midfield",
+    "apps": 17,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "150778",
+    "name": "Jaidon Anthony",
+    "team": "Brentford FC",
+    "pos": "Offence",
+    "apps": 18,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "151119",
+    "name": "Fabio Carvalho",
+    "team": "Brentford FC",
+    "pos": "Midfield",
+    "apps": 14,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "641",
+    "name": "Jean-Philippe Mateta",
+    "team": "Crystal Palace FC",
+    "pos": "Offence",
+    "apps": 8,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "213269",
+    "name": "Jørgen Strand Larsen",
+    "team": "Crystal Palace FC",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "152505",
+    "name": "Yeremi Pino",
+    "team": "Crystal Palace FC",
+    "pos": "Offence",
+    "apps": 17,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.789,
+   "draw": 0.128,
+   "awayWin": 0.083,
+   "pick": "H",
+   "confidence": 0.789,
+   "reasoning": "Poisson model: expected goals Brentford FC 2.97 vs Crystal Palace FC 0.90, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Brentford FC at home: 4W-3D-2L, 17 scored and 9 conceded in 9 games.",
+    "Crystal Palace FC away: 1W-3D-5L, 11 scored and 21 conceded in 9 games.",
+    "League averages this season: home teams 1.51 goals per game, away teams 1.32.",
+    "Recent league form (newest first): Brentford FC WDLWD, Crystal Palace FC LDDWD (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Brentford FC has 9 home games and Crystal Palace FC 9 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "101910",
+    "name": "Keane Lewis-Potter",
+    "team": "Brentford FC",
+    "probability": 0.371,
+    "confidence": 0.297,
+    "reasoning": "5 of Brentford FC's 32 league goals this season (16%), applied to the 2.97 goals the model expects from them here.",
+    "evidence": [
+     "Keane Lewis-Potter: 5 league goals in 18 appearances this season.",
+     "Brentford FC have scored 32 league goals in 18 games; the model expects 2.97 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "123286",
+    "name": "Kevin Schade",
+    "team": "Brentford FC",
+    "probability": 0.31,
+    "confidence": 0.248,
+    "reasoning": "4 of Brentford FC's 32 league goals this season (13%), applied to the 2.97 goals the model expects from them here.",
+    "evidence": [
+     "Kevin Schade: 4 league goals in 18 appearances this season.",
+     "Brentford FC have scored 32 league goals in 18 games; the model expects 2.97 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "138230",
+    "name": "Thiago",
+    "team": "Brentford FC",
+    "probability": 0.31,
+    "confidence": 0.248,
+    "reasoning": "4 of Brentford FC's 32 league goals this season (13%), applied to the 2.97 goals the model expects from them here.",
+    "evidence": [
+     "Thiago: 4 league goals in 15 appearances this season.",
+     "Brentford FC have scored 32 league goals in 18 games; the model expects 2.97 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "2-0",
+    "probability": 0.092
+   },
+   "alternatives": [
+    {
+     "score": "3-0",
+     "probability": 0.091
+    },
+    {
+     "score": "2-1",
+     "probability": 0.083
+    },
+    {
+     "score": "3-1",
+     "probability": 0.082
+    }
+   ],
+   "confidence": 0.23,
+   "reasoning": "2–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 2.97 (Brentford FC) and 0.90 (Crystal Palace FC).",
+    "Top scorelines: 2-0 (9.2%), 3-0 (9.1%), 2-1 (8.3%), 3-1 (8.2%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Brentford FC has 9 home games and Crystal Palace FC 9 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2027-01-01T03:55:52.321Z",
+ "lockedAt": "2027-01-01T03:56:10.981Z",
+ "result": null
+}

@@ -1,0 +1,353 @@
+{
+ "fixtureId": "558473",
+ "kickoffUtc": "2027-01-02T11:30:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "558473",
+   "kickoffUtc": "2027-01-02T11:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "SA",
+    "name": "Serie A",
+    "country": "Italy"
+   },
+   "home": {
+    "id": "104",
+    "name": "Cagliari Calcio",
+    "short": "CAG"
+   },
+   "away": {
+    "id": "107",
+    "name": "Genoa CFC",
+    "short": "GEN"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.6625,
+   "awayGoals": 1.45
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Torino FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "Venezia FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "ACF Fiorentina",
+     "venue": "A",
+     "gf": 1,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "AC Milan",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "Como 1907",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Udinese Calcio",
+     "venue": "H",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Atalanta BC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Torino FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "FC Internazionale Milano",
+     "venue": "A",
+     "gf": 0,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "US Sassuolo Calcio",
+     "venue": "A",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 16,
+     "w": 5,
+     "d": 2,
+     "l": 9,
+     "gf": 11,
+     "ga": 22
+    },
+    "home": {
+     "p": 7,
+     "w": 2,
+     "d": 2,
+     "l": 3,
+     "gf": 3,
+     "ga": 5
+    },
+    "away": {
+     "p": 9,
+     "w": 3,
+     "d": 0,
+     "l": 6,
+     "gf": 8,
+     "ga": 17
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 16,
+     "w": 5,
+     "d": 2,
+     "l": 9,
+     "gf": 15,
+     "ga": 27
+    },
+    "home": {
+     "p": 9,
+     "w": 3,
+     "d": 2,
+     "l": 4,
+     "gf": 10,
+     "ga": 14
+    },
+    "away": {
+     "p": 7,
+     "w": 2,
+     "d": 0,
+     "l": 5,
+     "gf": 5,
+     "ga": 13
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-01-12",
+    "homeId": "107",
+    "awayId": "104",
+    "home": "Genoa CFC",
+    "away": "Cagliari Calcio",
+    "hg": 3,
+    "ag": 0
+   },
+   {
+    "date": "2025-11-22",
+    "homeId": "104",
+    "awayId": "107",
+    "home": "Cagliari Calcio",
+    "away": "Genoa CFC",
+    "hg": 3,
+    "ag": 3
+   },
+   {
+    "date": "2025-03-07",
+    "homeId": "104",
+    "awayId": "107",
+    "home": "Cagliari Calcio",
+    "away": "Genoa CFC",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "date": "2024-11-24",
+    "homeId": "107",
+    "awayId": "104",
+    "home": "Genoa CFC",
+    "away": "Cagliari Calcio",
+    "hg": 2,
+    "ag": 2
+   },
+   {
+    "date": "2024-04-29",
+    "homeId": "107",
+    "awayId": "104",
+    "home": "Genoa CFC",
+    "away": "Cagliari Calcio",
+    "hg": 3,
+    "ag": 0
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "136113",
+    "name": "Daniel Maldini",
+    "team": "Cagliari Calcio",
+    "pos": "Midfield",
+    "apps": 16,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "67743",
+    "name": "Milutin Osmajić",
+    "team": "Genoa CFC",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "97869",
+    "name": "Junior Messias",
+    "team": "Genoa CFC",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.313,
+   "draw": 0.443,
+   "awayWin": 0.243,
+   "pick": "D",
+   "confidence": 0.443,
+   "reasoning": "Poisson model: expected goals Cagliari Calcio 0.60 vs Genoa CFC 0.49, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Cagliari Calcio at home: 2W-2D-3L, 3 scored and 5 conceded in 7 games.",
+    "Genoa CFC away: 2W-0D-5L, 5 scored and 13 conceded in 7 games.",
+    "League averages this season: home teams 1.66 goals per game, away teams 1.45.",
+    "Recent league form (newest first): Cagliari Calcio LDLLL, Genoa CFC LLDLW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Cagliari Calcio has 7 home games and Genoa CFC 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "136113",
+    "name": "Daniel Maldini",
+    "team": "Cagliari Calcio",
+    "probability": 0.238,
+    "confidence": 0.19,
+    "reasoning": "5 of Cagliari Calcio's 11 league goals this season (45%), applied to the 0.60 goals the model expects from them here.",
+    "evidence": [
+     "Daniel Maldini: 5 league goals in 16 appearances this season.",
+     "Cagliari Calcio have scored 11 league goals in 16 games; the model expects 0.60 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "67743",
+    "name": "Milutin Osmajić",
+    "team": "Genoa CFC",
+    "probability": 0.178,
+    "confidence": 0.142,
+    "reasoning": "6 of Genoa CFC's 15 league goals this season (40%), applied to the 0.49 goals the model expects from them here.",
+    "evidence": [
+     "Milutin Osmajić: 6 league goals in 15 appearances this season.",
+     "Genoa CFC have scored 15 league goals in 16 games; the model expects 0.49 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "97869",
+    "name": "Junior Messias",
+    "team": "Genoa CFC",
+    "probability": 0.093,
+    "confidence": 0.075,
+    "reasoning": "3 of Genoa CFC's 15 league goals this season (20%), applied to the 0.49 goals the model expects from them here.",
+    "evidence": [
+     "Junior Messias: 3 league goals in 16 appearances this season.",
+     "Genoa CFC have scored 15 league goals in 16 games; the model expects 0.49 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "0-0",
+    "probability": 0.337
+   },
+   "alternatives": [
+    {
+     "score": "1-0",
+     "probability": 0.201
+    },
+    {
+     "score": "0-1",
+     "probability": 0.165
+    },
+    {
+     "score": "1-1",
+     "probability": 0.099
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "0–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 0.60 (Cagliari Calcio) and 0.49 (Genoa CFC).",
+    "Top scorelines: 0-0 (33.7%), 1-0 (20.1%), 0-1 (16.5%), 1-1 (9.9%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Cagliari Calcio has 7 home games and Genoa CFC 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2027-01-01T03:52:28.775Z",
+ "lockedAt": "2027-01-01T03:53:00.769Z",
+ "result": null
+}

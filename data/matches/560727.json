@@ -1,0 +1,337 @@
+{
+ "fixtureId": "560727",
+ "kickoffUtc": "2027-01-02T15:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "560727",
+   "kickoffUtc": "2027-01-02T15:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "64",
+    "name": "Liverpool FC",
+    "short": "LIV"
+   },
+   "away": {
+    "id": "1076",
+    "name": "Coventry City FC",
+    "short": "COV"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.5055555555555555,
+   "awayGoals": 1.3166666666666667
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Aston Villa FC",
+     "venue": "A",
+     "gf": 5,
+     "ga": 2,
+     "res": "W"
+    },
+    {
+     "opp": "Hull City AFC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Tottenham Hotspur FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Leeds United FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "Chelsea FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 3,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Brentford FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Chelsea FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "AFC Bournemouth",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Aston Villa FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 6,
+     "res": "L"
+    },
+    {
+     "opp": "Manchester United FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 3,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 18,
+     "w": 9,
+     "d": 6,
+     "l": 3,
+     "gf": 29,
+     "ga": 19
+    },
+    "home": {
+     "p": 9,
+     "w": 4,
+     "d": 3,
+     "l": 2,
+     "gf": 12,
+     "ga": 8
+    },
+    "away": {
+     "p": 9,
+     "w": 5,
+     "d": 3,
+     "l": 1,
+     "gf": 17,
+     "ga": 11
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 18,
+     "w": 5,
+     "d": 1,
+     "l": 12,
+     "gf": 19,
+     "ga": 40
+    },
+    "home": {
+     "p": 10,
+     "w": 4,
+     "d": 0,
+     "l": 6,
+     "gf": 14,
+     "ga": 23
+    },
+    "away": {
+     "p": 8,
+     "w": 1,
+     "d": 1,
+     "l": 6,
+     "gf": 5,
+     "ga": 17
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": []
+ },
+ "players": {
+  "home": [
+   {
+    "id": "6486",
+    "name": "Alexander Isak",
+    "team": "Liverpool FC",
+    "pos": "Offence",
+    "apps": 17,
+    "goals": 7,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "19334",
+    "name": "Florian Wirtz",
+    "team": "Liverpool FC",
+    "pos": "Midfield",
+    "apps": 18,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "7459",
+    "name": "Cody Gakpo",
+    "team": "Liverpool FC",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "16347",
+    "name": "Dominik Szoboszlai",
+    "team": "Liverpool FC",
+    "pos": "Midfield",
+    "apps": 16,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "273423",
+    "name": "Víctor Muñoz",
+    "team": "Liverpool FC",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "114123",
+    "name": "Jack Rudoni",
+    "team": "Coventry City FC",
+    "pos": "Midfield",
+    "apps": 18,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.749,
+   "draw": 0.174,
+   "awayWin": 0.077,
+   "pick": "H",
+   "confidence": 0.749,
+   "reasoning": "Poisson model: expected goals Liverpool FC 2.13 vs Coventry City FC 0.52, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Liverpool FC at home: 4W-3D-2L, 12 scored and 8 conceded in 9 games.",
+    "Coventry City FC away: 1W-1D-6L, 5 scored and 17 conceded in 8 games.",
+    "League averages this season: home teams 1.51 goals per game, away teams 1.32.",
+    "Recent league form (newest first): Liverpool FC WDWDL, Coventry City FC LLDLL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Liverpool FC has 9 home games and Coventry City FC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "6486",
+    "name": "Alexander Isak",
+    "team": "Liverpool FC",
+    "probability": 0.402,
+    "confidence": 0.321,
+    "reasoning": "7 of Liverpool FC's 29 league goals this season (24%), applied to the 2.13 goals the model expects from them here.",
+    "evidence": [
+     "Alexander Isak: 7 league goals in 17 appearances this season.",
+     "Liverpool FC have scored 29 league goals in 18 games; the model expects 2.13 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "19334",
+    "name": "Florian Wirtz",
+    "team": "Liverpool FC",
+    "probability": 0.254,
+    "confidence": 0.204,
+    "reasoning": "4 of Liverpool FC's 29 league goals this season (14%), applied to the 2.13 goals the model expects from them here.",
+    "evidence": [
+     "Florian Wirtz: 4 league goals in 18 appearances this season.",
+     "Liverpool FC have scored 29 league goals in 18 games; the model expects 2.13 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "7459",
+    "name": "Cody Gakpo",
+    "team": "Liverpool FC",
+    "probability": 0.198,
+    "confidence": 0.158,
+    "reasoning": "3 of Liverpool FC's 29 league goals this season (10%), applied to the 2.13 goals the model expects from them here.",
+    "evidence": [
+     "Cody Gakpo: 3 league goals in 11 appearances this season.",
+     "Liverpool FC have scored 29 league goals in 18 games; the model expects 2.13 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "2-0",
+    "probability": 0.16
+   },
+   "alternatives": [
+    {
+     "score": "1-0",
+     "probability": 0.151
+    },
+    {
+     "score": "3-0",
+     "probability": 0.114
+    },
+    {
+     "score": "2-1",
+     "probability": 0.083
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "2–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 2.13 (Liverpool FC) and 0.52 (Coventry City FC).",
+    "Top scorelines: 2-0 (16.0%), 1-0 (15.1%), 3-0 (11.4%), 2-1 (8.3%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Liverpool FC has 9 home games and Coventry City FC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2027-01-01T03:54:56.509Z",
+ "lockedAt": "2027-01-01T03:55:15.142Z",
+ "result": null
+}

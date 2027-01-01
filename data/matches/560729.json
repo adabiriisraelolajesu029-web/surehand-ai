@@ -1,0 +1,363 @@
+{
+ "fixtureId": "560729",
+ "kickoffUtc": "2027-01-02T15:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "560729",
+   "kickoffUtc": "2027-01-02T15:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "351",
+    "name": "Nottingham Forest FC",
+    "short": "NOT"
+   },
+   "away": {
+    "id": "63",
+    "name": "Fulham FC",
+    "short": "FUL"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.5055555555555555,
+   "awayGoals": 1.3166666666666667
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Newcastle United FC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "Manchester United FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Everton FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Sunderland AFC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "Brighton & Hove Albion FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Arsenal FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Brighton & Hove Albion FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Leeds United FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Brentford FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Everton FC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 18,
+     "w": 4,
+     "d": 7,
+     "l": 7,
+     "gf": 19,
+     "ga": 25
+    },
+    "home": {
+     "p": 8,
+     "w": 3,
+     "d": 2,
+     "l": 3,
+     "gf": 8,
+     "ga": 7
+    },
+    "away": {
+     "p": 10,
+     "w": 1,
+     "d": 5,
+     "l": 4,
+     "gf": 11,
+     "ga": 18
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 18,
+     "w": 2,
+     "d": 7,
+     "l": 9,
+     "gf": 16,
+     "ga": 29
+    },
+    "home": {
+     "p": 9,
+     "w": 1,
+     "d": 2,
+     "l": 6,
+     "gf": 9,
+     "ga": 18
+    },
+    "away": {
+     "p": 9,
+     "w": 1,
+     "d": 5,
+     "l": 3,
+     "gf": 7,
+     "ga": 11
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-03-15",
+    "homeId": "351",
+    "awayId": "63",
+    "home": "Nottingham Forest FC",
+    "away": "Fulham FC",
+    "hg": 0,
+    "ag": 0
+   },
+   {
+    "date": "2025-12-22",
+    "homeId": "63",
+    "awayId": "351",
+    "home": "Fulham FC",
+    "away": "Nottingham Forest FC",
+    "hg": 1,
+    "ag": 0
+   },
+   {
+    "date": "2025-02-15",
+    "homeId": "63",
+    "awayId": "351",
+    "home": "Fulham FC",
+    "away": "Nottingham Forest FC",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "date": "2024-09-28",
+    "homeId": "351",
+    "awayId": "63",
+    "home": "Nottingham Forest FC",
+    "away": "Fulham FC",
+    "hg": 0,
+    "ag": 1
+   },
+   {
+    "date": "2024-04-02",
+    "homeId": "351",
+    "awayId": "63",
+    "home": "Nottingham Forest FC",
+    "away": "Fulham FC",
+    "hg": 3,
+    "ag": 1
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "151095",
+    "name": "Liam Delap",
+    "team": "Nottingham Forest FC",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "77641",
+    "name": "Dan Ndoye",
+    "team": "Nottingham Forest FC",
+    "pos": "Offence",
+    "apps": 18,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "4091",
+    "name": "Morgan Gibbs-White",
+    "team": "Nottingham Forest FC",
+    "pos": "Midfield",
+    "apps": 17,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "138036",
+    "name": "Rodrigo Muniz",
+    "team": "Fulham FC",
+    "pos": "Offence",
+    "apps": 18,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.422,
+   "draw": 0.35,
+   "awayWin": 0.227,
+   "pick": "H",
+   "confidence": 0.422,
+   "reasoning": "Poisson model: expected goals Nottingham Forest FC 0.95 vs Fulham FC 0.61, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Nottingham Forest FC at home: 3W-2D-3L, 8 scored and 7 conceded in 8 games.",
+    "Fulham FC away: 1W-5D-3L, 7 scored and 11 conceded in 9 games.",
+    "League averages this season: home teams 1.51 goals per game, away teams 1.32.",
+    "Recent league form (newest first): Nottingham Forest FC DLWDD, Fulham FC LLLLD (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Nottingham Forest FC has 8 home games and Fulham FC 9 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "151095",
+    "name": "Liam Delap",
+    "team": "Nottingham Forest FC",
+    "probability": 0.26,
+    "confidence": 0.208,
+    "reasoning": "6 of Nottingham Forest FC's 19 league goals this season (32%), applied to the 0.95 goals the model expects from them here.",
+    "evidence": [
+     "Liam Delap: 6 league goals in 16 appearances this season.",
+     "Nottingham Forest FC have scored 19 league goals in 18 games; the model expects 0.95 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "77641",
+    "name": "Dan Ndoye",
+    "team": "Nottingham Forest FC",
+    "probability": 0.182,
+    "confidence": 0.145,
+    "reasoning": "4 of Nottingham Forest FC's 19 league goals this season (21%), applied to the 0.95 goals the model expects from them here.",
+    "evidence": [
+     "Dan Ndoye: 4 league goals in 18 appearances this season.",
+     "Nottingham Forest FC have scored 19 league goals in 18 games; the model expects 0.95 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "4091",
+    "name": "Morgan Gibbs-White",
+    "team": "Nottingham Forest FC",
+    "probability": 0.182,
+    "confidence": 0.145,
+    "reasoning": "4 of Nottingham Forest FC's 19 league goals this season (21%), applied to the 0.95 goals the model expects from them here.",
+    "evidence": [
+     "Morgan Gibbs-White: 4 league goals in 17 appearances this season.",
+     "Nottingham Forest FC have scored 19 league goals in 18 games; the model expects 0.95 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "0-0",
+    "probability": 0.209
+   },
+   "alternatives": [
+    {
+     "score": "1-0",
+     "probability": 0.199
+    },
+    {
+     "score": "0-1",
+     "probability": 0.128
+    },
+    {
+     "score": "1-1",
+     "probability": 0.122
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "0–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 0.95 (Nottingham Forest FC) and 0.61 (Fulham FC).",
+    "Top scorelines: 0-0 (20.9%), 1-0 (19.9%), 0-1 (12.8%), 1-1 (12.2%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Nottingham Forest FC has 8 home games and Fulham FC 9 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2027-01-01T03:55:33.753Z",
+ "lockedAt": "2027-01-01T03:55:52.321Z",
+ "result": null
+}

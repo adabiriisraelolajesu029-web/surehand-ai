@@ -1,0 +1,356 @@
+{
+ "fixtureId": "560725",
+ "kickoffUtc": "2027-01-02T15:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "560725",
+   "kickoffUtc": "2027-01-02T15:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "57",
+    "name": "Arsenal FC",
+    "short": "ARS"
+   },
+   "away": {
+    "id": "349",
+    "name": "Ipswich Town FC",
+    "short": "IPS"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.5055555555555555,
+   "awayGoals": 1.3166666666666667
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Fulham FC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Crystal Palace FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Manchester United FC",
+     "venue": "H",
+     "gf": 3,
+     "ga": 2,
+     "res": "W"
+    },
+    {
+     "opp": "AFC Bournemouth",
+     "venue": "H",
+     "gf": 4,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Tottenham Hotspur FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Chelsea FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Brentford FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "Brighton & Hove Albion FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Newcastle United FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Leeds United FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 18,
+     "w": 12,
+     "d": 5,
+     "l": 1,
+     "gf": 31,
+     "ga": 16
+    },
+    "home": {
+     "p": 8,
+     "w": 7,
+     "d": 1,
+     "l": 0,
+     "gf": 19,
+     "ga": 7
+    },
+    "away": {
+     "p": 10,
+     "w": 5,
+     "d": 4,
+     "l": 1,
+     "gf": 12,
+     "ga": 9
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 18,
+     "w": 3,
+     "d": 4,
+     "l": 11,
+     "gf": 18,
+     "ga": 39
+    },
+    "home": {
+     "p": 9,
+     "w": 2,
+     "d": 3,
+     "l": 4,
+     "gf": 8,
+     "ga": 16
+    },
+    "away": {
+     "p": 9,
+     "w": 1,
+     "d": 1,
+     "l": 7,
+     "gf": 10,
+     "ga": 23
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2025-04-20",
+    "homeId": "349",
+    "awayId": "57",
+    "home": "Ipswich Town FC",
+    "away": "Arsenal FC",
+    "hg": 0,
+    "ag": 4
+   },
+   {
+    "date": "2024-12-27",
+    "homeId": "57",
+    "awayId": "349",
+    "home": "Arsenal FC",
+    "away": "Ipswich Town FC",
+    "hg": 1,
+    "ag": 0
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "171",
+    "name": "Kai Havertz",
+    "team": "Arsenal FC",
+    "pos": "Offence",
+    "apps": 18,
+    "goals": 7,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "7427",
+    "name": "Martin Ødegaard",
+    "team": "Arsenal FC",
+    "pos": "Midfield",
+    "apps": 18,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "99813",
+    "name": "Bukayo Saka",
+    "team": "Arsenal FC",
+    "pos": "Offence",
+    "apps": 7,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "1684",
+    "name": "Bruno Guimarães",
+    "team": "Arsenal FC",
+    "pos": "Midfield",
+    "apps": 17,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "176628",
+    "name": "Emersonn",
+    "team": "Ipswich Town FC",
+    "pos": "Offence",
+    "apps": 17,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "99120",
+    "name": "Leif Davis",
+    "team": "Ipswich Town FC",
+    "pos": "Defence",
+    "apps": 18,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.833,
+   "draw": 0.111,
+   "awayWin": 0.056,
+   "pick": "H",
+   "confidence": 0.8,
+   "reasoning": "Poisson model: expected goals Arsenal FC 3.00 vs Ipswich Town FC 0.69, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Arsenal FC at home: 7W-1D-0L, 19 scored and 7 conceded in 8 games.",
+    "Ipswich Town FC away: 1W-1D-7L, 10 scored and 23 conceded in 9 games.",
+    "League averages this season: home teams 1.51 goals per game, away teams 1.32.",
+    "Recent league form (newest first): Arsenal FC WDWWD, Ipswich Town FC LDLLL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Arsenal FC has 8 home games and Ipswich Town FC 9 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "171",
+    "name": "Kai Havertz",
+    "team": "Arsenal FC",
+    "probability": 0.492,
+    "confidence": 0.394,
+    "reasoning": "7 of Arsenal FC's 31 league goals this season (23%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Kai Havertz: 7 league goals in 18 appearances this season.",
+     "Arsenal FC have scored 31 league goals in 18 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "7427",
+    "name": "Martin Ødegaard",
+    "team": "Arsenal FC",
+    "probability": 0.384,
+    "confidence": 0.307,
+    "reasoning": "5 of Arsenal FC's 31 league goals this season (16%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Martin Ødegaard: 5 league goals in 18 appearances this season.",
+     "Arsenal FC have scored 31 league goals in 18 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "99813",
+    "name": "Bukayo Saka",
+    "team": "Arsenal FC",
+    "probability": 0.252,
+    "confidence": 0.202,
+    "reasoning": "3 of Arsenal FC's 31 league goals this season (10%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Bukayo Saka: 3 league goals in 7 appearances this season.",
+     "Arsenal FC have scored 31 league goals in 18 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "2-0",
+    "probability": 0.113
+   },
+   "alternatives": [
+    {
+     "score": "3-0",
+     "probability": 0.113
+    },
+    {
+     "score": "4-0",
+     "probability": 0.085
+    },
+    {
+     "score": "2-1",
+     "probability": 0.078
+    }
+   ],
+   "confidence": 0.282,
+   "reasoning": "2–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 3.00 (Arsenal FC) and 0.69 (Ipswich Town FC).",
+    "Top scorelines: 2-0 (11.3%), 3-0 (11.3%), 4-0 (8.5%), 2-1 (7.8%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Arsenal FC has 8 home games and Ipswich Town FC 9 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2027-01-01T03:54:37.940Z",
+ "lockedAt": "2027-01-01T03:54:56.508Z",
+ "result": null
+}

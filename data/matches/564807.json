@@ -1,0 +1,403 @@
+{
+ "fixtureId": "564807",
+ "kickoffUtc": "2027-01-02T13:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "564807",
+   "kickoffUtc": "2027-01-02T13:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PD",
+    "name": "Primera Division",
+    "country": "Spain"
+   },
+   "home": {
+    "id": "87",
+    "name": "Rayo Vallecano de Madrid",
+    "short": "RAY"
+   },
+   "away": {
+    "id": "78",
+    "name": "Club Atlético de Madrid",
+    "short": "ATL"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.622093023255814,
+   "awayGoals": 1.4244186046511629
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Málaga CF",
+     "venue": "H",
+     "gf": 3,
+     "ga": 2,
+     "res": "W"
+    },
+    {
+     "opp": "Villarreal CF",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Athletic Club",
+     "venue": "H",
+     "gf": 0,
+     "ga": 5,
+     "res": "L"
+    },
+    {
+     "opp": "Levante UD",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Real Betis Balompié",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "RC Celta de Vigo",
+     "venue": "A",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Valencia CF",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "Real Betis Balompié",
+     "venue": "H",
+     "gf": 5,
+     "ga": 6,
+     "res": "L"
+    },
+    {
+     "opp": "FC Barcelona",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Elche CF",
+     "venue": "A",
+     "gf": 3,
+     "ga": 2,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 17,
+     "w": 6,
+     "d": 3,
+     "l": 8,
+     "gf": 21,
+     "ga": 32
+    },
+    "home": {
+     "p": 9,
+     "w": 5,
+     "d": 1,
+     "l": 3,
+     "gf": 14,
+     "ga": 16
+    },
+    "away": {
+     "p": 8,
+     "w": 1,
+     "d": 2,
+     "l": 5,
+     "gf": 7,
+     "ga": 16
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 18,
+     "w": 12,
+     "d": 2,
+     "l": 4,
+     "gf": 39,
+     "ga": 22
+    },
+    "home": {
+     "p": 8,
+     "w": 4,
+     "d": 2,
+     "l": 2,
+     "gf": 19,
+     "ga": 13
+    },
+    "away": {
+     "p": 10,
+     "w": 8,
+     "d": 0,
+     "l": 2,
+     "gf": 20,
+     "ga": 9
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-02-15",
+    "homeId": "87",
+    "awayId": "78",
+    "home": "Rayo Vallecano de Madrid",
+    "away": "Club Atlético de Madrid",
+    "hg": 3,
+    "ag": 0
+   },
+   {
+    "date": "2025-09-24",
+    "homeId": "78",
+    "awayId": "87",
+    "home": "Club Atlético de Madrid",
+    "away": "Rayo Vallecano de Madrid",
+    "hg": 3,
+    "ag": 2
+   },
+   {
+    "date": "2025-04-24",
+    "homeId": "78",
+    "awayId": "87",
+    "home": "Club Atlético de Madrid",
+    "away": "Rayo Vallecano de Madrid",
+    "hg": 3,
+    "ag": 0
+   },
+   {
+    "date": "2024-09-22",
+    "homeId": "87",
+    "awayId": "78",
+    "home": "Rayo Vallecano de Madrid",
+    "away": "Club Atlético de Madrid",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "date": "2024-01-31",
+    "homeId": "78",
+    "awayId": "87",
+    "home": "Club Atlético de Madrid",
+    "away": "Rayo Vallecano de Madrid",
+    "hg": 2,
+    "ag": 1
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "115175",
+    "name": "Sergio Camello",
+    "team": "Rayo Vallecano de Madrid",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 7,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "133276",
+    "name": "Jorge de Frutos",
+    "team": "Rayo Vallecano de Madrid",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "32312",
+    "name": "Álvaro García",
+    "team": "Rayo Vallecano de Madrid",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "16739",
+    "name": "Alejandro Grimaldo",
+    "team": "Club Atlético de Madrid",
+    "pos": "Defence",
+    "apps": 18,
+    "goals": 8,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "213278",
+    "name": "Álex Baena",
+    "team": "Club Atlético de Madrid",
+    "pos": "Midfield",
+    "apps": 16,
+    "goals": 7,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "171964",
+    "name": "Giuliano Simeone",
+    "team": "Club Atlético de Madrid",
+    "pos": "Offence",
+    "apps": 18,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "8924",
+    "name": "Jonathan David",
+    "team": "Club Atlético de Madrid",
+    "pos": "Offence",
+    "apps": 15,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "213217",
+    "name": "Kang-in Lee",
+    "team": "Club Atlético de Madrid",
+    "pos": "Midfield",
+    "apps": 18,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.119,
+   "draw": 0.165,
+   "awayWin": 0.716,
+   "pick": "A",
+   "confidence": 0.716,
+   "reasoning": "Poisson model: expected goals Rayo Vallecano de Madrid 0.93 vs Club Atlético de Madrid 2.50, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Rayo Vallecano de Madrid at home: 5W-1D-3L, 14 scored and 16 conceded in 9 games.",
+    "Club Atlético de Madrid away: 8W-0D-2L, 20 scored and 9 conceded in 10 games.",
+    "League averages this season: home teams 1.62 goals per game, away teams 1.42.",
+    "Recent league form (newest first): Rayo Vallecano de Madrid WLLWW, Club Atlético de Madrid WDLLW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Rayo Vallecano de Madrid has 9 home games and Club Atlético de Madrid 10 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "16739",
+    "name": "Alejandro Grimaldo",
+    "team": "Club Atlético de Madrid",
+    "probability": 0.401,
+    "confidence": 0.321,
+    "reasoning": "8 of Club Atlético de Madrid's 39 league goals this season (21%), applied to the 2.50 goals the model expects from them here.",
+    "evidence": [
+     "Alejandro Grimaldo: 8 league goals in 18 appearances this season.",
+     "Club Atlético de Madrid have scored 39 league goals in 18 games; the model expects 2.50 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "213278",
+    "name": "Álex Baena",
+    "team": "Club Atlético de Madrid",
+    "probability": 0.361,
+    "confidence": 0.289,
+    "reasoning": "7 of Club Atlético de Madrid's 39 league goals this season (18%), applied to the 2.50 goals the model expects from them here.",
+    "evidence": [
+     "Álex Baena: 7 league goals in 16 appearances this season.",
+     "Club Atlético de Madrid have scored 39 league goals in 18 games; the model expects 2.50 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "171964",
+    "name": "Giuliano Simeone",
+    "team": "Club Atlético de Madrid",
+    "probability": 0.274,
+    "confidence": 0.219,
+    "reasoning": "5 of Club Atlético de Madrid's 39 league goals this season (13%), applied to the 2.50 goals the model expects from them here.",
+    "evidence": [
+     "Giuliano Simeone: 5 league goals in 18 appearances this season.",
+     "Club Atlético de Madrid have scored 39 league goals in 18 games; the model expects 2.50 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "0-2",
+    "probability": 0.102
+   },
+   "alternatives": [
+    {
+     "score": "1-2",
+     "probability": 0.094
+    },
+    {
+     "score": "0-3",
+     "probability": 0.085
+    },
+    {
+     "score": "0-1",
+     "probability": 0.081
+    }
+   ],
+   "confidence": 0.254,
+   "reasoning": "0–2 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 0.93 (Rayo Vallecano de Madrid) and 2.50 (Club Atlético de Madrid).",
+    "Top scorelines: 0-2 (10.2%), 1-2 (9.4%), 0-3 (8.5%), 0-1 (8.1%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Rayo Vallecano de Madrid has 9 home games and Club Atlético de Madrid 10 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2027-01-01T03:53:32.670Z",
+ "lockedAt": "2027-01-01T03:54:01.357Z",
+ "result": null
+}
