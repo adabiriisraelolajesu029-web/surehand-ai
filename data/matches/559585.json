@@ -1,0 +1,404 @@
+{
+ "fixtureId": "559585",
+ "kickoffUtc": "2027-01-03T19:45:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "559585",
+   "kickoffUtc": "2027-01-03T19:45:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "FL1",
+    "name": "Ligue 1",
+    "country": "France"
+   },
+   "home": {
+    "id": "546",
+    "name": "Racing Club de Lens",
+    "short": "RCL"
+   },
+   "away": {
+    "id": "524",
+    "name": "Paris Saint-Germain FC",
+    "short": "PSG"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.5873015873015872,
+   "awayGoals": 1.3333333333333333
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "OGC Nice",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Le Havre AC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "Angers SCO",
+     "venue": "A",
+     "gf": 5,
+     "ga": 2,
+     "res": "W"
+    },
+    {
+     "opp": "Toulouse FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Olympique de Marseille",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Paris FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Toulouse FC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "FC Lorient",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "OGC Nice",
+     "venue": "A",
+     "gf": 3,
+     "ga": 2,
+     "res": "W"
+    },
+    {
+     "opp": "ES Troyes AC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 14,
+     "w": 6,
+     "d": 2,
+     "l": 6,
+     "gf": 25,
+     "ga": 20
+    },
+    "home": {
+     "p": 7,
+     "w": 3,
+     "d": 1,
+     "l": 3,
+     "gf": 11,
+     "ga": 9
+    },
+    "away": {
+     "p": 7,
+     "w": 3,
+     "d": 1,
+     "l": 3,
+     "gf": 14,
+     "ga": 11
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 14,
+     "w": 11,
+     "d": 2,
+     "l": 1,
+     "gf": 31,
+     "ga": 12
+    },
+    "home": {
+     "p": 6,
+     "w": 5,
+     "d": 0,
+     "l": 1,
+     "gf": 11,
+     "ga": 3
+    },
+    "away": {
+     "p": 8,
+     "w": 6,
+     "d": 2,
+     "l": 0,
+     "gf": 20,
+     "ga": 9
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-05-13",
+    "homeId": "546",
+    "awayId": "524",
+    "home": "Racing Club de Lens",
+    "away": "Paris Saint-Germain FC",
+    "hg": 0,
+    "ag": 2
+   },
+   {
+    "date": "2025-09-14",
+    "homeId": "524",
+    "awayId": "546",
+    "home": "Paris Saint-Germain FC",
+    "away": "Racing Club de Lens",
+    "hg": 2,
+    "ag": 0
+   },
+   {
+    "date": "2025-01-18",
+    "homeId": "546",
+    "awayId": "524",
+    "home": "Racing Club de Lens",
+    "away": "Paris Saint-Germain FC",
+    "hg": 1,
+    "ag": 2
+   },
+   {
+    "date": "2024-11-02",
+    "homeId": "524",
+    "awayId": "546",
+    "home": "Paris Saint-Germain FC",
+    "away": "Racing Club de Lens",
+    "hg": 1,
+    "ag": 0
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "151264",
+    "name": "Abdallah Sima",
+    "team": "Racing Club de Lens",
+    "pos": "Offence",
+    "apps": 9,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "3370",
+    "name": "Florian Thauvin",
+    "team": "Racing Club de Lens",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "183643",
+    "name": "Franjo Ivanovic",
+    "team": "Racing Club de Lens",
+    "pos": "Offence",
+    "apps": 12,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "8717",
+    "name": "Matthieu Udol",
+    "team": "Racing Club de Lens",
+    "pos": "Defence",
+    "apps": 13,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "33154",
+    "name": "Ferrán Torres",
+    "team": "Paris Saint-Germain FC",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "246066",
+    "name": "Senny Mayulu",
+    "team": "Paris Saint-Germain FC",
+    "pos": "Midfield",
+    "apps": 9,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "3225",
+    "name": "Marquinhos",
+    "team": "Paris Saint-Germain FC",
+    "pos": "Defence",
+    "apps": 10,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "53",
+    "name": "Achraf Hakimi",
+    "team": "Paris Saint-Germain FC",
+    "pos": "Defence",
+    "apps": 12,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "178722",
+    "name": "Vitinha",
+    "team": "Paris Saint-Germain FC",
+    "pos": "Midfield",
+    "apps": 14,
+    "goals": 2,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.18,
+   "draw": 0.193,
+   "awayWin": 0.627,
+   "pick": "A",
+   "confidence": 0.627,
+   "reasoning": "Poisson model: expected goals Racing Club de Lens 1.14 vs Paris Saint-Germain FC 2.27, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Racing Club de Lens at home: 3W-1D-3L, 11 scored and 9 conceded in 7 games.",
+    "Paris Saint-Germain FC away: 6W-2D-0L, 20 scored and 9 conceded in 8 games.",
+    "League averages this season: home teams 1.59 goals per game, away teams 1.33.",
+    "Recent league form (newest first): Racing Club de Lens WLWDL, Paris Saint-Germain FC WWWWW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Racing Club de Lens has 7 home games and Paris Saint-Germain FC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "33154",
+    "name": "Ferrán Torres",
+    "team": "Paris Saint-Germain FC",
+    "probability": 0.355,
+    "confidence": 0.284,
+    "reasoning": "6 of Paris Saint-Germain FC's 31 league goals this season (19%), applied to the 2.27 goals the model expects from them here.",
+    "evidence": [
+     "Ferrán Torres: 6 league goals in 14 appearances this season.",
+     "Paris Saint-Germain FC have scored 31 league goals in 14 games; the model expects 2.27 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "246066",
+    "name": "Senny Mayulu",
+    "team": "Paris Saint-Germain FC",
+    "probability": 0.254,
+    "confidence": 0.203,
+    "reasoning": "4 of Paris Saint-Germain FC's 31 league goals this season (13%), applied to the 2.27 goals the model expects from them here.",
+    "evidence": [
+     "Senny Mayulu: 4 league goals in 9 appearances this season.",
+     "Paris Saint-Germain FC have scored 31 league goals in 14 games; the model expects 2.27 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "151264",
+    "name": "Abdallah Sima",
+    "team": "Racing Club de Lens",
+    "probability": 0.239,
+    "confidence": 0.191,
+    "reasoning": "6 of Racing Club de Lens's 25 league goals this season (24%), applied to the 1.14 goals the model expects from them here.",
+    "evidence": [
+     "Abdallah Sima: 6 league goals in 9 appearances this season.",
+     "Racing Club de Lens have scored 25 league goals in 14 games; the model expects 1.14 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "1-2",
+    "probability": 0.097
+   },
+   "alternatives": [
+    {
+     "score": "1-1",
+     "probability": 0.086
+    },
+    {
+     "score": "0-2",
+     "probability": 0.085
+    },
+    {
+     "score": "0-1",
+     "probability": 0.075
+    }
+   ],
+   "confidence": 0.243,
+   "reasoning": "1–2 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 1.14 (Racing Club de Lens) and 2.27 (Paris Saint-Germain FC).",
+    "Top scorelines: 1-2 (9.7%), 1-1 (8.6%), 0-2 (8.5%), 0-1 (7.5%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Racing Club de Lens has 7 home games and Paris Saint-Germain FC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2027-01-02T11:58:25.145Z",
+ "lockedAt": "2027-01-02T11:58:43.739Z",
+ "result": null
+}

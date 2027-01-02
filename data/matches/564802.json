@@ -1,0 +1,280 @@
+{
+ "fixtureId": "564802",
+ "kickoffUtc": "2027-01-03T17:30:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "564802",
+   "kickoffUtc": "2027-01-03T17:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PD",
+    "name": "Primera Division",
+    "country": "Spain"
+   },
+   "home": {
+    "id": "84",
+    "name": "Málaga CF",
+    "short": "MAL"
+   },
+   "away": {
+    "id": "285",
+    "name": "Elche CF",
+    "short": "ELC"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.622093023255814,
+   "awayGoals": 1.4244186046511629
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Rayo Vallecano de Madrid",
+     "venue": "A",
+     "gf": 2,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "FC Barcelona",
+     "venue": "H",
+     "gf": 0,
+     "ga": 6,
+     "res": "L"
+    },
+    {
+     "opp": "Sevilla FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 6,
+     "res": "L"
+    },
+    {
+     "opp": "Athletic Club",
+     "venue": "H",
+     "gf": 3,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "CA Osasuna",
+     "venue": "A",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Deportivo Alavés",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Sevilla FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "CA Osasuna",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Club Atlético de Madrid",
+     "venue": "H",
+     "gf": 2,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Levante UD",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 17,
+     "w": 0,
+     "d": 5,
+     "l": 12,
+     "gf": 15,
+     "ga": 43
+    },
+    "home": {
+     "p": 8,
+     "w": 0,
+     "d": 3,
+     "l": 5,
+     "gf": 9,
+     "ga": 22
+    },
+    "away": {
+     "p": 9,
+     "w": 0,
+     "d": 2,
+     "l": 7,
+     "gf": 6,
+     "ga": 21
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 17,
+     "w": 2,
+     "d": 6,
+     "l": 9,
+     "gf": 17,
+     "ga": 28
+    },
+    "home": {
+     "p": 8,
+     "w": 0,
+     "d": 2,
+     "l": 6,
+     "gf": 6,
+     "ga": 17
+    },
+    "away": {
+     "p": 9,
+     "w": 2,
+     "d": 4,
+     "l": 3,
+     "gf": 11,
+     "ga": 11
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": []
+ },
+ "players": {
+  "home": [
+   {
+    "id": "221308",
+    "name": "Adrián",
+    "team": "Málaga CF",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 9,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "214497",
+    "name": "Fer Niño",
+    "team": "Elche CF",
+    "pos": "Offence",
+    "apps": 17,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.154,
+   "draw": 0.201,
+   "awayWin": 0.645,
+   "pick": "A",
+   "confidence": 0.645,
+   "reasoning": "Poisson model: expected goals Málaga CF 0.91 vs Elche CF 2.09, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Málaga CF at home: 0W-3D-5L, 9 scored and 22 conceded in 8 games.",
+    "Elche CF away: 2W-4D-3L, 11 scored and 11 conceded in 9 games.",
+    "League averages this season: home teams 1.62 goals per game, away teams 1.42.",
+    "Recent league form (newest first): Málaga CF LLLLL, Elche CF LDLLD (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Málaga CF has 8 home games and Elche CF 9 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "214497",
+    "name": "Fer Niño",
+    "team": "Elche CF",
+    "probability": 0.521,
+    "confidence": 0.4,
+    "reasoning": "6 of Elche CF's 17 league goals this season (35%), applied to the 2.09 goals the model expects from them here.",
+    "evidence": [
+     "Fer Niño: 6 league goals in 17 appearances this season.",
+     "Elche CF have scored 17 league goals in 17 games; the model expects 2.09 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "221308",
+    "name": "Adrián",
+    "team": "Málaga CF",
+    "probability": 0.365,
+    "confidence": 0.292,
+    "reasoning": "9 of Málaga CF's 15 league goals this season (50%), applied to the 0.91 goals the model expects from them here.",
+    "evidence": [
+     "Adrián: 9 league goals in 13 appearances this season.",
+     "Málaga CF have scored 15 league goals in 17 games; the model expects 0.91 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "0-2",
+    "probability": 0.109
+   },
+   "alternatives": [
+    {
+     "score": "0-1",
+     "probability": 0.104
+    },
+    {
+     "score": "1-2",
+     "probability": 0.099
+    },
+    {
+     "score": "1-1",
+     "probability": 0.095
+    }
+   ],
+   "confidence": 0.272,
+   "reasoning": "0–2 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 0.91 (Málaga CF) and 2.09 (Elche CF).",
+    "Top scorelines: 0-2 (10.9%), 0-1 (10.4%), 1-2 (9.9%), 1-1 (9.5%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Málaga CF has 8 home games and Elche CF 9 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2027-01-02T11:57:38.220Z",
+ "lockedAt": "2027-01-02T11:58:10.154Z",
+ "result": null
+}

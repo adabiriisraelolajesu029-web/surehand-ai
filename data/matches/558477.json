@@ -1,0 +1,383 @@
+{
+ "fixtureId": "558477",
+ "kickoffUtc": "2027-01-03T19:45:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "558477",
+   "kickoffUtc": "2027-01-03T19:45:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "SA",
+    "name": "Serie A",
+    "country": "Italy"
+   },
+   "home": {
+    "id": "103",
+    "name": "Bologna FC 1909",
+    "short": "BOL"
+   },
+   "away": {
+    "id": "109",
+    "name": "Juventus FC",
+    "short": "JUV"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.6625,
+   "awayGoals": 1.45
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "ACF Fiorentina",
+     "venue": "A",
+     "gf": 3,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Como 1907",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "AS Roma",
+     "venue": "H",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Venezia FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "Udinese Calcio",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    }
+   ],
+   "away": [
+    {
+     "opp": "AS Roma",
+     "venue": "A",
+     "gf": 3,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "AC Monza",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Udinese Calcio",
+     "venue": "H",
+     "gf": 4,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Como 1907",
+     "venue": "A",
+     "gf": 0,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Venezia FC",
+     "venue": "H",
+     "gf": 4,
+     "ga": 0,
+     "res": "W"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 16,
+     "w": 7,
+     "d": 4,
+     "l": 5,
+     "gf": 22,
+     "ga": 18
+    },
+    "home": {
+     "p": 7,
+     "w": 2,
+     "d": 3,
+     "l": 2,
+     "gf": 8,
+     "ga": 9
+    },
+    "away": {
+     "p": 9,
+     "w": 5,
+     "d": 1,
+     "l": 3,
+     "gf": 14,
+     "ga": 9
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 16,
+     "w": 8,
+     "d": 3,
+     "l": 5,
+     "gf": 27,
+     "ga": 17
+    },
+    "home": {
+     "p": 8,
+     "w": 5,
+     "d": 1,
+     "l": 2,
+     "gf": 16,
+     "ga": 6
+    },
+    "away": {
+     "p": 8,
+     "w": 3,
+     "d": 2,
+     "l": 3,
+     "gf": 11,
+     "ga": 11
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-04-19",
+    "homeId": "109",
+    "awayId": "103",
+    "home": "Juventus FC",
+    "away": "Bologna FC 1909",
+    "hg": 2,
+    "ag": 0
+   },
+   {
+    "date": "2025-12-14",
+    "homeId": "103",
+    "awayId": "109",
+    "home": "Bologna FC 1909",
+    "away": "Juventus FC",
+    "hg": 0,
+    "ag": 1
+   },
+   {
+    "date": "2025-05-04",
+    "homeId": "103",
+    "awayId": "109",
+    "home": "Bologna FC 1909",
+    "away": "Juventus FC",
+    "hg": 1,
+    "ag": 1
+   },
+   {
+    "date": "2024-12-07",
+    "homeId": "109",
+    "awayId": "103",
+    "home": "Juventus FC",
+    "away": "Bologna FC 1909",
+    "hg": 2,
+    "ag": 2
+   },
+   {
+    "date": "2024-05-20",
+    "homeId": "103",
+    "awayId": "109",
+    "home": "Bologna FC 1909",
+    "away": "Juventus FC",
+    "hg": 3,
+    "ag": 3
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "2040",
+    "name": "Federico Bernardeschi",
+    "team": "Bologna FC 1909",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "99013",
+    "name": "Tommaso Pobega",
+    "team": "Bologna FC 1909",
+    "pos": "Midfield",
+    "apps": 15,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "217678",
+    "name": "Samuel Mbangula",
+    "team": "Bologna FC 1909",
+    "pos": "Offence",
+    "apps": 13,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "133547",
+    "name": "Nick Woltemade",
+    "team": "Juventus FC",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "1106",
+    "name": "Bremer",
+    "team": "Juventus FC",
+    "pos": "Defence",
+    "apps": 16,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "8708",
+    "name": "Randal Kolo Muani",
+    "team": "Juventus FC",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.302,
+   "draw": 0.291,
+   "awayWin": 0.407,
+   "pick": "A",
+   "confidence": 0.407,
+   "reasoning": "Poisson model: expected goals Bologna FC 1909 0.98 vs Juventus FC 1.19, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Bologna FC 1909 at home: 2W-3D-2L, 8 scored and 9 conceded in 7 games.",
+    "Juventus FC away: 3W-2D-3L, 11 scored and 11 conceded in 8 games.",
+    "League averages this season: home teams 1.66 goals per game, away teams 1.45.",
+    "Recent league form (newest first): Bologna FC 1909 WLWDD, Juventus FC WLWLW (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Bologna FC 1909 has 7 home games and Juventus FC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "133547",
+    "name": "Nick Woltemade",
+    "team": "Juventus FC",
+    "probability": 0.198,
+    "confidence": 0.158,
+    "reasoning": "5 of Juventus FC's 27 league goals this season (19%), applied to the 1.19 goals the model expects from them here.",
+    "evidence": [
+     "Nick Woltemade: 5 league goals in 14 appearances this season.",
+     "Juventus FC have scored 27 league goals in 16 games; the model expects 1.19 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "2040",
+    "name": "Federico Bernardeschi",
+    "team": "Bologna FC 1909",
+    "probability": 0.125,
+    "confidence": 0.1,
+    "reasoning": "3 of Bologna FC 1909's 22 league goals this season (14%), applied to the 0.98 goals the model expects from them here.",
+    "evidence": [
+     "Federico Bernardeschi: 3 league goals in 16 appearances this season.",
+     "Bologna FC 1909 have scored 22 league goals in 16 games; the model expects 0.98 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "99013",
+    "name": "Tommaso Pobega",
+    "team": "Bologna FC 1909",
+    "probability": 0.125,
+    "confidence": 0.1,
+    "reasoning": "3 of Bologna FC 1909's 22 league goals this season (14%), applied to the 0.98 goals the model expects from them here.",
+    "evidence": [
+     "Tommaso Pobega: 3 league goals in 15 appearances this season.",
+     "Bologna FC 1909 have scored 22 league goals in 16 games; the model expects 0.98 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "0-1",
+    "probability": 0.135
+   },
+   "alternatives": [
+    {
+     "score": "1-1",
+     "probability": 0.133
+    },
+    {
+     "score": "0-0",
+     "probability": 0.114
+    },
+    {
+     "score": "1-0",
+     "probability": 0.112
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "0–1 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 0.98 (Bologna FC 1909) and 1.19 (Juventus FC).",
+    "Top scorelines: 0-1 (13.5%), 1-1 (13.3%), 0-0 (11.4%), 1-0 (11.2%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Bologna FC 1909 has 7 home games and Juventus FC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2027-01-02T11:58:43.740Z",
+ "lockedAt": "2027-01-02T11:59:02.563Z",
+ "result": null
+}

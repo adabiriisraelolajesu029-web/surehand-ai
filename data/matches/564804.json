@@ -1,0 +1,317 @@
+{
+ "fixtureId": "564804",
+ "kickoffUtc": "2027-01-03T20:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "564804",
+   "kickoffUtc": "2027-01-03T20:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PD",
+    "name": "Primera Division",
+    "country": "Spain"
+   },
+   "home": {
+    "id": "558",
+    "name": "RC Celta de Vigo",
+    "short": "CEL"
+   },
+   "away": {
+    "id": "560",
+    "name": "RC Deportivo La Coruña",
+    "short": "DEP"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.622093023255814,
+   "awayGoals": 1.4244186046511629
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Club Atlético de Madrid",
+     "venue": "H",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "RCD Espanyol de Barcelona",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "FC Barcelona",
+     "venue": "A",
+     "gf": 1,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "Villarreal CF",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Real Madrid CF",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Real Madrid CF",
+     "venue": "H",
+     "gf": 0,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Athletic Club",
+     "venue": "H",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Real Racing Club de Santander",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "FC Barcelona",
+     "venue": "H",
+     "gf": 1,
+     "ga": 5,
+     "res": "L"
+    },
+    {
+     "opp": "Deportivo Alavés",
+     "venue": "A",
+     "gf": 1,
+     "ga": 3,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 17,
+     "w": 2,
+     "d": 8,
+     "l": 7,
+     "gf": 14,
+     "ga": 21
+    },
+    "home": {
+     "p": 9,
+     "w": 2,
+     "d": 3,
+     "l": 4,
+     "gf": 10,
+     "ga": 10
+    },
+    "away": {
+     "p": 8,
+     "w": 0,
+     "d": 5,
+     "l": 3,
+     "gf": 4,
+     "ga": 11
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 17,
+     "w": 4,
+     "d": 7,
+     "l": 6,
+     "gf": 20,
+     "ga": 27
+    },
+    "home": {
+     "p": 9,
+     "w": 2,
+     "d": 4,
+     "l": 3,
+     "gf": 10,
+     "ga": 15
+    },
+    "away": {
+     "p": 8,
+     "w": 2,
+     "d": 3,
+     "l": 3,
+     "gf": 10,
+     "ga": 12
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": []
+ },
+ "players": {
+  "home": [
+   {
+    "id": "83406",
+    "name": "Ferran Jutglà",
+    "team": "RC Celta de Vigo",
+    "pos": "Offence",
+    "apps": 17,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "188859",
+    "name": "Pablo Duran",
+    "team": "RC Celta de Vigo",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "7801",
+    "name": "Pierre-Emerick Aubameyang",
+    "team": "RC Deportivo La Coruña",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 7,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "288836",
+    "name": "Nsongo Tonfack",
+    "team": "RC Deportivo La Coruña",
+    "pos": "Offence",
+    "apps": 17,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.358,
+   "draw": 0.313,
+   "awayWin": 0.329,
+   "pick": "H",
+   "confidence": 0.358,
+   "reasoning": "Poisson model: expected goals RC Celta de Vigo 1.00 vs RC Deportivo La Coruña 0.95, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "RC Celta de Vigo at home: 2W-3D-4L, 10 scored and 10 conceded in 9 games.",
+    "RC Deportivo La Coruña away: 2W-3D-3L, 10 scored and 12 conceded in 8 games.",
+    "League averages this season: home teams 1.62 goals per game, away teams 1.42.",
+    "Recent league form (newest first): RC Celta de Vigo LDLLL, RC Deportivo La Coruña LDWLL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: RC Celta de Vigo has 9 home games and RC Deportivo La Coruña 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "7801",
+    "name": "Pierre-Emerick Aubameyang",
+    "team": "RC Deportivo La Coruña",
+    "probability": 0.282,
+    "confidence": 0.226,
+    "reasoning": "7 of RC Deportivo La Coruña's 20 league goals this season (35%), applied to the 0.95 goals the model expects from them here.",
+    "evidence": [
+     "Pierre-Emerick Aubameyang: 7 league goals in 14 appearances this season.",
+     "RC Deportivo La Coruña have scored 20 league goals in 17 games; the model expects 0.95 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "83406",
+    "name": "Ferran Jutglà",
+    "team": "RC Celta de Vigo",
+    "probability": 0.193,
+    "confidence": 0.155,
+    "reasoning": "3 of RC Celta de Vigo's 14 league goals this season (21%), applied to the 1.00 goals the model expects from them here.",
+    "evidence": [
+     "Ferran Jutglà: 3 league goals in 17 appearances this season.",
+     "RC Celta de Vigo have scored 14 league goals in 17 games; the model expects 1.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "188859",
+    "name": "Pablo Duran",
+    "team": "RC Celta de Vigo",
+    "probability": 0.193,
+    "confidence": 0.155,
+    "reasoning": "3 of RC Celta de Vigo's 14 league goals this season (21%), applied to the 1.00 goals the model expects from them here.",
+    "evidence": [
+     "Pablo Duran: 3 league goals in 16 appearances this season.",
+     "RC Celta de Vigo have scored 14 league goals in 17 games; the model expects 1.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "1-0",
+    "probability": 0.143
+   },
+   "alternatives": [
+    {
+     "score": "0-0",
+     "probability": 0.142
+    },
+    {
+     "score": "1-1",
+     "probability": 0.135
+    },
+    {
+     "score": "0-1",
+     "probability": 0.135
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "1–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 1.00 (RC Celta de Vigo) and 0.95 (RC Deportivo La Coruña).",
+    "Top scorelines: 1-0 (14.3%), 0-0 (14.2%), 1-1 (13.5%), 0-1 (13.5%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: RC Celta de Vigo has 9 home games and RC Deportivo La Coruña 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2027-01-02T11:59:02.563Z",
+ "lockedAt": "2027-01-02T11:59:20.865Z",
+ "result": null
+}
