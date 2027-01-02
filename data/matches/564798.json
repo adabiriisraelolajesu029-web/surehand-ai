@@ -1,0 +1,403 @@
+{
+ "fixtureId": "564798",
+ "kickoffUtc": "2027-01-03T15:15:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "564798",
+   "kickoffUtc": "2027-01-03T15:15:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PD",
+    "name": "Primera Division",
+    "country": "Spain"
+   },
+   "home": {
+    "id": "86",
+    "name": "Real Madrid CF",
+    "short": "RMA"
+   },
+   "away": {
+    "id": "82",
+    "name": "Getafe CF",
+    "short": "GET"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.622093023255814,
+   "awayGoals": 1.4244186046511629
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "RC Deportivo La Coruña",
+     "venue": "A",
+     "gf": 3,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "CA Osasuna",
+     "venue": "H",
+     "gf": 5,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Athletic Club",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Real Sociedad de Fútbol",
+     "venue": "A",
+     "gf": 4,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Deportivo Alavés",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Levante UD",
+     "venue": "H",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Real Sociedad de Fútbol",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Valencia CF",
+     "venue": "H",
+     "gf": 0,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "RCD Espanyol de Barcelona",
+     "venue": "A",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "Club Atlético de Madrid",
+     "venue": "H",
+     "gf": 0,
+     "ga": 3,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 18,
+     "w": 14,
+     "d": 1,
+     "l": 3,
+     "gf": 47,
+     "ga": 14
+    },
+    "home": {
+     "p": 8,
+     "w": 7,
+     "d": 0,
+     "l": 1,
+     "gf": 25,
+     "ga": 6
+    },
+    "away": {
+     "p": 10,
+     "w": 7,
+     "d": 1,
+     "l": 2,
+     "gf": 22,
+     "ga": 8
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 17,
+     "w": 4,
+     "d": 4,
+     "l": 9,
+     "gf": 9,
+     "ga": 26
+    },
+    "home": {
+     "p": 9,
+     "w": 4,
+     "d": 3,
+     "l": 2,
+     "gf": 9,
+     "ga": 10
+    },
+    "away": {
+     "p": 8,
+     "w": 0,
+     "d": 1,
+     "l": 7,
+     "gf": 0,
+     "ga": 16
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-03-02",
+    "homeId": "86",
+    "awayId": "82",
+    "home": "Real Madrid CF",
+    "away": "Getafe CF",
+    "hg": 0,
+    "ag": 1
+   },
+   {
+    "date": "2025-10-19",
+    "homeId": "82",
+    "awayId": "86",
+    "home": "Getafe CF",
+    "away": "Real Madrid CF",
+    "hg": 0,
+    "ag": 1
+   },
+   {
+    "date": "2025-04-23",
+    "homeId": "82",
+    "awayId": "86",
+    "home": "Getafe CF",
+    "away": "Real Madrid CF",
+    "hg": 0,
+    "ag": 1
+   },
+   {
+    "date": "2024-12-01",
+    "homeId": "86",
+    "awayId": "82",
+    "home": "Real Madrid CF",
+    "away": "Getafe CF",
+    "hg": 2,
+    "ag": 0
+   },
+   {
+    "date": "2024-02-01",
+    "homeId": "82",
+    "awayId": "86",
+    "home": "Getafe CF",
+    "away": "Real Madrid CF",
+    "hg": 0,
+    "ag": 2
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "3374",
+    "name": "Kylian Mbappé",
+    "team": "Real Madrid CF",
+    "pos": "Offence",
+    "apps": 18,
+    "goals": 17,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "125010",
+    "name": "Jude Bellingham",
+    "team": "Real Madrid CF",
+    "pos": "Midfield",
+    "apps": 17,
+    "goals": 6,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "169162",
+    "name": "Arda Guler",
+    "team": "Real Madrid CF",
+    "pos": "Midfield",
+    "apps": 18,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "247061",
+    "name": "Carlos Espí",
+    "team": "Real Madrid CF",
+    "pos": "Offence",
+    "apps": 18,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "1556",
+    "name": "Vinicius Junior",
+    "team": "Real Madrid CF",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "277484",
+    "name": "Yan Diomandé",
+    "team": "Real Madrid CF",
+    "pos": "Offence",
+    "apps": 18,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "33132",
+    "name": "Enes Ünal",
+    "team": "Getafe CF",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "152458",
+    "name": "Martin Satriano",
+    "team": "Getafe CF",
+    "pos": "Offence",
+    "apps": 17,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.91,
+   "draw": 0.074,
+   "awayWin": 0.016,
+   "pick": "H",
+   "confidence": 0.8,
+   "reasoning": "Poisson model: expected goals Real Madrid CF 3.00 vs Getafe CF 0.25, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Real Madrid CF at home: 7W-0D-1L, 25 scored and 6 conceded in 8 games.",
+    "Getafe CF away: 0W-1D-7L, 0 scored and 16 conceded in 8 games.",
+    "League averages this season: home teams 1.62 goals per game, away teams 1.42.",
+    "Recent league form (newest first): Real Madrid CF WWDWL, Getafe CF WLLDL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Real Madrid CF has 8 home games and Getafe CF 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "3374",
+    "name": "Kylian Mbappé",
+    "team": "Real Madrid CF",
+    "probability": 0.662,
+    "confidence": 0.4,
+    "reasoning": "17 of Real Madrid CF's 47 league goals this season (36%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Kylian Mbappé: 17 league goals in 18 appearances this season.",
+     "Real Madrid CF have scored 47 league goals in 18 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "125010",
+    "name": "Jude Bellingham",
+    "team": "Real Madrid CF",
+    "probability": 0.318,
+    "confidence": 0.255,
+    "reasoning": "6 of Real Madrid CF's 47 league goals this season (13%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Jude Bellingham: 6 league goals in 17 appearances this season.",
+     "Real Madrid CF have scored 47 league goals in 18 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "169162",
+    "name": "Arda Guler",
+    "team": "Real Madrid CF",
+    "probability": 0.273,
+    "confidence": 0.219,
+    "reasoning": "5 of Real Madrid CF's 47 league goals this season (11%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Arda Guler: 5 league goals in 18 appearances this season.",
+     "Real Madrid CF have scored 47 league goals in 18 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "2-0",
+    "probability": 0.175
+   },
+   "alternatives": [
+    {
+     "score": "3-0",
+     "probability": 0.175
+    },
+    {
+     "score": "4-0",
+     "probability": 0.131
+    },
+    {
+     "score": "1-0",
+     "probability": 0.117
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "2–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 3.00 (Real Madrid CF) and 0.25 (Getafe CF).",
+    "Top scorelines: 2-0 (17.5%), 3-0 (17.5%), 4-0 (13.1%), 1-0 (11.7%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Real Madrid CF has 8 home games and Getafe CF 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2027-01-02T03:35:45.747Z",
+ "lockedAt": "2027-01-02T03:36:04.406Z",
+ "result": null
+}

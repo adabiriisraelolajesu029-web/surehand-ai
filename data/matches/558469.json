@@ -1,0 +1,383 @@
+{
+ "fixtureId": "558469",
+ "kickoffUtc": "2027-01-03T14:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "558469",
+   "kickoffUtc": "2027-01-03T14:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "SA",
+    "name": "Serie A",
+    "country": "Italy"
+   },
+   "home": {
+    "id": "115",
+    "name": "Udinese Calcio",
+    "short": "UDI"
+   },
+   "away": {
+    "id": "102",
+    "name": "Atalanta BC",
+    "short": "ATA"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.6625,
+   "awayGoals": 1.45
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Genoa CFC",
+     "venue": "A",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Frosinone Calcio",
+     "venue": "H",
+     "gf": 2,
+     "ga": 3,
+     "res": "L"
+    },
+    {
+     "opp": "Juventus FC",
+     "venue": "A",
+     "gf": 0,
+     "ga": 4,
+     "res": "L"
+    },
+    {
+     "opp": "ACF Fiorentina",
+     "venue": "H",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Bologna FC 1909",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    }
+   ],
+   "away": [
+    {
+     "opp": "SSC Napoli",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "Genoa CFC",
+     "venue": "H",
+     "gf": 3,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "SS Lazio",
+     "venue": "A",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "US Lecce",
+     "venue": "A",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "FC Internazionale Milano",
+     "venue": "H",
+     "gf": 4,
+     "ga": 4,
+     "res": "D"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 16,
+     "w": 3,
+     "d": 3,
+     "l": 10,
+     "gf": 18,
+     "ga": 33
+    },
+    "home": {
+     "p": 8,
+     "w": 1,
+     "d": 1,
+     "l": 6,
+     "gf": 7,
+     "ga": 17
+    },
+    "away": {
+     "p": 8,
+     "w": 2,
+     "d": 2,
+     "l": 4,
+     "gf": 11,
+     "ga": 16
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 16,
+     "w": 6,
+     "d": 5,
+     "l": 5,
+     "gf": 30,
+     "ga": 29
+    },
+    "home": {
+     "p": 9,
+     "w": 4,
+     "d": 3,
+     "l": 2,
+     "gf": 20,
+     "ga": 17
+    },
+    "away": {
+     "p": 7,
+     "w": 2,
+     "d": 2,
+     "l": 3,
+     "gf": 10,
+     "ga": 12
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-03-07",
+    "homeId": "102",
+    "awayId": "115",
+    "home": "Atalanta BC",
+    "away": "Udinese Calcio",
+    "hg": 2,
+    "ag": 2
+   },
+   {
+    "date": "2025-11-01",
+    "homeId": "115",
+    "awayId": "102",
+    "home": "Udinese Calcio",
+    "away": "Atalanta BC",
+    "hg": 1,
+    "ag": 0
+   },
+   {
+    "date": "2025-01-11",
+    "homeId": "115",
+    "awayId": "102",
+    "home": "Udinese Calcio",
+    "away": "Atalanta BC",
+    "hg": 0,
+    "ag": 0
+   },
+   {
+    "date": "2024-11-10",
+    "homeId": "102",
+    "awayId": "115",
+    "home": "Atalanta BC",
+    "away": "Udinese Calcio",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "date": "2024-01-27",
+    "homeId": "102",
+    "awayId": "115",
+    "home": "Atalanta BC",
+    "away": "Udinese Calcio",
+    "hg": 2,
+    "ag": 0
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "7567",
+    "name": "Jurgen Ekkelenkamp",
+    "team": "Udinese Calcio",
+    "pos": "Midfield",
+    "apps": 16,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "2013",
+    "name": "Nicolò Zaniolo",
+    "team": "Udinese Calcio",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "120679",
+    "name": "Nikola Krstović",
+    "team": "Atalanta BC",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 11,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "1747",
+    "name": "Franck Kessié",
+    "team": "Atalanta BC",
+    "pos": "Midfield",
+    "apps": 10,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "30629",
+    "name": "Eljif Elmas",
+    "team": "Atalanta BC",
+    "pos": "Midfield",
+    "apps": 15,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "129947",
+    "name": "Charles De Ketelaere",
+    "team": "Atalanta BC",
+    "pos": "Midfield",
+    "apps": 16,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.173,
+   "draw": 0.197,
+   "awayWin": 0.63,
+   "pick": "A",
+   "confidence": 0.63,
+   "reasoning": "Poisson model: expected goals Udinese Calcio 1.06 vs Atalanta BC 2.19, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Udinese Calcio at home: 1W-1D-6L, 7 scored and 17 conceded in 8 games.",
+    "Atalanta BC away: 2W-2D-3L, 10 scored and 12 conceded in 7 games.",
+    "League averages this season: home teams 1.66 goals per game, away teams 1.45.",
+    "Recent league form (newest first): Udinese Calcio WLLWD, Atalanta BC DWDWD (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Udinese Calcio has 8 home games and Atalanta BC 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "120679",
+    "name": "Nikola Krstović",
+    "team": "Atalanta BC",
+    "probability": 0.552,
+    "confidence": 0.4,
+    "reasoning": "11 of Atalanta BC's 30 league goals this season (37%), applied to the 2.19 goals the model expects from them here.",
+    "evidence": [
+     "Nikola Krstović: 11 league goals in 16 appearances this season.",
+     "Atalanta BC have scored 30 league goals in 16 games; the model expects 2.19 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "1747",
+    "name": "Franck Kessié",
+    "team": "Atalanta BC",
+    "probability": 0.253,
+    "confidence": 0.203,
+    "reasoning": "4 of Atalanta BC's 30 league goals this season (13%), applied to the 2.19 goals the model expects from them here.",
+    "evidence": [
+     "Franck Kessié: 4 league goals in 10 appearances this season.",
+     "Atalanta BC have scored 30 league goals in 16 games; the model expects 2.19 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "30629",
+    "name": "Eljif Elmas",
+    "team": "Atalanta BC",
+    "probability": 0.253,
+    "confidence": 0.203,
+    "reasoning": "4 of Atalanta BC's 30 league goals this season (13%), applied to the 2.19 goals the model expects from them here.",
+    "evidence": [
+     "Eljif Elmas: 4 league goals in 15 appearances this season.",
+     "Atalanta BC have scored 30 league goals in 16 games; the model expects 2.19 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "1-2",
+    "probability": 0.099
+   },
+   "alternatives": [
+    {
+     "score": "0-2",
+     "probability": 0.093
+    },
+    {
+     "score": "1-1",
+     "probability": 0.09
+    },
+    {
+     "score": "0-1",
+     "probability": 0.085
+    }
+   ],
+   "confidence": 0.246,
+   "reasoning": "1–2 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 1.06 (Udinese Calcio) and 2.19 (Atalanta BC).",
+    "Top scorelines: 1-2 (9.9%), 0-2 (9.3%), 1-1 (9.0%), 0-1 (8.5%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Udinese Calcio has 8 home games and Atalanta BC 7 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2027-01-02T03:34:09.388Z",
+ "lockedAt": "2027-01-02T03:34:25.160Z",
+ "result": null
+}

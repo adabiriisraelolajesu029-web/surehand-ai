@@ -80,26 +80,6 @@
   }
  },
  {
-  "id": "560737",
-  "kickoffUtc": "2027-01-06T19:30:00.000Z",
-  "status": "scheduled",
-  "league": {
-   "id": "PL",
-   "name": "Premier League",
-   "country": "England"
-  },
-  "home": {
-   "id": "63",
-   "name": "Fulham FC",
-   "short": "FUL"
-  },
-  "away": {
-   "id": "73",
-   "name": "Tottenham Hotspur FC",
-   "short": "TOT"
-  }
- },
- {
   "id": "560741",
   "kickoffUtc": "2027-01-06T19:30:00.000Z",
   "status": "scheduled",
@@ -117,6 +97,26 @@
    "id": "1076",
    "name": "Coventry City FC",
    "short": "COV"
+  }
+ },
+ {
+  "id": "560737",
+  "kickoffUtc": "2027-01-06T19:30:00.000Z",
+  "status": "scheduled",
+  "league": {
+   "id": "PL",
+   "name": "Premier League",
+   "country": "England"
+  },
+  "home": {
+   "id": "63",
+   "name": "Fulham FC",
+   "short": "FUL"
+  },
+  "away": {
+   "id": "73",
+   "name": "Tottenham Hotspur FC",
+   "short": "TOT"
   }
  },
  {

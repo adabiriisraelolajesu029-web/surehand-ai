@@ -1,0 +1,423 @@
+{
+ "fixtureId": "558476",
+ "kickoffUtc": "2027-01-03T11:30:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "558476",
+   "kickoffUtc": "2027-01-03T11:30:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "SA",
+    "name": "Serie A",
+    "country": "Italy"
+   },
+   "home": {
+    "id": "108",
+    "name": "FC Internazionale Milano",
+    "short": "INT"
+   },
+   "away": {
+    "id": "471",
+    "name": "US Sassuolo Calcio",
+    "short": "SAS"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.6625,
+   "awayGoals": 1.45
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "US Lecce",
+     "venue": "A",
+     "gf": 5,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Torino FC",
+     "venue": "H",
+     "gf": 3,
+     "ga": 3,
+     "res": "D"
+    },
+    {
+     "opp": "Frosinone Calcio",
+     "venue": "A",
+     "gf": 4,
+     "ga": 4,
+     "res": "D"
+    },
+    {
+     "opp": "Genoa CFC",
+     "venue": "H",
+     "gf": 4,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Atalanta BC",
+     "venue": "A",
+     "gf": 4,
+     "ga": 4,
+     "res": "D"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Parma Calcio 1913",
+     "venue": "H",
+     "gf": 4,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "US Lecce",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Venezia FC",
+     "venue": "A",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "SSC Napoli",
+     "venue": "H",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
+    },
+    {
+     "opp": "Genoa CFC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 16,
+     "w": 11,
+     "d": 4,
+     "l": 1,
+     "gf": 48,
+     "ga": 25
+    },
+    "home": {
+     "p": 8,
+     "w": 7,
+     "d": 1,
+     "l": 0,
+     "gf": 26,
+     "ga": 10
+    },
+    "away": {
+     "p": 8,
+     "w": 4,
+     "d": 3,
+     "l": 1,
+     "gf": 22,
+     "ga": 15
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 16,
+     "w": 4,
+     "d": 3,
+     "l": 9,
+     "gf": 22,
+     "ga": 34
+    },
+    "home": {
+     "p": 8,
+     "w": 3,
+     "d": 2,
+     "l": 3,
+     "gf": 14,
+     "ga": 17
+    },
+    "away": {
+     "p": 8,
+     "w": 1,
+     "d": 1,
+     "l": 6,
+     "gf": 8,
+     "ga": 17
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-02-08",
+    "homeId": "471",
+    "awayId": "108",
+    "home": "US Sassuolo Calcio",
+    "away": "FC Internazionale Milano",
+    "hg": 0,
+    "ag": 5
+   },
+   {
+    "date": "2025-09-21",
+    "homeId": "108",
+    "awayId": "471",
+    "home": "FC Internazionale Milano",
+    "away": "US Sassuolo Calcio",
+    "hg": 2,
+    "ag": 1
+   },
+   {
+    "date": "2024-05-04",
+    "homeId": "471",
+    "awayId": "108",
+    "home": "US Sassuolo Calcio",
+    "away": "FC Internazionale Milano",
+    "hg": 1,
+    "ag": 0
+   },
+   {
+    "date": "2023-09-27",
+    "homeId": "108",
+    "awayId": "471",
+    "home": "FC Internazionale Milano",
+    "away": "US Sassuolo Calcio",
+    "hg": 1,
+    "ag": 2
+   },
+   {
+    "date": "2023-05-13",
+    "homeId": "108",
+    "awayId": "471",
+    "home": "FC Internazionale Milano",
+    "away": "US Sassuolo Calcio",
+    "hg": 4,
+    "ag": 2
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "8685",
+    "name": "Marcus Thuram-Ulien",
+    "team": "FC Internazionale Milano",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 10,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "215433",
+    "name": "Francesco Esposito",
+    "team": "FC Internazionale Milano",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 9,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "3220",
+    "name": "Lautaro Martínez",
+    "team": "FC Internazionale Milano",
+    "pos": "Offence",
+    "apps": 11,
+    "goals": 7,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "1911",
+    "name": "Nicolò Barella",
+    "team": "FC Internazionale Milano",
+    "pos": "Midfield",
+    "apps": 16,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "1754",
+    "name": "Hakan Çalhanoğlu",
+    "team": "FC Internazionale Milano",
+    "pos": "Midfield",
+    "apps": 10,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "152738",
+    "name": "Ange-Yoan Bonny",
+    "team": "FC Internazionale Milano",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "154013",
+    "name": "Petar Sucic",
+    "team": "FC Internazionale Milano",
+    "pos": "Midfield",
+    "apps": 16,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "44033",
+    "name": "Kristian Thorstvedt",
+    "team": "US Sassuolo Calcio",
+    "pos": "Midfield",
+    "apps": 15,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "183018",
+    "name": "Vasilije Adzic",
+    "team": "US Sassuolo Calcio",
+    "pos": "Midfield",
+    "apps": 11,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "114054",
+    "name": "Sebastiano Esposito",
+    "team": "US Sassuolo Calcio",
+    "pos": "Offence",
+    "apps": 14,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.775,
+   "draw": 0.131,
+   "awayWin": 0.094,
+   "pick": "H",
+   "confidence": 0.775,
+   "reasoning": "Poisson model: expected goals FC Internazionale Milano 3.00 vs US Sassuolo Calcio 0.99, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "FC Internazionale Milano at home: 7W-1D-0L, 26 scored and 10 conceded in 8 games.",
+    "US Sassuolo Calcio away: 1W-1D-6L, 8 scored and 17 conceded in 8 games.",
+    "League averages this season: home teams 1.66 goals per game, away teams 1.45.",
+    "Recent league form (newest first): FC Internazionale Milano WDDWD, US Sassuolo Calcio WWLDL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: FC Internazionale Milano has 8 home games and US Sassuolo Calcio 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "8685",
+    "name": "Marcus Thuram-Ulien",
+    "team": "FC Internazionale Milano",
+    "probability": 0.465,
+    "confidence": 0.372,
+    "reasoning": "10 of FC Internazionale Milano's 48 league goals this season (21%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Marcus Thuram-Ulien: 10 league goals in 16 appearances this season.",
+     "FC Internazionale Milano have scored 48 league goals in 16 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "215433",
+    "name": "Francesco Esposito",
+    "team": "FC Internazionale Milano",
+    "probability": 0.43,
+    "confidence": 0.344,
+    "reasoning": "9 of FC Internazionale Milano's 48 league goals this season (19%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Francesco Esposito: 9 league goals in 16 appearances this season.",
+     "FC Internazionale Milano have scored 48 league goals in 16 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "3220",
+    "name": "Lautaro Martínez",
+    "team": "FC Internazionale Milano",
+    "probability": 0.354,
+    "confidence": 0.283,
+    "reasoning": "7 of FC Internazionale Milano's 48 league goals this season (15%), applied to the 3.00 goals the model expects from them here.",
+    "evidence": [
+     "Lautaro Martínez: 7 league goals in 11 appearances this season.",
+     "FC Internazionale Milano have scored 48 league goals in 16 games; the model expects 3.00 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "2-0",
+    "probability": 0.083
+   },
+   "alternatives": [
+    {
+     "score": "3-0",
+     "probability": 0.083
+    },
+    {
+     "score": "2-1",
+     "probability": 0.083
+    },
+    {
+     "score": "3-1",
+     "probability": 0.083
+    }
+   ],
+   "confidence": 0.208,
+   "reasoning": "2–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 3.00 (FC Internazionale Milano) and 0.99 (US Sassuolo Calcio).",
+    "Top scorelines: 2-0 (8.3%), 3-0 (8.3%), 2-1 (8.3%), 3-1 (8.3%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: FC Internazionale Milano has 8 home games and US Sassuolo Calcio 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2027-01-02T03:33:05.498Z",
+ "lockedAt": "2027-01-02T03:33:38.044Z",
+ "result": null
+}

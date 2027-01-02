@@ -1,0 +1,353 @@
+{
+ "fixtureId": "558470",
+ "kickoffUtc": "2027-01-03T14:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "558470",
+   "kickoffUtc": "2027-01-03T14:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "SA",
+    "name": "Serie A",
+    "country": "Italy"
+   },
+   "home": {
+    "id": "7397",
+    "name": "Como 1907",
+    "short": "COM"
+   },
+   "away": {
+    "id": "5890",
+    "name": "US Lecce",
+    "short": "USL"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.6625,
+   "awayGoals": 1.45
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "AC Milan",
+     "venue": "A",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "opp": "Bologna FC 1909",
+     "venue": "H",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "AC Monza",
+     "venue": "A",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Juventus FC",
+     "venue": "H",
+     "gf": 3,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Cagliari Calcio",
+     "venue": "H",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "FC Internazionale Milano",
+     "venue": "H",
+     "gf": 1,
+     "ga": 5,
+     "res": "L"
+    },
+    {
+     "opp": "US Sassuolo Calcio",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    },
+    {
+     "opp": "SSC Napoli",
+     "venue": "A",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Atalanta BC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "SS Lazio",
+     "venue": "A",
+     "gf": 0,
+     "ga": 3,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 16,
+     "w": 10,
+     "d": 3,
+     "l": 3,
+     "gf": 26,
+     "ga": 14
+    },
+    "home": {
+     "p": 7,
+     "w": 6,
+     "d": 1,
+     "l": 0,
+     "gf": 12,
+     "ga": 2
+    },
+    "away": {
+     "p": 9,
+     "w": 4,
+     "d": 2,
+     "l": 3,
+     "gf": 14,
+     "ga": 12
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 16,
+     "w": 4,
+     "d": 1,
+     "l": 11,
+     "gf": 15,
+     "ga": 33
+    },
+    "home": {
+     "p": 8,
+     "w": 1,
+     "d": 0,
+     "l": 7,
+     "gf": 7,
+     "ga": 20
+    },
+    "away": {
+     "p": 8,
+     "w": 3,
+     "d": 1,
+     "l": 4,
+     "gf": 8,
+     "ga": 13
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-02-28",
+    "homeId": "7397",
+    "awayId": "5890",
+    "home": "Como 1907",
+    "away": "US Lecce",
+    "hg": 3,
+    "ag": 1
+   },
+   {
+    "date": "2025-12-27",
+    "homeId": "5890",
+    "awayId": "7397",
+    "home": "US Lecce",
+    "away": "Como 1907",
+    "hg": 0,
+    "ag": 3
+   },
+   {
+    "date": "2025-04-19",
+    "homeId": "5890",
+    "awayId": "7397",
+    "home": "US Lecce",
+    "away": "Como 1907",
+    "hg": 0,
+    "ag": 3
+   },
+   {
+    "date": "2024-12-30",
+    "homeId": "7397",
+    "awayId": "5890",
+    "home": "Como 1907",
+    "away": "US Lecce",
+    "hg": 2,
+    "ag": 0
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "43285",
+    "name": "Anastasios Douvikas",
+    "team": "Como 1907",
+    "pos": "Offence",
+    "apps": 16,
+    "goals": 7,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "203511",
+    "name": "Nico Paz",
+    "team": "Como 1907",
+    "pos": "Midfield",
+    "apps": 16,
+    "goals": 5,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "247056",
+    "name": "Jacobo Ramón",
+    "team": "Como 1907",
+    "pos": "Defence",
+    "apps": 16,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "156912",
+    "name": "Martin Baturina",
+    "team": "Como 1907",
+    "pos": "Midfield",
+    "apps": 16,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": []
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.759,
+   "draw": 0.187,
+   "awayWin": 0.054,
+   "pick": "H",
+   "confidence": 0.759,
+   "reasoning": "Poisson model: expected goals Como 1907 1.88 vs US Lecce 0.32, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Como 1907 at home: 6W-1D-0L, 12 scored and 2 conceded in 7 games.",
+    "US Lecce away: 3W-1D-4L, 8 scored and 13 conceded in 8 games.",
+    "League averages this season: home teams 1.66 goals per game, away teams 1.45.",
+    "Recent league form (newest first): Como 1907 DWLWW, US Lecce LLWLL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Como 1907 has 7 home games and US Lecce 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "43285",
+    "name": "Anastasios Douvikas",
+    "team": "Como 1907",
+    "probability": 0.398,
+    "confidence": 0.318,
+    "reasoning": "7 of Como 1907's 26 league goals this season (27%), applied to the 1.88 goals the model expects from them here.",
+    "evidence": [
+     "Anastasios Douvikas: 7 league goals in 16 appearances this season.",
+     "Como 1907 have scored 26 league goals in 16 games; the model expects 1.88 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "203511",
+    "name": "Nico Paz",
+    "team": "Como 1907",
+    "probability": 0.304,
+    "confidence": 0.243,
+    "reasoning": "5 of Como 1907's 26 league goals this season (19%), applied to the 1.88 goals the model expects from them here.",
+    "evidence": [
+     "Nico Paz: 5 league goals in 16 appearances this season.",
+     "Como 1907 have scored 26 league goals in 16 games; the model expects 1.88 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "247056",
+    "name": "Jacobo Ramón",
+    "team": "Como 1907",
+    "probability": 0.252,
+    "confidence": 0.201,
+    "reasoning": "4 of Como 1907's 26 league goals this season (15%), applied to the 1.88 goals the model expects from them here.",
+    "evidence": [
+     "Jacobo Ramón: 4 league goals in 16 appearances this season.",
+     "Como 1907 have scored 26 league goals in 16 games; the model expects 1.88 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "1-0",
+    "probability": 0.209
+   },
+   "alternatives": [
+    {
+     "score": "2-0",
+     "probability": 0.197
+    },
+    {
+     "score": "3-0",
+     "probability": 0.123
+    },
+    {
+     "score": "0-0",
+     "probability": 0.111
+    }
+   ],
+   "confidence": 0.3,
+   "reasoning": "1–0 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 1.88 (Como 1907) and 0.32 (US Lecce).",
+    "Top scorelines: 1-0 (20.9%), 2-0 (19.7%), 3-0 (12.3%), 0-0 (11.1%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Como 1907 has 7 home games and US Lecce 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2027-01-02T03:35:31.702Z",
+ "lockedAt": "2027-01-02T03:35:45.747Z",
+ "result": null
+}

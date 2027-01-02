@@ -1,22 +1,33 @@
 {
- "settled": 421,
+ "settled": 422,
  "outcome": {
-  "n": 421,
-  "hit": 212,
-  "rate": 0.503562945368171
+  "n": 422,
+  "hit": 213,
+  "rate": 0.504739336492891
  },
  "correctScore": {
-  "n": 421,
+  "n": 422,
   "hit": 31,
-  "rate": 0.07363420427553444
+  "rate": 0.07345971563981042
  },
  "goalscorer": {
   "n": 6,
   "hit": 4,
   "rate": 0.6666666666666666
  },
- "updatedAt": "2027-01-01T18:47:33.102Z",
+ "updatedAt": "2027-01-02T03:36:35.449Z",
  "tracked": [
+  {
+   "match": "Leeds United FC v Everton FC",
+   "lockedAt": "2026-12-31T12:51:47.524Z",
+   "pick": "H",
+   "score": "1-0",
+   "actual": {
+    "home": 3,
+    "away": 1
+   },
+   "scorers": []
+  },
   {
    "match": "Aston Villa FC v Liverpool FC",
    "lockedAt": "2026-12-29T13:18:32.235Z",
@@ -1129,17 +1140,6 @@
    "actual": {
     "home": 2,
     "away": 1
-   },
-   "scorers": []
-  },
-  {
-   "match": "Borussia Dortmund v FC Augsburg",
-   "lockedAt": "2026-12-11T04:17:43.384Z",
-   "pick": "H",
-   "score": "2-1",
-   "actual": {
-    "home": 4,
-    "away": 2
    },
    "scorers": []
   }

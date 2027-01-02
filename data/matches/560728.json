@@ -1,0 +1,374 @@
+{
+ "fixtureId": "560728",
+ "kickoffUtc": "2027-01-03T14:00:00.000Z",
+ "context": {
+  "fixture": {
+   "id": "560728",
+   "kickoffUtc": "2027-01-03T14:00:00.000Z",
+   "status": "scheduled",
+   "league": {
+    "id": "PL",
+    "name": "Premier League",
+    "country": "England"
+   },
+   "home": {
+    "id": "61",
+    "name": "Chelsea FC",
+    "short": "CHE"
+   },
+   "away": {
+    "id": "67",
+    "name": "Newcastle United FC",
+    "short": "NEW"
+   }
+  },
+  "leagueAvg": {
+   "homeGoals": 1.5138121546961325,
+   "awayGoals": 1.3149171270718232
+  },
+  "form": {
+   "home": [
+    {
+     "opp": "Ipswich Town FC",
+     "venue": "A",
+     "gf": 4,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Coventry City FC",
+     "venue": "A",
+     "gf": 3,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Aston Villa FC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Manchester City FC",
+     "venue": "A",
+     "gf": 3,
+     "ga": 3,
+     "res": "D"
+    },
+    {
+     "opp": "Liverpool FC",
+     "venue": "H",
+     "gf": 3,
+     "ga": 0,
+     "res": "W"
+    }
+   ],
+   "away": [
+    {
+     "opp": "Nottingham Forest FC",
+     "venue": "H",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
+    },
+    {
+     "opp": "Manchester City FC",
+     "venue": "H",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "opp": "Brentford FC",
+     "venue": "A",
+     "gf": 4,
+     "ga": 1,
+     "res": "W"
+    },
+    {
+     "opp": "Ipswich Town FC",
+     "venue": "A",
+     "gf": 3,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "opp": "Sunderland AFC",
+     "venue": "H",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
+    }
+   ]
+  },
+  "stats": {
+   "home": {
+    "overall": {
+     "p": 18,
+     "w": 9,
+     "d": 2,
+     "l": 7,
+     "gf": 37,
+     "ga": 30
+    },
+    "home": {
+     "p": 9,
+     "w": 5,
+     "d": 1,
+     "l": 3,
+     "gf": 19,
+     "ga": 15
+    },
+    "away": {
+     "p": 9,
+     "w": 4,
+     "d": 1,
+     "l": 4,
+     "gf": 18,
+     "ga": 15
+    }
+   },
+   "away": {
+    "overall": {
+     "p": 18,
+     "w": 7,
+     "d": 5,
+     "l": 6,
+     "gf": 28,
+     "ga": 25
+    },
+    "home": {
+     "p": 10,
+     "w": 2,
+     "d": 4,
+     "l": 4,
+     "gf": 13,
+     "ga": 15
+    },
+    "away": {
+     "p": 8,
+     "w": 5,
+     "d": 1,
+     "l": 2,
+     "gf": 15,
+     "ga": 10
+    }
+   },
+   "sample": "League matches this season to date"
+  },
+  "h2h": [
+   {
+    "date": "2026-03-14",
+    "homeId": "61",
+    "awayId": "67",
+    "home": "Chelsea FC",
+    "away": "Newcastle United FC",
+    "hg": 0,
+    "ag": 1
+   },
+   {
+    "date": "2025-12-20",
+    "homeId": "67",
+    "awayId": "61",
+    "home": "Newcastle United FC",
+    "away": "Chelsea FC",
+    "hg": 2,
+    "ag": 2
+   },
+   {
+    "date": "2025-05-11",
+    "homeId": "67",
+    "awayId": "61",
+    "home": "Newcastle United FC",
+    "away": "Chelsea FC",
+    "hg": 2,
+    "ag": 0
+   },
+   {
+    "date": "2024-10-27",
+    "homeId": "61",
+    "awayId": "67",
+    "home": "Chelsea FC",
+    "away": "Newcastle United FC",
+    "hg": 2,
+    "ag": 1
+   }
+  ]
+ },
+ "players": {
+  "home": [
+   {
+    "id": "103125",
+    "name": "João Pedro",
+    "team": "Chelsea FC",
+    "pos": "Offence",
+    "apps": 9,
+    "goals": 9,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "82140",
+    "name": "Morgan Rogers",
+    "team": "Chelsea FC",
+    "pos": "Offence",
+    "apps": 18,
+    "goals": 7,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "144892",
+    "name": "Cole Palmer",
+    "team": "Chelsea FC",
+    "pos": "Midfield",
+    "apps": 18,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "150599",
+    "name": "Emanuel Emegha",
+    "team": "Chelsea FC",
+    "pos": "Offence",
+    "apps": 7,
+    "goals": 4,
+    "minutes": null,
+    "shotsPer90": null
+   },
+   {
+    "id": "2074",
+    "name": "Pedro Neto",
+    "team": "Chelsea FC",
+    "pos": "Offence",
+    "apps": 18,
+    "goals": 3,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ],
+  "away": [
+   {
+    "id": "8076",
+    "name": "Harvey Barnes",
+    "team": "Newcastle United FC",
+    "pos": "Offence",
+    "apps": 18,
+    "goals": 10,
+    "minutes": null,
+    "shotsPer90": null
+   }
+  ]
+ },
+ "prediction": {
+  "method": "statistical-model",
+  "outcome": {
+   "homeWin": 0.346,
+   "draw": 0.205,
+   "awayWin": 0.449,
+   "pick": "A",
+   "confidence": 0.449,
+   "reasoning": "Poisson model: expected goals Chelsea FC 1.88 vs Newcastle United FC 2.15, from each side's season scoring and conceding rates at this venue.",
+   "evidence": [
+    "Chelsea FC at home: 5W-1D-3L, 19 scored and 15 conceded in 9 games.",
+    "Newcastle United FC away: 5W-1D-2L, 15 scored and 10 conceded in 8 games.",
+    "League averages this season: home teams 1.51 goals per game, away teams 1.31.",
+    "Recent league form (newest first): Chelsea FC WWLDW, Newcastle United FC DLWWL (shown for context, not used by the model)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Chelsea FC has 9 home games and Newcastle United FC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Simple Poisson models tend to slightly underestimate draws."
+   ]
+  },
+  "goalscorers": [
+   {
+    "playerId": "8076",
+    "name": "Harvey Barnes",
+    "team": "Newcastle United FC",
+    "probability": 0.536,
+    "confidence": 0.4,
+    "reasoning": "10 of Newcastle United FC's 28 league goals this season (36%), applied to the 2.15 goals the model expects from them here.",
+    "evidence": [
+     "Harvey Barnes: 10 league goals in 18 appearances this season.",
+     "Newcastle United FC have scored 28 league goals in 18 games; the model expects 2.15 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "103125",
+    "name": "João Pedro",
+    "team": "Chelsea FC",
+    "probability": 0.367,
+    "confidence": 0.293,
+    "reasoning": "9 of Chelsea FC's 37 league goals this season (24%), applied to the 1.88 goals the model expects from them here.",
+    "evidence": [
+     "João Pedro: 9 league goals in 9 appearances this season.",
+     "Chelsea FC have scored 37 league goals in 18 games; the model expects 1.88 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   },
+   {
+    "playerId": "82140",
+    "name": "Morgan Rogers",
+    "team": "Chelsea FC",
+    "probability": 0.299,
+    "confidence": 0.239,
+    "reasoning": "7 of Chelsea FC's 37 league goals this season (19%), applied to the 1.88 goals the model expects from them here.",
+    "evidence": [
+     "Morgan Rogers: 7 league goals in 18 appearances this season.",
+     "Chelsea FC have scored 37 league goals in 18 games; the model expects 1.88 in this match."
+    ],
+    "uncertainties": [
+     "Injury, suspension and lineup status are not available from the data source, so he may not play.",
+     "Goal share includes penalties and ignores how well this particular opponent defends against individual players.",
+     "Only the league's top scorers are considered; other players may score too."
+    ]
+   }
+  ],
+  "correctScore": {
+   "top": {
+    "score": "1-2",
+    "probability": 0.077
+   },
+   "alternatives": [
+    {
+     "score": "2-2",
+     "probability": 0.073
+    },
+    {
+     "score": "1-1",
+     "probability": 0.072
+    },
+    {
+     "score": "2-1",
+     "probability": 0.068
+    }
+   ],
+   "confidence": 0.193,
+   "reasoning": "1–2 is the single likeliest scoreline in the model's score grid, but even the best exact score is a low-probability outcome.",
+   "evidence": [
+    "Expected goals 1.88 (Chelsea FC) and 2.15 (Newcastle United FC).",
+    "Top scorelines: 1-2 (7.7%), 2-2 (7.3%), 1-1 (7.2%), 2-1 (6.8%)."
+   ],
+   "uncertainties": [
+    "Statistical model only: it ignores injuries, suspensions, lineups, tactics, motivation, fixture congestion and weather.",
+    "Small sample: Chelsea FC has 9 home games and Newcastle United FC 8 away games this season, so venue-specific rates are noisy (they are blended with overall strength).",
+    "Exact scores depend heavily on chance; no model predicts them reliably."
+   ]
+  }
+ },
+ "dataSnapshotAt": "2027-01-02T03:34:58.020Z",
+ "lockedAt": "2027-01-02T03:35:31.702Z",
+ "result": null
+}
